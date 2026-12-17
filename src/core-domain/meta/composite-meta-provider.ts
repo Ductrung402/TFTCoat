@@ -451,7 +451,7 @@ export class CompositeMetaProvider implements IMetaProvider {
           : 'seed-fallback';
 
     const patch =
-      metaRes.source === 'remote-synced' && metaRes.patch
+      metaRes.source !== 'seed-fallback' && metaRes.patch
         ? metaRes.patch
         : staticRes.source !== 'seed-fallback'
           ? staticRes.patch

@@ -1,12 +1,14 @@
 {
   "patch": "Set 19 · 16.24.1 (Riot Data Dragon)",
-  "syncedAt": 1797484679613,
+  "syncedAt": 1797488006852,
   "champions": [
     {
       "id": "DA_19_Ahri",
       "gameKeys": [
         "DA_19_Ahri",
-        "Ahri"
+        "Ahri",
+        "TFT_Unit_Ahri",
+        "TFT19_Ahri"
       ],
       "name": {
         "vi": "Ahri",
@@ -42,7 +44,9 @@
       "id": "DA_Akali_TrueDamage19",
       "gameKeys": [
         "DA_Akali_TrueDamage19",
-        "Akali"
+        "Akali",
+        "TFT_Unit_Akali",
+        "TFT19_Akali"
       ],
       "formGroup": "akali",
       "name": {
@@ -88,7 +92,9 @@
       "id": "DA_AkaliKDA19",
       "gameKeys": [
         "DA_AkaliKDA19",
-        "Akali"
+        "Akali",
+        "TFT_Unit_Akali",
+        "TFT19_Akali"
       ],
       "formGroup": "akali",
       "name": {
@@ -133,7 +139,9 @@
       "id": "DA_Alistar19",
       "gameKeys": [
         "DA_Alistar19",
-        "Alistar"
+        "Alistar",
+        "TFT_Unit_Alistar",
+        "TFT19_Alistar"
       ],
       "name": {
         "vi": "Alistar",
@@ -177,7 +185,9 @@
       "id": "DA_Alune19",
       "gameKeys": [
         "DA_Alune19",
-        "Alune"
+        "Alune",
+        "TFT_Unit_Alune",
+        "TFT19_Alune"
       ],
       "name": {
         "vi": "Alune",
@@ -222,7 +232,9 @@
       "id": "DA_Amumu19",
       "gameKeys": [
         "DA_Amumu19",
-        "Amumu"
+        "Amumu",
+        "TFT_Unit_Amumu",
+        "TFT19_Amumu"
       ],
       "name": {
         "vi": "Amumu",
@@ -259,7 +271,9 @@
       "id": "DA_Annie19",
       "gameKeys": [
         "DA_Annie19",
-        "Annie"
+        "Annie",
+        "TFT_Unit_Annie",
+        "TFT19_Annie"
       ],
       "name": {
         "vi": "Annie",
@@ -295,7 +309,9 @@
       "id": "DA_Aphelios19",
       "gameKeys": [
         "DA_Aphelios19",
-        "Aphelios"
+        "Aphelios",
+        "TFT_Unit_Aphelios",
+        "TFT19_Aphelios"
       ],
       "name": {
         "vi": "Aphelios",
@@ -337,7 +353,9 @@
       "id": "DA_Ashe19",
       "gameKeys": [
         "DA_Ashe19",
-        "Ashe"
+        "Ashe",
+        "TFT_Unit_Ashe",
+        "TFT19_Ashe"
       ],
       "name": {
         "vi": "Ashe",
@@ -381,7 +399,9 @@
       "id": "DA_Aurora19",
       "gameKeys": [
         "DA_Aurora19",
-        "Aurora"
+        "Aurora",
+        "TFT_Unit_Aurora",
+        "TFT19_Aurora"
       ],
       "name": {
         "vi": "Aurora",
@@ -417,7 +437,9 @@
       "id": "DA_Bard19",
       "gameKeys": [
         "DA_Bard19",
-        "Bard"
+        "Bard",
+        "TFT_Unit_Bard",
+        "TFT19_Bard"
       ],
       "name": {
         "vi": "Bard",
@@ -454,7 +476,9 @@
       "gameKeys": [
         "DA_BaronNashor19",
         "Baron Nashor",
-        "BaronNashor"
+        "BaronNashor",
+        "TFT_Unit_BaronNashor",
+        "TFT19_BaronNashor"
       ],
       "name": {
         "vi": "Baron Nashor",
@@ -497,7 +521,9 @@
       "id": "DA_Braum19",
       "gameKeys": [
         "DA_Braum19",
-        "Braum"
+        "Braum",
+        "TFT_Unit_Braum",
+        "TFT19_Braum"
       ],
       "name": {
         "vi": "Braum",
@@ -533,7 +559,9 @@
       "id": "DA_Briar19",
       "gameKeys": [
         "DA_Briar19",
-        "Briar"
+        "Briar",
+        "TFT_Unit_Briar",
+        "TFT19_Briar"
       ],
       "name": {
         "vi": "Briar",
@@ -569,7 +597,9 @@
       "id": "DA_Camille19",
       "gameKeys": [
         "DA_Camille19",
-        "Camille"
+        "Camille",
+        "TFT_Unit_Camille",
+        "TFT19_Camille"
       ],
       "name": {
         "vi": "Camille",
@@ -605,7 +635,9 @@
       "id": "DA_Draven19",
       "gameKeys": [
         "DA_Draven19",
-        "Draven"
+        "Draven",
+        "TFT_Unit_Draven",
+        "TFT19_Draven"
       ],
       "name": {
         "vi": "Draven",
@@ -642,7 +674,9 @@
       "gameKeys": [
         "DA_DrMundo19",
         "Dr. Mundo",
-        "DrMundo"
+        "DrMundo",
+        "TFT_Unit_DrMundo",
+        "TFT19_DrMundo"
       ],
       "name": {
         "vi": "Dr. Mundo",
@@ -679,7 +713,9 @@
       "id": "DA_Ekko19",
       "gameKeys": [
         "DA_Ekko19",
-        "Ekko"
+        "Ekko",
+        "TFT_Unit_Ekko",
+        "TFT19_Ekko"
       ],
       "name": {
         "vi": "Ekko",
@@ -715,7 +751,9 @@
       "id": "DA_Elise19",
       "gameKeys": [
         "DA_Elise19",
-        "Elise"
+        "Elise",
+        "TFT_Unit_Elise",
+        "TFT19_Elise"
       ],
       "name": {
         "vi": "Elise",
@@ -751,7 +789,9 @@
       "id": "DA_Evelynn19",
       "gameKeys": [
         "DA_Evelynn19",
-        "Evelynn"
+        "Evelynn",
+        "TFT_Unit_Evelynn",
+        "TFT19_Evelynn"
       ],
       "name": {
         "vi": "Evelynn",
@@ -795,7 +835,9 @@
       "id": "DA_Ezreal19",
       "gameKeys": [
         "DA_Ezreal19",
-        "Ezreal"
+        "Ezreal",
+        "TFT_Unit_Ezreal",
+        "TFT19_Ezreal"
       ],
       "name": {
         "vi": "Ezreal",
@@ -831,7 +873,9 @@
       "id": "DA_Galio19",
       "gameKeys": [
         "DA_Galio19",
-        "Galio"
+        "Galio",
+        "TFT_Unit_Galio",
+        "TFT19_Galio"
       ],
       "name": {
         "vi": "Galio",
@@ -867,7 +911,9 @@
       "id": "DA_Garen19",
       "gameKeys": [
         "DA_Garen19",
-        "Garen"
+        "Garen",
+        "TFT_Unit_Garen",
+        "TFT19_Garen"
       ],
       "name": {
         "vi": "Garen",
@@ -904,7 +950,9 @@
       "id": "DA_Gnar19",
       "gameKeys": [
         "DA_Gnar19",
-        "Gnar"
+        "Gnar",
+        "TFT_Unit_Gnar",
+        "TFT19_Gnar"
       ],
       "name": {
         "vi": "Gnar",
@@ -940,7 +988,9 @@
       "id": "DA_Gragas19",
       "gameKeys": [
         "DA_Gragas19",
-        "Gragas"
+        "Gragas",
+        "TFT_Unit_Gragas",
+        "TFT19_Gragas"
       ],
       "name": {
         "vi": "Gragas",
@@ -976,7 +1026,9 @@
       "id": "DA_Graves19",
       "gameKeys": [
         "DA_Graves19",
-        "Graves"
+        "Graves",
+        "TFT_Unit_Graves",
+        "TFT19_Graves"
       ],
       "name": {
         "vi": "Graves",
@@ -1012,7 +1064,9 @@
       "id": "DA_Gwen19",
       "gameKeys": [
         "DA_Gwen19",
-        "Gwen"
+        "Gwen",
+        "TFT_Unit_Gwen",
+        "TFT19_Gwen"
       ],
       "name": {
         "vi": "Gwen",
@@ -1056,7 +1110,9 @@
       "id": "DA_Illaoi19",
       "gameKeys": [
         "DA_Illaoi19",
-        "Illaoi"
+        "Illaoi",
+        "TFT_Unit_Illaoi",
+        "TFT19_Illaoi"
       ],
       "name": {
         "vi": "Illaoi",
@@ -1092,7 +1148,9 @@
       "id": "DA_Janna19",
       "gameKeys": [
         "DA_Janna19",
-        "Janna"
+        "Janna",
+        "TFT_Unit_Janna",
+        "TFT19_Janna"
       ],
       "name": {
         "vi": "Janna",
@@ -1135,7 +1193,9 @@
       "id": "DA_Jax19",
       "gameKeys": [
         "DA_Jax19",
-        "Jax"
+        "Jax",
+        "TFT_Unit_Jax",
+        "TFT19_Jax"
       ],
       "name": {
         "vi": "Jax",
@@ -1171,7 +1231,9 @@
       "id": "DA_Jhin19",
       "gameKeys": [
         "DA_Jhin19",
-        "Jhin"
+        "Jhin",
+        "TFT_Unit_Jhin",
+        "TFT19_Jhin"
       ],
       "name": {
         "vi": "Jhin",
@@ -1207,7 +1269,9 @@
       "id": "DA_Jinx19",
       "gameKeys": [
         "DA_Jinx19",
-        "Jinx"
+        "Jinx",
+        "TFT_Unit_Jinx",
+        "TFT19_Jinx"
       ],
       "name": {
         "vi": "Jinx",
@@ -1253,7 +1317,9 @@
       "gameKeys": [
         "DA_Kaisa19",
         "Kai'Sa",
-        "Kaisa"
+        "Kaisa",
+        "TFT_Unit_Kaisa",
+        "TFT19_Kaisa"
       ],
       "name": {
         "vi": "Kai'Sa",
@@ -1289,7 +1355,9 @@
       "id": "DA_Karthus19",
       "gameKeys": [
         "DA_Karthus19",
-        "Karthus"
+        "Karthus",
+        "TFT_Unit_Karthus",
+        "TFT19_Karthus"
       ],
       "name": {
         "vi": "Karthus",
@@ -1325,7 +1393,9 @@
       "id": "DA_Katarina19",
       "gameKeys": [
         "DA_Katarina19",
-        "Katarina"
+        "Katarina",
+        "TFT_Unit_Katarina",
+        "TFT19_Katarina"
       ],
       "name": {
         "vi": "Katarina",
@@ -1361,7 +1431,9 @@
       "id": "DA_Kayle19",
       "gameKeys": [
         "DA_Kayle19",
-        "Kayle"
+        "Kayle",
+        "TFT_Unit_Kayle",
+        "TFT19_Kayle"
       ],
       "name": {
         "vi": "Kayle",
@@ -1406,7 +1478,9 @@
       "id": "DA_Kayn19",
       "gameKeys": [
         "DA_Kayn19",
-        "Kayn"
+        "Kayn",
+        "TFT_Unit_Kayn",
+        "TFT19_Kayn"
       ],
       "name": {
         "vi": "Kayn",
@@ -1442,7 +1516,9 @@
       "id": "DA_Kennen19",
       "gameKeys": [
         "DA_Kennen19",
-        "Kennen"
+        "Kennen",
+        "TFT_Unit_Kennen",
+        "TFT19_Kennen"
       ],
       "name": {
         "vi": "Kennen",
@@ -1478,7 +1554,9 @@
       "id": "DA_Kobuko19",
       "gameKeys": [
         "DA_Kobuko19",
-        "Kobuko"
+        "Kobuko",
+        "TFT_Unit_Kobuko",
+        "TFT19_Kobuko"
       ],
       "name": {
         "vi": "Kobuko",
@@ -1521,7 +1599,9 @@
       "gameKeys": [
         "DA_KSante19",
         "K'Sante",
-        "KSante"
+        "KSante",
+        "TFT_Unit_KSante",
+        "TFT19_KSante"
       ],
       "name": {
         "vi": "K'Sante",
@@ -1558,7 +1638,9 @@
       "gameKeys": [
         "DA_LeeSin19",
         "Lee Sin",
-        "LeeSin"
+        "LeeSin",
+        "TFT_Unit_LeeSin",
+        "TFT19_LeeSin"
       ],
       "name": {
         "vi": "Lee Sin",
@@ -1600,7 +1682,9 @@
       "id": "DA_Leona19",
       "gameKeys": [
         "DA_Leona19",
-        "Leona"
+        "Leona",
+        "TFT_Unit_Leona",
+        "TFT19_Leona"
       ],
       "name": {
         "vi": "Leona",
@@ -1636,7 +1720,9 @@
       "id": "DA_Lillia19",
       "gameKeys": [
         "DA_Lillia19",
-        "Lillia"
+        "Lillia",
+        "TFT_Unit_Lillia",
+        "TFT19_Lillia"
       ],
       "name": {
         "vi": "Lillia",
@@ -1672,7 +1758,9 @@
       "id": "DA_Locke19",
       "gameKeys": [
         "DA_Locke19",
-        "Locke"
+        "Locke",
+        "TFT_Unit_Locke",
+        "TFT19_Locke"
       ],
       "name": {
         "vi": "Locke",
@@ -1708,7 +1796,9 @@
       "id": "DA_Lucian19",
       "gameKeys": [
         "DA_Lucian19",
-        "Lucian"
+        "Lucian",
+        "TFT_Unit_Lucian",
+        "TFT19_Lucian"
       ],
       "name": {
         "vi": "Lucian",
@@ -1744,7 +1834,9 @@
       "id": "DA_Lulu19",
       "gameKeys": [
         "DA_Lulu19",
-        "Lulu"
+        "Lulu",
+        "TFT_Unit_Lulu",
+        "TFT19_Lulu"
       ],
       "name": {
         "vi": "Lulu",
@@ -1788,7 +1880,9 @@
       "id": "DA_Lux19",
       "gameKeys": [
         "DA_Lux19",
-        "Lux"
+        "Lux",
+        "TFT_Unit_Lux",
+        "TFT19_Lux"
       ],
       "name": {
         "vi": "Lux",
@@ -1824,7 +1918,9 @@
       "id": "DA_Malzahar19",
       "gameKeys": [
         "DA_Malzahar19",
-        "Malzahar"
+        "Malzahar",
+        "TFT_Unit_Malzahar",
+        "TFT19_Malzahar"
       ],
       "name": {
         "vi": "Malzahar",
@@ -1861,7 +1957,9 @@
       "id": "DA_Mel19",
       "gameKeys": [
         "DA_Mel19",
-        "Mel"
+        "Mel",
+        "TFT_Unit_Mel",
+        "TFT19_Mel"
       ],
       "name": {
         "vi": "Mel",
@@ -1898,7 +1996,9 @@
       "gameKeys": [
         "DA_MissFortune19",
         "Miss Fortune",
-        "MissFortune"
+        "MissFortune",
+        "TFT_Unit_MissFortune",
+        "TFT19_MissFortune"
       ],
       "name": {
         "vi": "Miss Fortune",
@@ -1935,7 +2035,9 @@
       "id": "DA_Mordekaiser19",
       "gameKeys": [
         "DA_Mordekaiser19",
-        "Mordekaiser"
+        "Mordekaiser",
+        "TFT_Unit_Mordekaiser",
+        "TFT19_Mordekaiser"
       ],
       "name": {
         "vi": "Mordekaiser",
@@ -1979,7 +2081,9 @@
       "id": "DA_Nasus19",
       "gameKeys": [
         "DA_Nasus19",
-        "Nasus"
+        "Nasus",
+        "TFT_Unit_Nasus",
+        "TFT19_Nasus"
       ],
       "name": {
         "vi": "Nasus",
@@ -2015,7 +2119,9 @@
       "id": "DA_Neeko19",
       "gameKeys": [
         "DA_Neeko19",
-        "Neeko"
+        "Neeko",
+        "TFT_Unit_Neeko",
+        "TFT19_Neeko"
       ],
       "name": {
         "vi": "Neeko",
@@ -2051,7 +2157,9 @@
       "id": "DA_Nidalee19",
       "gameKeys": [
         "DA_Nidalee19",
-        "Nidalee"
+        "Nidalee",
+        "TFT_Unit_Nidalee",
+        "TFT19_Nidalee"
       ],
       "name": {
         "vi": "Nidalee",
@@ -2089,7 +2197,9 @@
       "gameKeys": [
         "DA_Nunu19",
         "Nunu & Willump",
-        "Nunu"
+        "Nunu",
+        "TFT_Unit_Nunu",
+        "TFT19_Nunu"
       ],
       "name": {
         "vi": "Nunu & Willump",
@@ -2126,7 +2236,9 @@
       "id": "DA_Olaf19",
       "gameKeys": [
         "DA_Olaf19",
-        "Olaf"
+        "Olaf",
+        "TFT_Unit_Olaf",
+        "TFT19_Olaf"
       ],
       "name": {
         "vi": "Olaf",
@@ -2162,7 +2274,9 @@
       "id": "DA_Pyke19",
       "gameKeys": [
         "DA_Pyke19",
-        "Pyke"
+        "Pyke",
+        "TFT_Unit_Pyke",
+        "TFT19_Pyke"
       ],
       "name": {
         "vi": "Pyke",
@@ -2205,7 +2319,9 @@
       "id": "DA_Qiyana19",
       "gameKeys": [
         "DA_Qiyana19",
-        "Qiyana"
+        "Qiyana",
+        "TFT_Unit_Qiyana",
+        "TFT19_Qiyana"
       ],
       "name": {
         "vi": "Qiyana",
@@ -2241,7 +2357,9 @@
       "id": "DA_Rakan19",
       "gameKeys": [
         "DA_Rakan19",
-        "Rakan"
+        "Rakan",
+        "TFT_Unit_Rakan",
+        "TFT19_Rakan"
       ],
       "name": {
         "vi": "Rakan",
@@ -2284,7 +2402,9 @@
       "id": "DA_Rell19",
       "gameKeys": [
         "DA_Rell19",
-        "Rell"
+        "Rell",
+        "TFT_Unit_Rell",
+        "TFT19_Rell"
       ],
       "name": {
         "vi": "Rell",
@@ -2322,7 +2442,9 @@
       "gameKeys": [
         "DA_RenataGlasc19",
         "Renata Glasc",
-        "RenataGlasc"
+        "RenataGlasc",
+        "TFT_Unit_RenataGlasc",
+        "TFT19_RenataGlasc"
       ],
       "name": {
         "vi": "Renata Glasc",
@@ -2358,7 +2480,9 @@
       "id": "DA_Renekton19",
       "gameKeys": [
         "DA_Renekton19",
-        "Renekton"
+        "Renekton",
+        "TFT_Unit_Renekton",
+        "TFT19_Renekton"
       ],
       "name": {
         "vi": "Renekton",
@@ -2394,7 +2518,9 @@
       "id": "DA_Samira19",
       "gameKeys": [
         "DA_Samira19",
-        "Samira"
+        "Samira",
+        "TFT_Unit_Samira",
+        "TFT19_Samira"
       ],
       "name": {
         "vi": "Samira",
@@ -2438,7 +2564,9 @@
       "id": "DA_Senna19",
       "gameKeys": [
         "DA_Senna19",
-        "Senna"
+        "Senna",
+        "TFT_Unit_Senna",
+        "TFT19_Senna"
       ],
       "name": {
         "vi": "Senna",
@@ -2474,7 +2602,9 @@
       "id": "DA_Seraphine19_Indie",
       "gameKeys": [
         "DA_Seraphine19_Indie",
-        "Seraphine"
+        "Seraphine",
+        "TFT_Unit_Seraphine",
+        "TFT19_Seraphine"
       ],
       "name": {
         "vi": "Seraphine",
@@ -2518,7 +2648,9 @@
       "id": "DA_Sett19",
       "gameKeys": [
         "DA_Sett19",
-        "Sett"
+        "Sett",
+        "TFT_Unit_Sett",
+        "TFT19_Sett"
       ],
       "name": {
         "vi": "Sett",
@@ -2554,7 +2686,9 @@
       "id": "DA_Shyvana19",
       "gameKeys": [
         "DA_Shyvana19",
-        "Shyvana"
+        "Shyvana",
+        "TFT_Unit_Shyvana",
+        "TFT19_Shyvana"
       ],
       "name": {
         "vi": "Shyvana",
@@ -2590,7 +2724,9 @@
       "id": "DA_Smeech19",
       "gameKeys": [
         "DA_Smeech19",
-        "Smeech"
+        "Smeech",
+        "TFT_Unit_Smeech",
+        "TFT19_Smeech"
       ],
       "name": {
         "vi": "Smeech",
@@ -2633,7 +2769,9 @@
       "id": "DA_Sona19",
       "gameKeys": [
         "DA_Sona19",
-        "Sona"
+        "Sona",
+        "TFT_Unit_Sona",
+        "TFT19_Sona"
       ],
       "name": {
         "vi": "Sona",
@@ -2678,7 +2816,9 @@
       "id": "DA_Swain19",
       "gameKeys": [
         "DA_Swain19",
-        "Swain"
+        "Swain",
+        "TFT_Unit_Swain",
+        "TFT19_Swain"
       ],
       "name": {
         "vi": "Swain",
@@ -2714,7 +2854,9 @@
       "id": "DA_Syndra19",
       "gameKeys": [
         "DA_Syndra19",
-        "Syndra"
+        "Syndra",
+        "TFT_Unit_Syndra",
+        "TFT19_Syndra"
       ],
       "name": {
         "vi": "Syndra",
@@ -2750,7 +2892,9 @@
       "id": "DA_Taliyah19",
       "gameKeys": [
         "DA_Taliyah19",
-        "Taliyah"
+        "Taliyah",
+        "TFT_Unit_Taliyah",
+        "TFT19_Taliyah"
       ],
       "name": {
         "vi": "Taliyah",
@@ -2794,7 +2938,9 @@
       "id": "DA_Taric19",
       "gameKeys": [
         "DA_Taric19",
-        "Taric"
+        "Taric",
+        "TFT_Unit_Taric",
+        "TFT19_Taric"
       ],
       "name": {
         "vi": "Taric",
@@ -2830,7 +2976,9 @@
       "id": "DA_Teemo19",
       "gameKeys": [
         "DA_Teemo19",
-        "Teemo"
+        "Teemo",
+        "TFT_Unit_Teemo",
+        "TFT19_Teemo"
       ],
       "name": {
         "vi": "Teemo",
@@ -2874,7 +3022,9 @@
       "id": "DA_Thresh19",
       "gameKeys": [
         "DA_Thresh19",
-        "Thresh"
+        "Thresh",
+        "TFT_Unit_Thresh",
+        "TFT19_Thresh"
       ],
       "name": {
         "vi": "Thresh",
@@ -2917,7 +3067,9 @@
       "id": "DA_Tibbers19",
       "gameKeys": [
         "DA_Tibbers19",
-        "Tibbers"
+        "Tibbers",
+        "TFT_Unit_Tibbers",
+        "TFT19_Tibbers"
       ],
       "name": {
         "vi": "Tibbers",
@@ -2959,7 +3111,9 @@
       "id": "DA_Tristana19",
       "gameKeys": [
         "DA_Tristana19",
-        "Tristana"
+        "Tristana",
+        "TFT_Unit_Tristana",
+        "TFT19_Tristana"
       ],
       "name": {
         "vi": "Tristana",
@@ -3004,7 +3158,9 @@
       "gameKeys": [
         "DA_TwistedFate19",
         "Twisted Fate",
-        "TwistedFate"
+        "TwistedFate",
+        "TFT_Unit_TwistedFate",
+        "TFT19_TwistedFate"
       ],
       "name": {
         "vi": "Twisted Fate",
@@ -3041,7 +3197,9 @@
       "id": "DA_Varus19",
       "gameKeys": [
         "DA_Varus19",
-        "Varus"
+        "Varus",
+        "TFT_Unit_Varus",
+        "TFT19_Varus"
       ],
       "name": {
         "vi": "Varus",
@@ -3077,7 +3235,9 @@
       "id": "DA_Vayne19",
       "gameKeys": [
         "DA_Vayne19",
-        "Vayne"
+        "Vayne",
+        "TFT_Unit_Vayne",
+        "TFT19_Vayne"
       ],
       "name": {
         "vi": "Vayne",
@@ -3122,7 +3282,9 @@
       "id": "DA_Vi19",
       "gameKeys": [
         "DA_Vi19",
-        "Vi"
+        "Vi",
+        "TFT_Unit_Vi",
+        "TFT19_Vi"
       ],
       "name": {
         "vi": "Vi",
@@ -3158,7 +3320,9 @@
       "id": "DA_Viego19",
       "gameKeys": [
         "DA_Viego19",
-        "Viego"
+        "Viego",
+        "TFT_Unit_Viego",
+        "TFT19_Viego"
       ],
       "name": {
         "vi": "Viego",
@@ -3194,7 +3358,9 @@
       "id": "DA_Vladimir19",
       "gameKeys": [
         "DA_Vladimir19",
-        "Vladimir"
+        "Vladimir",
+        "TFT_Unit_Vladimir",
+        "TFT19_Vladimir"
       ],
       "name": {
         "vi": "Vladimir",
@@ -3238,7 +3404,9 @@
       "gameKeys": [
         "DA_Wukong19",
         "Ngộ Không",
-        "Wukong"
+        "Wukong",
+        "TFT_Unit_Wukong",
+        "TFT19_Wukong"
       ],
       "name": {
         "vi": "Ngộ Không",
@@ -3280,7 +3448,9 @@
       "id": "DA_Xayah19",
       "gameKeys": [
         "DA_Xayah19",
-        "Xayah"
+        "Xayah",
+        "TFT_Unit_Xayah",
+        "TFT19_Xayah"
       ],
       "name": {
         "vi": "Xayah",
@@ -3316,7 +3486,9 @@
       "id": "DA_Yasuo19",
       "gameKeys": [
         "DA_Yasuo19",
-        "Yasuo"
+        "Yasuo",
+        "TFT_Unit_Yasuo",
+        "TFT19_Yasuo"
       ],
       "name": {
         "vi": "Yasuo",
@@ -3361,7 +3533,9 @@
       "id": "DA_Yone19",
       "gameKeys": [
         "DA_Yone19",
-        "Yone"
+        "Yone",
+        "TFT_Unit_Yone",
+        "TFT19_Yone"
       ],
       "name": {
         "vi": "Yone",
@@ -3397,7 +3571,9 @@
       "id": "DA_Yorick19",
       "gameKeys": [
         "DA_Yorick19",
-        "Yorick"
+        "Yorick",
+        "TFT_Unit_Yorick",
+        "TFT19_Yorick"
       ],
       "name": {
         "vi": "Yorick",
@@ -3433,7 +3609,9 @@
       "id": "DA_Yunara19",
       "gameKeys": [
         "DA_Yunara19",
-        "Yunara"
+        "Yunara",
+        "TFT_Unit_Yunara",
+        "TFT19_Yunara"
       ],
       "name": {
         "vi": "Yunara",
@@ -3469,7 +3647,9 @@
       "id": "DA_Yuumi19",
       "gameKeys": [
         "DA_Yuumi19",
-        "Yuumi"
+        "Yuumi",
+        "TFT_Unit_Yuumi",
+        "TFT19_Yuumi"
       ],
       "name": {
         "vi": "Yuumi",
@@ -3505,7 +3685,9 @@
       "id": "DA_Zac19",
       "gameKeys": [
         "DA_Zac19",
-        "Zac"
+        "Zac",
+        "TFT_Unit_Zac",
+        "TFT19_Zac"
       ],
       "name": {
         "vi": "Zac",
@@ -3550,7 +3732,9 @@
       "id": "DA_Zeri19",
       "gameKeys": [
         "DA_Zeri19",
-        "Zeri"
+        "Zeri",
+        "TFT_Unit_Zeri",
+        "TFT19_Zeri"
       ],
       "name": {
         "vi": "Zeri",
@@ -3587,7 +3771,9 @@
       "id": "DA_Ziggs19",
       "gameKeys": [
         "DA_Ziggs19",
-        "Ziggs"
+        "Ziggs",
+        "TFT_Unit_Ziggs",
+        "TFT19_Ziggs"
       ],
       "name": {
         "vi": "Ziggs",
@@ -3623,7 +3809,9 @@
       "id": "DA_Zoe19",
       "gameKeys": [
         "DA_Zoe19",
-        "Zoe"
+        "Zoe",
+        "TFT_Unit_Zoe",
+        "TFT19_Zoe"
       ],
       "name": {
         "vi": "Zoe",

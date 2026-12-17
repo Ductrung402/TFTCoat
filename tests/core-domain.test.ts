@@ -384,6 +384,8 @@ describe('Module M1 core-domain (No-Overwolf)', () => {
       'https://raw.githubusercontent.com/Ductrung402/TFTCoat/main/data/meta-snapshot.json',
     );
     expect(cfg.metaFeedUrl).toBe(DEFAULT_META_FEED_URL);
+    expect(AppConfigSchema.parse({ metaFeedUrl: '' }).metaFeedUrl).toBe(DEFAULT_META_FEED_URL);
+    expect(AppConfigSchema.parse({ metaFeedUrl: '   ' }).metaFeedUrl).toBe(DEFAULT_META_FEED_URL);
 
     const dir = makeTempDir();
     const cacheDir = join(dir, 'meta-cache');

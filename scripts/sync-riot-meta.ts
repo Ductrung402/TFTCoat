@@ -3,6 +3,7 @@ import { join } from 'path';
 import {
   aggregateRiotMatchesToComps,
   CompositeMetaProvider,
+  DEFAULT_META_FEED_URL,
   type RiotMatchParticipant,
 } from '../src/core-domain/index';
 
@@ -51,6 +52,7 @@ async function main() {
   const { catalog, result } = await provider.sync({
     cacheDir,
     bundledSeedFile: seedFile,
+    metaFeedUrl: process.env.META_FEED_URL?.trim() || DEFAULT_META_FEED_URL,
     force: true,
   });
 

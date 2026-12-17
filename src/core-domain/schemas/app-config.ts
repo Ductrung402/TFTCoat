@@ -35,7 +35,10 @@ export const AppConfigSchema = z.object({
   discordRpcEnabled: z.boolean().default(true),
   autoMatchReport: z.boolean().default(true),
   modelsDir: z.string().default('./models'),
-  metaFeedUrl: z.string().default(DEFAULT_META_FEED_URL),
+  metaFeedUrl: z
+    .string()
+    .default(DEFAULT_META_FEED_URL)
+    .transform((v) => (v.trim() ? v.trim() : DEFAULT_META_FEED_URL)),
   riotApiKey: z.string().default(''),
   riotRegion: z.enum(['vn2', 'na1', 'kr', 'euw1', 'sea']).default('vn2'),
   aiProvider: AiProviderConfigSchema.default({

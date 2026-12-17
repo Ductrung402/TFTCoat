@@ -7,6 +7,7 @@ import {
   CompTemplateSchema,
   CompositeMetaProvider,
   ConfigStore,
+  DEFAULT_META_FEED_URL,
   encodeTeamPlannerCode,
   StaticCatalog,
 } from '@core/index';
@@ -418,7 +419,7 @@ app.whenReady().then(() => {
     const synced = await metaProvider.sync({
       cacheDir,
       bundledSeedFile: seedSource,
-      metaFeedUrl: cfg.metaFeedUrl,
+      metaFeedUrl: cfg.metaFeedUrl.trim() || DEFAULT_META_FEED_URL,
       force,
     });
     healthLogger.recordLatency(performance.now() - t0);

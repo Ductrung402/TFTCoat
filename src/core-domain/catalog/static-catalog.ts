@@ -118,7 +118,14 @@ export class StaticCatalog {
 
   resolveChampion(raw: string): Champion | null {
     if (!raw) return null;
-    return this.championByKey.get(normKey(raw)) ?? this.championByKey.get(normCompact(raw)) ?? null;
+    const direct = this.championByKey.get(normKey(raw)) ?? this.championByKey.get(normCompact(raw));
+    if (direct) return direct;
+    const stripped = raw
+      .trim()
+      .replace(/^(?:tft(?:_unit|\d+)?_|da_(?:\d+_)?)/i, '')
+      .replace(/\d+$/, '');
+    if (!stripped) return null;
+    return this.championByKey.get(normKey(stripped)) ?? this.championByKey.get(normCompact(stripped)) ?? null;
   }
 
   resolveChampionByPlannerCode(code: string): Champion | null {

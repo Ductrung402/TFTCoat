@@ -12,10 +12,26 @@ sidecar/.venv/
 # Raw training artifacts & diagnostic reports
 TFT_Models/
 TFT_Models-*.zip
+*.pt
+unmapped-report.zip
+unmapped_report.json
 meta-crawler/unmapped_report.json
+resources/meta-cache/meta-snapshot.json
 
-# Environment secrets & temp files
+# Environment secrets, certificates & local user data
 .env
 .env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*secret*
+*credentials*
+config.json
+user-config.json
+alive.json
+panel-edits.json
+custom-comps.json
+match-history.json
 *.log
 *.tmp

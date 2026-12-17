@@ -668,7 +668,17 @@ export class RiotDataDragonStaticProvider {
             const lowerName = rc.name.trim().toLowerCase();
             const isMultiForm = (nameCounts.get(lowerName) ?? 0) > 1;
             const iconFile = rc.image?.icon || rc.image?.full;
-            const gameKeys = Array.from(new Set([rc.id, rc.name, baseKey].filter(Boolean)));
+            const gameKeys = Array.from(
+              new Set(
+                [
+                  rc.id,
+                  rc.name,
+                  baseKey,
+                  baseKey ? `TFT_Unit_${baseKey}` : '',
+                  baseKey ? `TFT${setNum}_${baseKey}` : '',
+                ].filter(Boolean),
+              ),
+            );
 
             return ChampionSchema.parse({
               id: rc.id,

@@ -37,7 +37,7 @@ export function buildCollabCompForLevel(level: number, catalog: StaticCatalog): 
   for (const cand of pool) {
     if (picked.length >= cap) break;
     if (picked.some((p) => p.id === cand.id)) continue;
-    const isCollab = cand.traits.includes('Trait_Collab');
+    const isCollab = cand.traits.some((t) => /collab/i.test(t));
     const newTraitCount = cand.traits.filter((t) => !activeTraits.has(t)).length;
     if (isCollab || newTraitCount > 0 || picked.length < 3) {
       picked.push(cand);
