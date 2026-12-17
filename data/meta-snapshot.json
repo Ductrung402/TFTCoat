@@ -1,12 +1,12 @@
 {
   "patch": "19.2",
-  "updatedAt": "2026-12-17T05:51:16.474107+00:00",
-  "syncedAt": 1797486676474,
+  "updatedAt": "2026-12-17T06:02:51.896623+00:00",
+  "syncedAt": 1797487371896,
   "source": "coachingtft-public",
   "comps": [
     {
       "id": "Crawl_comp-665",
-      "name": "Qiyana Ngoại Đạo",
+      "name": "Qiyana Outcast",
       "isCustom": false,
       "tier": "S",
       "playstyle": "reroll-2",
@@ -251,7 +251,7 @@
     },
     {
       "id": "Crawl_comp-667",
-      "name": "Jax Vệ Sĩ",
+      "name": "Jax Guardian",
       "isCustom": false,
       "tier": "S",
       "playstyle": "reroll-1",
@@ -798,9 +798,9 @@
               "altItems": []
             },
             {
-              "championId": "DA_Akali_TrueDamage19",
-              "row": 3,
-              "col": 1,
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 2,
               "role": "support",
               "targetStars": 2,
               "items": [
@@ -853,9 +853,9 @@
               "altItems": []
             },
             {
-              "championId": "DA_Akali_TrueDamage19",
-              "row": 3,
-              "col": 1,
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 2,
               "role": "flex",
               "targetStars": 2,
               "items": [
@@ -866,7 +866,7 @@
             {
               "championId": "DA_Xayah19",
               "row": 3,
-              "col": 2,
+              "col": 1,
               "role": "carry",
               "targetStars": 2,
               "items": [
@@ -878,7 +878,7 @@
             {
               "championId": "DA_Yone19",
               "row": 3,
-              "col": 3,
+              "col": 2,
               "role": "support",
               "targetStars": 2,
               "items": [],
@@ -929,9 +929,9 @@
               "altItems": []
             },
             {
-              "championId": "DA_Akali_TrueDamage19",
-              "row": 3,
-              "col": 1,
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 2,
               "role": "flex",
               "targetStars": 2,
               "items": [
@@ -942,7 +942,7 @@
             {
               "championId": "DA_Xayah19",
               "row": 3,
-              "col": 2,
+              "col": 1,
               "role": "carry",
               "targetStars": 2,
               "items": [
@@ -954,7 +954,7 @@
             {
               "championId": "DA_Yone19",
               "row": 3,
-              "col": 3,
+              "col": 2,
               "role": "flex",
               "targetStars": 2,
               "items": [],
@@ -963,7 +963,7 @@
             {
               "championId": "DA_Ekko19",
               "row": 3,
-              "col": 4,
+              "col": 3,
               "role": "support",
               "targetStars": 2,
               "items": [],
@@ -1231,7 +1231,7 @@
       "isCustom": false,
       "tier": "A",
       "playstyle": "fast-9",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.33,
         "top4Rate": 0.52,
@@ -2006,7 +2006,7 @@
     },
     {
       "id": "Crawl_comp-671",
-      "name": "APMordekaiser Biên Đạo",
+      "name": "APMordekaiser Conductor",
       "isCustom": false,
       "tier": "A",
       "playstyle": "fast-8",
@@ -2765,7 +2765,7 @@
     },
     {
       "id": "Crawl_comp-662",
-      "name": "Vayne Dũng Sĩ",
+      "name": "Vayne Juggernaut",
       "isCustom": false,
       "tier": "A",
       "playstyle": "fast-8",
@@ -3783,7 +3783,7 @@
     },
     {
       "id": "Crawl_comp-626",
-      "name": "Malzahar Phi Thường",
+      "name": "Malzahar Special",
       "isCustom": false,
       "tier": "B",
       "playstyle": "reroll-3",
@@ -4034,7 +4034,7 @@
     },
     {
       "id": "Crawl_comp-659",
-      "name": "Ahri Biên Đạo",
+      "name": "Ahri Sentinel",
       "isCustom": false,
       "tier": "B",
       "playstyle": "fast-8",
@@ -4566,7 +4566,7 @@
       "isCustom": false,
       "tier": "B",
       "playstyle": "fast-9",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.44,
         "top4Rate": 0.5,
@@ -5094,7 +5094,7 @@
     },
     {
       "id": "Crawl_comp-668",
-      "name": "Graves Tốc Kích",
+      "name": "Graves Rapidfire",
       "isCustom": false,
       "tier": "B",
       "playstyle": "fast-8",
@@ -5140,7 +5140,7 @@
               "role": "carry",
               "targetStars": 2,
               "items": [
-                "DA_Juggernaut19_Emblem",
+                "DA_Swiftstriker19_Emblem",
                 "TFT_Item_UnstableConcoction",
                 "TFT_Item_GuardianAngel"
               ],
@@ -5195,7 +5195,7 @@
               "role": "carry",
               "targetStars": 2,
               "items": [
-                "DA_Juggernaut19_Emblem",
+                "DA_Swiftstriker19_Emblem",
                 "TFT_Item_UnstableConcoction",
                 "TFT_Item_GuardianAngel"
               ],
@@ -5268,7 +5268,7 @@
               "role": "carry",
               "targetStars": 2,
               "items": [
-                "DA_Juggernaut19_Emblem",
+                "DA_Swiftstriker19_Emblem",
                 "TFT_Item_UnstableConcoction",
                 "TFT_Item_GuardianAngel"
               ],
@@ -5331,7 +5331,7 @@
         "TFT_Item_WarmogsArmor",
         "TFT_Item_SpectralGauntlet",
         "TFT_Item_ThiefsGloves",
-        "DA_Juggernaut19_Emblem",
+        "DA_Swiftstriker19_Emblem",
         "TFT_Item_UnstableConcoction"
       ],
       "recommendedAugments": [
@@ -5340,14 +5340,14 @@
         "DA_PartialAscension"
       ],
       "neededEmblems": [
-        "DA_Juggernaut19_Emblem"
+        "DA_Swiftstriker19_Emblem"
       ],
       "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Zac19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
     },
     {
       "id": "Crawl_comp-638",
-      "name": "Jhin Cổ Điển",
+      "name": "Jhin Classic",
       "isCustom": false,
       "tier": "B",
       "playstyle": "fast-8",
@@ -5617,7 +5617,7 @@
       "isCustom": false,
       "tier": "B",
       "playstyle": "fast-9",
-      "difficulty": "hard",
+      "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.56,
         "top4Rate": 0.46,
@@ -5875,7 +5875,7 @@
     },
     {
       "id": "Crawl_comp-637",
-      "name": "Cặp Đôi Hoàn Cảnh",
+      "name": "Double Trouble",
       "isCustom": false,
       "tier": "B",
       "playstyle": "reroll-3",
@@ -6117,7 +6117,7 @@
     },
     {
       "id": "Crawl_comp-648",
-      "name": "Renekton Anh Hùng",
+      "name": "Renekton Hero",
       "isCustom": false,
       "tier": "B",
       "playstyle": "reroll-2",
@@ -6362,11 +6362,11 @@
     },
     {
       "id": "Crawl_comp-643",
-      "name": "Kennen Anh Hùng",
+      "name": "Kennen Hero",
       "isCustom": false,
       "tier": "B",
       "playstyle": "reroll-1",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.47,
         "top4Rate": 0.49,
@@ -6404,9 +6404,9 @@
               "altItems": []
             },
             {
-              "championId": "DA_Akali_TrueDamage19",
-              "row": 3,
-              "col": 0,
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 2,
               "role": "carry",
               "targetStars": 2,
               "items": [
@@ -6419,7 +6419,7 @@
             {
               "championId": "DA_Ekko19",
               "row": 3,
-              "col": 6,
+              "col": 0,
               "role": "support",
               "targetStars": 2,
               "items": [],
@@ -6457,9 +6457,9 @@
               "altItems": []
             },
             {
-              "championId": "DA_Akali_TrueDamage19",
-              "row": 3,
-              "col": 0,
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 2,
               "role": "carry",
               "targetStars": 2,
               "items": [
@@ -6472,7 +6472,7 @@
             {
               "championId": "DA_Ekko19",
               "row": 3,
-              "col": 6,
+              "col": 0,
               "role": "flex",
               "targetStars": 2,
               "items": [],
@@ -6490,7 +6490,7 @@
             {
               "championId": "DA_Jax19",
               "row": 3,
-              "col": 1,
+              "col": 6,
               "role": "support",
               "targetStars": 2,
               "items": [],
@@ -6528,9 +6528,9 @@
               "altItems": []
             },
             {
-              "championId": "DA_Akali_TrueDamage19",
-              "row": 3,
-              "col": 0,
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 2,
               "role": "carry",
               "targetStars": 2,
               "items": [
@@ -6543,7 +6543,7 @@
             {
               "championId": "DA_Ekko19",
               "row": 3,
-              "col": 6,
+              "col": 0,
               "role": "flex",
               "targetStars": 2,
               "items": [],
@@ -6561,7 +6561,7 @@
             {
               "championId": "DA_Jax19",
               "row": 3,
-              "col": 1,
+              "col": 6,
               "role": "flex",
               "targetStars": 2,
               "items": [],
@@ -6607,7 +6607,7 @@
     },
     {
       "id": "Crawl_comp-644",
-      "name": "Lillia Anh Hùng",
+      "name": "Lillia Hero",
       "isCustom": false,
       "tier": "B",
       "playstyle": "reroll-1",
@@ -6843,7 +6843,7 @@
     },
     {
       "id": "Crawl_comp-650",
-      "name": "Graves Ngoại Đạo",
+      "name": "Graves Reaper",
       "isCustom": false,
       "tier": "C",
       "playstyle": "fast-8",
@@ -7109,7 +7109,7 @@
     },
     {
       "id": "Crawl_comp-651",
-      "name": "Yuumi Dũng Sĩ",
+      "name": "Yuumi Juggernaut",
       "isCustom": false,
       "tier": "C",
       "playstyle": "fast-8",
@@ -8098,7 +8098,7 @@
     },
     {
       "id": "Crawl_comp-636",
-      "name": "Viego Đồ Tể",
+      "name": "Viego Butcher",
       "isCustom": false,
       "tier": "C",
       "playstyle": "reroll-3",
@@ -8343,11 +8343,11 @@
     },
     {
       "id": "Crawl_comp-639",
-      "name": "Karthus Pháp Sư",
+      "name": "Karthus Mage",
       "isCustom": false,
       "tier": "C",
       "playstyle": "reroll-2",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.81,
         "top4Rate": 0.42,
@@ -8833,7 +8833,7 @@
     },
     {
       "id": "Crawl_comp-629",
-      "name": "Renata Vệ Quân",
+      "name": "Renata Defender",
       "isCustom": false,
       "tier": "C",
       "playstyle": "reroll-2",
@@ -9318,7 +9318,7 @@
       "isCustom": false,
       "tier": "C",
       "playstyle": "reroll-1",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.75,
         "top4Rate": 0.42,
@@ -9580,7 +9580,7 @@
     },
     {
       "id": "Crawl_comp-642",
-      "name": "Kayn Đồ Tể",
+      "name": "Kayn Slayer",
       "isCustom": false,
       "tier": "C",
       "playstyle": "reroll-1",
@@ -9825,7 +9825,7 @@
     },
     {
       "id": "Crawl_comp-649",
-      "name": "Annie Anh Hùng",
+      "name": "Annie Hero",
       "isCustom": false,
       "tier": "C",
       "playstyle": "reroll-2",
@@ -15758,10 +15758,10 @@
       "usageCount": 1
     },
     {
-      "id": "DA_Juggernaut19_Emblem",
+      "id": "DA_Swiftstriker19_Emblem",
       "name": {
-        "vi": "DA_Juggernaut19_Emblem",
-        "en": "Juggernaut Emblem"
+        "vi": "DA_Swiftstriker19_Emblem",
+        "en": "Swiftstriker Emblem"
       },
       "tier": "C",
       "category": "emblem",
@@ -15781,7 +15781,7 @@
   "earlyFormations": [
     {
       "id": "Early_Crawl_comp-665_1",
-      "name": "Đầu game · Qiyana Ngoại Đạo",
+      "name": "Đầu game · Qiyana Outcast",
       "targetStage": "2-1..3-2",
       "holderChampionId": "DA_Qiyana19",
       "targetCarryIds": [
@@ -15838,11 +15838,11 @@
           "altItems": []
         }
       ],
-      "notes": "Giữ máu đầu trận với khung Qiyana Ngoại Đạo trước khi xoay sang DA_Qiyana19, DA_Gragas19."
+      "notes": "Giữ máu đầu trận với khung Qiyana Outcast trước khi xoay sang DA_Qiyana19, DA_Gragas19."
     },
     {
       "id": "Early_Crawl_comp-667_2",
-      "name": "Đầu game · Jax Vệ Sĩ",
+      "name": "Đầu game · Jax Guardian",
       "targetStage": "2-1..3-2",
       "holderChampionId": "DA_Nasus19",
       "targetCarryIds": [
@@ -15899,7 +15899,7 @@
           "altItems": []
         }
       ],
-      "notes": "Giữ máu đầu trận với khung Jax Vệ Sĩ trước khi xoay sang DA_Nasus19, DA_Jax19."
+      "notes": "Giữ máu đầu trận với khung Jax Guardian trước khi xoay sang DA_Nasus19, DA_Jax19."
     },
     {
       "id": "Early_Crawl_comp-654_3",
@@ -16012,9 +16012,9 @@
           "altItems": []
         },
         {
-          "championId": "DA_Akali_TrueDamage19",
-          "row": 3,
-          "col": 1,
+          "championId": "DA_AkaliKDA19",
+          "row": 1,
+          "col": 2,
           "role": "support",
           "targetStars": 2,
           "items": [
