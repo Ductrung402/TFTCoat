@@ -1,0 +1,66 @@
+{
+  "name": "TFT Comp Detail & Hex Board",
+  "baseSelector": ".comp-detail, main, article",
+  "fields": [
+    {
+      "name": "title",
+      "selector": "h1, h2",
+      "type": "text"
+    },
+    {
+      "name": "positioning_notes",
+      "selector": ".positioning-notes, .comp-positioning-note",
+      "type": "text"
+    },
+    {
+      "name": "leveling_guide",
+      "selector": ".leveling-guide, .comp-leveling-note",
+      "type": "text"
+    },
+    {
+      "name": "hex_cells",
+      "selector": "[data-row][data-col], .hex-cell[data-index], .board-hex",
+      "type": "nested_list",
+      "fields": [
+        {
+          "name": "row",
+          "type": "attribute",
+          "attribute": "data-row"
+        },
+        {
+          "name": "col",
+          "type": "attribute",
+          "attribute": "data-col"
+        },
+        {
+          "name": "index",
+          "type": "attribute",
+          "attribute": "data-index"
+        },
+        {
+          "name": "champion_name",
+          "selector": "[title], .unit-name, img",
+          "type": "attribute",
+          "attribute": "title"
+        },
+        {
+          "name": "stars_text",
+          "selector": ".star-row, .unit-stars",
+          "type": "text"
+        },
+        {
+          "name": "items",
+          "selector": ".unit-item, .tile-item",
+          "type": "nested_list",
+          "fields": [
+            {
+              "name": "title",
+              "type": "attribute",
+              "attribute": "title"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

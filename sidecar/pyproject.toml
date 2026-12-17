@@ -1,0 +1,17 @@
+[project]
+name = "tftcoat-sidecar"
+version = "2.0.0"
+description = "Low-priority Event-Driven DXGI ROI & CPU ONNX Vision Sidecar for TFTCoat"
+requires-python = ">=3.11"
+dependencies = [
+  "dxcam>=0.0.5",
+  "mss>=9.0.1",
+  "numpy>=1.26.4",
+  "opencv-python-headless>=4.10.0.84",
+  "onnxruntime>=1.18.0",
+  "websockets>=13.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

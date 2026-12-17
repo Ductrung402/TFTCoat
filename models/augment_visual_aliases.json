@@ -1,0 +1,1236 @@
+{
+  "DA_18_BlossomTraitAugment": [
+    "DA_18_BlossomTraitAugment",
+    "DA_18_CovenTraitAugment",
+    "DA_18_CovenTraitAugment_LootToAP",
+    "DA_18_ElderwoodTraitAugment",
+    "DA_18_FOURcing",
+    "DA_18_FaeTraitAugment",
+    "DA_18_FloraFatalisAugment",
+    "DA_18_LunarTraitAugment",
+    "DA_18_LunarTraitAugmentPlus",
+    "DA_18_PrimalAugmentPlus_Nidalee",
+    "DA_18_PrimalAugmentPlus_Sivir",
+    "DA_18_PrimalAugment_Nidalee",
+    "DA_18_PrimalAugment_Sivir",
+    "DA_18_RiftbeastTraitAugment",
+    "DA_18_RivalsAugment",
+    "DA_18_SprykinAugment",
+    "DA_18_WeightTheWorth",
+    "DA_BlackthornTraitAugment",
+    "DA_BonusGift",
+    "DA_BonusGiftPlus",
+    "DA_CapitalGainsII",
+    "DA_ItsMeBaby",
+    "DA_PandorasItemsIIPlus",
+    "DA_PandorasItemsIIPlusPlus",
+    "DA_VerticalityII"
+  ],
+  "DA_18_CaretakersAlly": [
+    "DA_18_CaretakersAlly",
+    "TFT9_Augment_BardPlaybook1"
+  ],
+  "DA_18_DuoQueue": [
+    "DA_18_DuoQueue",
+    "TFT_Augment_DuoQueue"
+  ],
+  "DA_18_InfernoTraitAugment": [
+    "DA_18_InfernoTraitAugment",
+    "DA_18_OnesTwosThree",
+    "DA_18_ResidualMagic",
+    "DA_18_ResidualMagicPlus",
+    "DA_18_ResidualMagicPlusPlus",
+    "DA_18_SolarTraitAugment",
+    "DA_18_WispRebatePlus",
+    "DA_18_WispRebatePlusPlus",
+    "DA_CapitalGainsI",
+    "DA_ChampDelivery",
+    "DA_ChampDeliveryPlus",
+    "DA_ChampDeliveryPlusPlus",
+    "DA_FutureFocused",
+    "DA_LoadedDice",
+    "DA_QuickStreaks",
+    "DA_VerticalityI"
+  ],
+  "DA_18_LuxAugmentII": [
+    "DA_18_LuxAugmentII",
+    "DA_ComponentQuest",
+    "DA_NestingAnvils",
+    "DA_NestingAnvilsPlus",
+    "DA_TraitLadder",
+    "DA_VerticalityIII"
+  ],
+  "DA_AdvancedLoan": [
+    "DA_AdvancedLoan",
+    "DA_AdvancedLoanPlus",
+    "TFT_Augment_AdvancedLoan",
+    "TFT_Augment_AdvancedLoanPlus"
+  ],
+  "DA_ArcaneViktory": [
+    "DA_ArcaneViktory",
+    "TFT_Augment_ArcaneViktory"
+  ],
+  "DA_Ascension": [
+    "DA_Ascension",
+    "TFT9_Augment_Commander_Ascension"
+  ],
+  "DA_AugmentedPower": [
+    "DA_AugmentedPower",
+    "TFT_Augment_PowerUp"
+  ],
+  "DA_BacklineBlueprint": [
+    "DA_BacklineBlueprint",
+    "TFT_Augment_BacklineBlueprint"
+  ],
+  "DA_BackupBows": [
+    "DA_BackupBows",
+    "TFT_Augment_ComponentQuestBow"
+  ],
+  "DA_BandOfThieves": [
+    "DA_BandOfThieves",
+    "TFT7_Augment_BandOfThieves1"
+  ],
+  "DA_BandOfThievesII": [
+    "DA_BandOfThievesII",
+    "DA_BandOfThievesIIPlus",
+    "DA_BandOfThievesIIPlusPlus",
+    "TFT6_Augment_BandOfThieves2",
+    "TFT6_Augment_BandOfThieves2Plus",
+    "TFT6_Augment_BandOfThieves2PlusPlus"
+  ],
+  "DA_BaronsLair": [
+    "DA_BaronsLair",
+    "TFT_Augment_TheBaronsLair"
+  ],
+  "DA_BeltOverflow": [
+    "DA_BeltOverflow",
+    "TFT_Augment_BeltOverflow"
+  ],
+  "DA_BigGrabBag": [
+    "DA_BigGrabBag",
+    "TFT9_Augment_BigGrabBag"
+  ],
+  "DA_BirthdayPresent": [
+    "DA_BirthdayPresent",
+    "TFT7_Augment_BirthdayPresents"
+  ],
+  "DA_BirthdayReunion": [
+    "DA_BirthdayReunion",
+    "TFT_Augment_BirthdayReunion"
+  ],
+  "DA_BodyguardTraining": [
+    "DA_BodyguardTraining",
+    "TFT_Augment_BodyguardTraining"
+  ],
+  "DA_BoosterPack": [
+    "DA_BoosterPack",
+    "DA_BoosterPackPlus",
+    "DA_BoosterPackPlusPlus",
+    "TFT_Augment_BoosterPack",
+    "TFT_Augment_BoosterPackPlus"
+  ],
+  "DA_BoxingLessons": [
+    "DA_BoxingLessons",
+    "TFT_Augment_BoxingLessons"
+  ],
+  "DA_BranchingOut": [
+    "DA_BranchingOut",
+    "DA_BranchingOutPlus",
+    "TFT_Augment_BranchingOut",
+    "TFT_Augment_BranchingOutPlus"
+  ],
+  "DA_BronzeForLifeI": [
+    "DA_BronzeForLifeI",
+    "TFT_Augment_BronzeForLifeI"
+  ],
+  "DA_BronzeForLifeII": [
+    "DA_BronzeForLifeII",
+    "TFT_Augment_BronzeForLife2"
+  ],
+  "DA_BuildABud": [
+    "DA_BuildABud",
+    "DA_ConstructACompanion",
+    "DA_ForgeAFriend",
+    "TFT11_Augment_Buildabud",
+    "TFT_Augment_ConstructACompanion",
+    "TFT_Augment_ForgeAFriend"
+  ],
+  "DA_BuriedTreasuresIII": [
+    "DA_BuriedTreasuresIII",
+    "TFT9_Augment_BuildingACollectionPlusPlus"
+  ],
+  "DA_CalculatedLoss": [
+    "DA_CalculatedLoss",
+    "TFT6_Augment_CalculatedLoss"
+  ],
+  "DA_CallToChaos": [
+    "DA_CallToChaos",
+    "TFT11_Augment_Calltochaos"
+  ],
+  "DA_CalledShot": [
+    "DA_CalledShot",
+    "TFT_Augment_CalledShot"
+  ],
+  "DA_CaretakersFavor": [
+    "DA_CaretakersFavor",
+    "TFT9_Augment_BardPlaybook2"
+  ],
+  "DA_CarveAPath": [
+    "DA_CarveAPath",
+    "TFT_Augment_ComponentQuestSword"
+  ],
+  "DA_CelestialBlessingI": [
+    "DA_CelestialBlessingI"
+  ],
+  "DA_CelestialBlessingII": [
+    "DA_CelestialBlessingII"
+  ],
+  "DA_CelestialBlessingIII": [
+    "DA_CelestialBlessingIII"
+  ],
+  "DA_ChallengersGrace": [
+    "DA_ChallengersGrace"
+  ],
+  "DA_ClearMind": [
+    "DA_ClearMind",
+    "TFT6_Augment_ClearMind"
+  ],
+  "DA_ClockworkAccelerator": [
+    "DA_ClockworkAccelerator",
+    "TFT_Augment_ClockworkAccelerator"
+  ],
+  "DA_ClutteredMind": [
+    "DA_ClutteredMind",
+    "TFT7_Augment_ClutteredMind"
+  ],
+  "DA_CognitiveOverload": [
+    "DA_CognitiveOverload",
+    "TFT_Augment_CognitiveOverload"
+  ],
+  "DA_CognitiveTax": [
+    "DA_CognitiveTax",
+    "DA_CognitiveTaxPlus",
+    "TFT_Augment_CognitiveTax",
+    "TFT_Augment_CognitiveTaxPlus"
+  ],
+  "DA_ComebackStory": [
+    "DA_ComebackStory",
+    "TFT_Augment_ComebackStory"
+  ],
+  "DA_CommerceCore": [
+    "DA_CommerceCore",
+    "TFT6_Augment_TradeSector2"
+  ],
+  "DA_ComponentBuffet": [
+    "DA_ComponentBuffet",
+    "TFT9_Augment_CustomerIsAlwaysRight"
+  ],
+  "DA_CookingPot": [
+    "DA_CookingPot",
+    "TFT_Augment_CookingPot"
+  ],
+  "DA_Coronation": [
+    "DA_Coronation",
+    "TFT_Augment_Coronation"
+  ],
+  "DA_Corrosion": [
+    "DA_Corrosion",
+    "TFT_Augment_Corrosion"
+  ],
+  "DA_CraftedCrafting": [
+    "DA_CraftedCrafting",
+    "TFT_Augment_CraftedCrafting"
+  ],
+  "DA_CryMeARiver": [
+    "DA_CryMeARiver",
+    "TFT_Augment_CryMeARiver"
+  ],
+  "DA_CyberneticImplants_Gold": [
+    "DA_CyberneticImplants_Gold",
+    "TFT6_Augment_CyberneticImplants2"
+  ],
+  "DA_CyberneticUplink_Gold": [
+    "DA_CyberneticUplink_Gold",
+    "TFT6_Augment_CyberneticUplink2"
+  ],
+  "DA_DeadlierBlades": [
+    "DA_DeadlierBlades",
+    "TFT_Augment_TragicalBlade"
+  ],
+  "DA_DeadlierCaps": [
+    "DA_DeadlierCaps",
+    "TFT_Augment_DeadlierCaps"
+  ],
+  "DA_Dummify": [
+    "DA_Dummify",
+    "TFT_Augment_Dummify"
+  ],
+  "DA_EarlyLearnings": [
+    "DA_EarlyLearnings",
+    "TFT_Augment_EarlyLearning"
+  ],
+  "DA_ElectrochargeI": [
+    "DA_ElectrochargeI",
+    "TFT6_Augment_Electrocharge1"
+  ],
+  "DA_ElectrochargeII": [
+    "DA_ElectrochargeII",
+    "TFT6_Augment_Electrocharge2"
+  ],
+  "DA_EpicRolldown": [
+    "DA_EpicRolldown",
+    "TFT_Augment_EpicRolldown"
+  ],
+  "DA_Epoch": [
+    "DA_Epoch",
+    "DA_EpochPlus",
+    "TFT11_Augment_Epoch",
+    "TFT11_Augment_EpochPlus"
+  ],
+  "DA_ExclusiveCustomization": [
+    "DA_ExclusiveCustomization",
+    "TFT_Augment_ExclusiveCustomization",
+    "TFT_Augment_ExclusiveCustomization2"
+  ],
+  "DA_ExpectedUnexpectedness": [
+    "DA_ExpectedUnexpectedness",
+    "TFT_Augment_ExpectedUnexpectedness"
+  ],
+  "DA_Expedition": [
+    "DA_Expedition",
+    "TFT_Augment_Expedition"
+  ],
+  "DA_ExplosiveGrowth": [
+    "DA_ExplosiveGrowth",
+    "DA_ExplosiveGrowthPlus",
+    "TFT_Augment_ExplosiveGrowth",
+    "TFT_Augment_ExplosiveGrowthPlus"
+  ],
+  "DA_ExtraBuckles": [
+    "DA_ExtraBuckles"
+  ],
+  "DA_FeelingLucky": [
+    "DA_FeelingLucky",
+    "TFT_Augment_FeelingLucky"
+  ],
+  "DA_FindYourCenter": [
+    "DA_FindYourCenter",
+    "TFT_Augment_FindYourCenter"
+  ],
+  "DA_Flexible": [
+    "DA_Flexible",
+    "TFT_Augment_Flexible"
+  ],
+  "DA_FlowingTears": [
+    "DA_FlowingTears",
+    "TFT_Augment_ComponentQuestTear"
+  ],
+  "DA_FocusedFire": [
+    "DA_FocusedFire",
+    "TFT_Augment_MarksMan"
+  ],
+  "DA_ForgedInStrength": [
+    "DA_ForgedInStrength",
+    "TFT_Augment_ForgedInStrength"
+  ],
+  "DA_FrontlineFoundation": [
+    "DA_FrontlineFoundation",
+    "TFT_Augment_FrontlineFoundation"
+  ],
+  "DA_GainGold": [
+    "DA_GainGold",
+    "TFT_Augment_GainGold"
+  ],
+  "DA_GiantAndMighty": [
+    "DA_GiantAndMighty",
+    "TFT_Augment_GiantAndMighty"
+  ],
+  "DA_GildedSteel": [
+    "DA_GildedSteel",
+    "TFT_Augment_GildedSteel"
+  ],
+  "DA_GlassCannon_Gold": [
+    "DA_GlassCannon_Gold",
+    "TFT_Augment_GlassCannonII"
+  ],
+  "DA_GlassCannon_Silver": [
+    "DA_GlassCannon_Silver",
+    "TFT_Augment_GlassCannonI"
+  ],
+  "DA_GoingLong": [
+    "DA_GoingLong",
+    "TFT10_Augment_GoingLong"
+  ],
+  "DA_GoldDestiny": [
+    "DA_GoldDestiny",
+    "DA_GoldDestinyPlus",
+    "TFT_Augment_GoldDestiny",
+    "TFT_Augment_GoldDestinyPlus"
+  ],
+  "DA_GoldenEgg": [
+    "DA_GoldenEgg",
+    "TFT6_Augment_TheGoldenEgg"
+  ],
+  "DA_GoldenGamble": [
+    "DA_GoldenGamble",
+    "DA_GoldenGamblePlus",
+    "DA_GoldenGamblePlusPlus",
+    "TFT_Augment_GoldenGamble",
+    "TFT_Augment_GoldenGamblePlus",
+    "TFT_Augment_GoldenGamblePlusPlus"
+  ],
+  "DA_GoodForSomethingI": [
+    "DA_GoodForSomethingI",
+    "TFT10_Augment_GoodForSomethingSilver"
+  ],
+  "DA_GroupHugI": [
+    "DA_GroupHugI",
+    "TFT_Augment_GroupHug1"
+  ],
+  "DA_GroupHugII": [
+    "DA_GroupHugII",
+    "TFT_Augment_GroupHug2"
+  ],
+  "DA_HardBargain": [
+    "DA_HardBargain",
+    "TFT_Augment_HardBargain"
+  ],
+  "DA_HardCommit": [
+    "DA_HardCommit",
+    "TFT_Augment_HardCommit"
+  ],
+  "DA_HealingOrbsI": [
+    "DA_HealingOrbsI",
+    "TFT9_Augment_HealingOrbsI"
+  ],
+  "DA_HealingOrbsII": [
+    "DA_HealingOrbsII",
+    "TFT9_Augment_HealingOrbsII"
+  ],
+  "DA_HedgeFund": [
+    "DA_HedgeFund",
+    "TFT9_Augment_HedgeFund",
+    "TFT9_Augment_HedgeFundPlus"
+  ],
+  "DA_HeroicGrabBag": [
+    "DA_HeroicGrabBag",
+    "DA_HeroicGrabBagPlus",
+    "DA_HeroicGrabBagPlusPlus",
+    "TFT10_Augment_HeroicGrabBag",
+    "TFT_Augment_HeroicGrabBagPlus",
+    "TFT_Augment_HeroicGrabBagPlusPlus"
+  ],
+  "DA_HoldTheLine": [
+    "DA_HoldTheLine",
+    "TFT_Augment_HoldTheLine"
+  ],
+  "DA_Hustler": [
+    "DA_Hustler",
+    "TFT6_Augment_HyperRoll"
+  ],
+  "DA_InfinityProtection": [
+    "DA_InfinityProtection",
+    "TFT_Augment_InfinityProtection"
+  ],
+  "DA_InvestedPlus": [
+    "DA_InvestedPlus",
+    "DA_InvestedPlusPlus",
+    "TFT_Augment_InvestedPlus",
+    "TFT_Augment_InvestedPlusPlus"
+  ],
+  "DA_InvestmentStrategy": [
+    "DA_InvestmentStrategy",
+    "TFT_Augment_InvestmentStrategy2"
+  ],
+  "DA_InvestmentStrategyI": [
+    "DA_InvestmentStrategyI",
+    "TFT_Augment_InvestmentStrategy1"
+  ],
+  "DA_IronAssets": [
+    "DA_IronAssets",
+    "TFT9_Augment_IronAssets"
+  ],
+  "DA_ItemGrabBag": [
+    "DA_ItemGrabBag",
+    "TFT6_Augment_ItemGrabBag1"
+  ],
+  "DA_JeweledLotus_I": [
+    "DA_JeweledLotus_I",
+    "TFT9_Augment_JeweledLotus"
+  ],
+  "DA_JeweledLotus_II": [
+    "DA_JeweledLotus_II",
+    "TFT9_Augment_GreaterJeweledLotus"
+  ],
+  "DA_KickStart": [
+    "DA_KickStart",
+    "TFT_Augment_KickStart"
+  ],
+  "DA_Kingslayer": [
+    "DA_Kingslayer"
+  ],
+  "DA_KnowYourEnemy": [
+    "DA_KnowYourEnemy",
+    "TFT9_Augment_KnowYourEnemy"
+  ],
+  "DA_LateGameScaling": [
+    "DA_LateGameScaling",
+    "TFT_Augment_LateGameScaling"
+  ],
+  "DA_LateGameSpecialist": [
+    "DA_LateGameSpecialist",
+    "TFT7_Augment_LategameSpecialist"
+  ],
+  "DA_LatentForge": [
+    "DA_LatentForge",
+    "TFT9_Augment_LongTimeCrafting"
+  ],
+  "DA_LegionOfThrees": [
+    "DA_LegionOfThrees",
+    "TFT_Augment_LegionOfThrees"
+  ],
+  "DA_LevelUp": [
+    "DA_LevelUp",
+    "TFT6_Augment_MaxLevel10"
+  ],
+  "DA_LivingForge": [
+    "DA_LivingForge",
+    "TFT7_Augment_LivingForge"
+  ],
+  "DA_LuckyGloves": [
+    "DA_LuckyGloves",
+    "DA_LuckyGlovesPlus",
+    "TFT7_Augment_LuckyGloves",
+    "TFT7_Augment_LuckyGlovesPlus"
+  ],
+  "DA_LuxurySubscription": [
+    "DA_LuxurySubscription",
+    "TFT_Augment_LuxurySubscription"
+  ],
+  "DA_MagicRoll": [
+    "DA_MagicRoll",
+    "TFT_Augment_MagicRoll"
+  ],
+  "DA_MakeshiftArmorI": [
+    "DA_MakeshiftArmorI",
+    "TFT6_Augment_MakeshiftArmor1"
+  ],
+  "DA_MakeshiftArmorII": [
+    "DA_MakeshiftArmorII",
+    "TFT6_Augment_MakeshiftArmor2"
+  ],
+  "DA_MaliciousMonetization": [
+    "DA_MaliciousMonetization",
+    "TFT_Augment_MirroredMonetization"
+  ],
+  "DA_MaxBuild": [
+    "DA_MaxBuild",
+    "TFT_Augment_MaxBuild"
+  ],
+  "DA_Min_Max": [
+    "DA_Min_Max",
+    "TFT_Augment_MinMaxer"
+  ],
+  "DA_MissedConnections": [
+    "DA_MissedConnections",
+    "TFT9_Augment_MissedConnections"
+  ],
+  "DA_MoneyHungryPlus": [
+    "DA_MoneyHungryPlus"
+  ],
+  "DA_MoneyHungry_NotBroken": [
+    "DA_MoneyHungry_NotBroken",
+    "TFT_Augment_MoneyHungry"
+  ],
+  "DA_MoneyMonsoon": [
+    "DA_MoneyMonsoon",
+    "TFT_Augment_MoneyMonsoon"
+  ],
+  "DA_NoScoutNoPivot": [
+    "DA_NoScoutNoPivot",
+    "TFT_Augment_NoScoutNoPivot"
+  ],
+  "DA_OneBuffTwoBuff": [
+    "DA_OneBuffTwoBuff",
+    "TFT_Augment_OneBuffTwoBuff"
+  ],
+  "DA_OneTwoFive": [
+    "DA_OneTwoFive",
+    "TFT6_Augment_OneTwoFive"
+  ],
+  "DA_PandorasBench": [
+    "DA_PandorasBench",
+    "TFT7_Augment_PandorasBench"
+  ],
+  "DA_PandorasItemsI": [
+    "DA_PandorasItemsI",
+    "TFT6_Augment_PandorasItems"
+  ],
+  "DA_PandorasItemsIII": [
+    "DA_PandorasItemsIII",
+    "TFT9_Augment_PandorasRadiantBox"
+  ],
+  "DA_PandorasItemsIIMinus": [
+    "DA_PandorasItemsIIMinus",
+    "TFT9_Augment_PandorasItems2"
+  ],
+  "DA_PartialAscension": [
+    "DA_PartialAscension",
+    "TFT9_Augment_Commander_PartialAscension"
+  ],
+  "DA_PatienceIsAVirtue": [
+    "DA_PatienceIsAVirtue",
+    "TFT_Augment_PatienceIsAVirtue"
+  ],
+  "DA_PatientStudy": [
+    "DA_PatientStudy",
+    "TFT9_Augment_LearningFromExperience2"
+  ],
+  "DA_Pilfer": [
+    "DA_Pilfer",
+    "TFT_Augment_Pilfer"
+  ],
+  "DA_PlotArmor": [
+    "DA_PlotArmor",
+    "TFT_Augment_PlotArmor"
+  ],
+  "DA_PortableForge": [
+    "DA_PortableForge",
+    "TFT6_Augment_PortableForge"
+  ],
+  "DA_PrismaticDestiny": [
+    "DA_PrismaticDestiny",
+    "DA_PrismaticDestinyPlus",
+    "TFT_Augment_PrismaticDestiny"
+  ],
+  "DA_PrismaticTicket": [
+    "DA_PrismaticTicket",
+    "TFT6_Augment_GachaAddict"
+  ],
+  "DA_PromisedProtection": [
+    "DA_PromisedProtection"
+  ],
+  "DA_RadiantRascal": [
+    "DA_RadiantRascal",
+    "TFT9_Augment_RollTheDice"
+  ],
+  "DA_RadiantRelic": [
+    "DA_RadiantRelic",
+    "TFT6_Augment_RadiantRelics"
+  ],
+  "DA_Recombobulator": [
+    "DA_Recombobulator",
+    "TFT6_Augment_Recombobulator"
+  ],
+  "DA_Replication": [
+    "DA_Replication",
+    "TFT_Augment_Replication"
+  ],
+  "DA_Retribution": [
+    "DA_Retribution",
+    "TFT_Augment_Retribution"
+  ],
+  "DA_RollingForDays": [
+    "DA_RollingForDays",
+    "TFT9_Augment_Commander_RollingForDays"
+  ],
+  "DA_SalvageBin": [
+    "DA_SalvageBin",
+    "DA_SalvageBinPlus",
+    "TFT6_Augment_SalvageBin",
+    "TFT6_Augment_SalvageBinHR",
+    "TFT8_Augment_SalvageBinPlus"
+  ],
+  "DA_SeraphimsStaff": [
+    "DA_SeraphimsStaff",
+    "TFT_Augment_SeraphimsStaff"
+  ],
+  "DA_ShimmerscaleEssence": [
+    "DA_ShimmerscaleEssence",
+    "TFT_Augment_ShimmerscaleEssence"
+  ],
+  "DA_ShoppingSpree": [
+    "DA_ShoppingSpree",
+    "TFT9_Augment_HighEndSector",
+    "TFT9_Augment_Legend_HighEndSector"
+  ],
+  "DA_SilverDestiny": [
+    "DA_SilverDestiny",
+    "DA_SilverDestinyPlus",
+    "DA_SilverDestinyPlusPlus",
+    "TFT_Augment_SilverDestiny",
+    "TFT_Augment_SilverDestinyPlus",
+    "TFT_Augment_SilverDestinyPlusPlus"
+  ],
+  "DA_SilverSpoon": [
+    "DA_SilverSpoon",
+    "TFT9_Augment_SilverSpoon"
+  ],
+  "DA_Slammin": [
+    "DA_Slammin",
+    "DA_SlamminPlus",
+    "TFT11_Augment_Slammin",
+    "TFT11_Augment_Slammin_Plus"
+  ],
+  "DA_SliceOfLife": [
+    "DA_SliceOfLife",
+    "TFT_Augment_SliceOfLife"
+  ],
+  "DA_SlightlyMagicRoll": [
+    "DA_SlightlyMagicRoll",
+    "TFT_Augment_MagicRollMinus"
+  ],
+  "DA_SmallGrabBag": [
+    "DA_SmallGrabBag",
+    "TFT_Augment_SmallGrabBag"
+  ],
+  "DA_SoloLeveling": [
+    "DA_SoloLeveling",
+    "TFT_Augment_SoloLeveling"
+  ],
+  "DA_SoloPlate": [
+    "DA_SoloPlate",
+    "TFT_Augment_ItemGargoyleStoneplate"
+  ],
+  "DA_SoulAwakening": [
+    "DA_SoulAwakening",
+    "TFT_Augment_AwakenedSoul"
+  ],
+  "DA_SpeedyDoubleKill": [
+    "DA_SpeedyDoubleKill",
+    "TFT_Augment_SpeedyDoubleKill"
+  ],
+  "DA_SpiritOfRedemption": [
+    "DA_SpiritOfRedemption",
+    "TFT_Augment_ItemSpiritVisage"
+  ],
+  "DA_SpreadingRoots": [
+    "DA_SpreadingRoots",
+    "DA_SpreadingRootsPlus",
+    "TFT_Augment_SpreadingRoots",
+    "TFT_Augment_SpreadingRootsPlus"
+  ],
+  "DA_Staffsmith": [
+    "DA_Staffsmith",
+    "TFT_Augment_ForgeRod"
+  ],
+  "DA_StandUnited": [
+    "DA_StandUnited",
+    "TFT6_Augment_Diversify1"
+  ],
+  "DA_SweetTreats": [
+    "DA_SweetTreats",
+    "TFT_Augment_SweetTreats"
+  ],
+  "DA_SwordOverflow": [
+    "DA_SwordOverflow",
+    "TFT_Augment_SwordOverflow"
+  ],
+  "DA_Swordsmith": [
+    "DA_Swordsmith",
+    "TFT_Augment_ForgeSword"
+  ],
+  "DA_TacticiansKitchen": [
+    "DA_TacticiansKitchen",
+    "TFT_Augment_TacticiansKitchen"
+  ],
+  "DA_TeamBuilding": [
+    "DA_TeamBuilding",
+    "TFT9_Augment_ArmyBuilding"
+  ],
+  "DA_TheGoldenDragon": [
+    "DA_TheGoldenDragon",
+    "TFT_Augment_TheGoldenDragon"
+  ],
+  "DA_TheTower": [
+    "DA_TheTower",
+    "TFT_Augment_TheTower"
+  ],
+  "DA_TheTraitTree": [
+    "DA_TheTraitTree",
+    "DA_TheTraitTreePlus",
+    "TFT_Augment_TraitTree",
+    "TFT_Augment_TraitTreePlus"
+  ],
+  "DA_TimeSkip": [
+    "DA_TimeSkip",
+    "TFT_Augment_TimeSkip"
+  ],
+  "DA_TonsOfStatsI": [
+    "DA_TonsOfStatsI",
+    "DA_TonsOfStatsII",
+    "TFT9_Augment_TonsOfStats"
+  ],
+  "DA_TradeSector": [
+    "DA_TradeSector",
+    "DA_TradeSectorPlus",
+    "TFT6_Augment_TradeSector"
+  ],
+  "DA_TwinGuardians": [
+    "DA_TwinGuardians",
+    "TFT_Augment_TwinGuardians"
+  ],
+  "DA_URF": [
+    "DA_URF",
+    "TFT16_Augment_UltraRapidFire"
+  ],
+  "DA_UpwardMobility": [
+    "DA_UpwardMobility",
+    "TFT_Augment_UpwardMobility"
+  ],
+  "DA_UrfsGrabBag": [
+    "DA_UrfsGrabBag",
+    "TFT7_Augment_UrfsGrabBag2"
+  ],
+  "DA_WandOverflow": [
+    "DA_WandOverflow",
+    "TFT_Augment_WandOverflow"
+  ],
+  "DA_Warpath": [
+    "DA_Warpath",
+    "TFT_Augment_Warpath"
+  ],
+  "DA_WeStickTogether": [
+    "DA_WeStickTogether",
+    "TFT_Augment_WeStickTogether"
+  ],
+  "DA_WorththeWait": [
+    "DA_WorththeWait",
+    "TFT_Augment_WorthTheWaitGold"
+  ],
+  "DA_WorththeWaitII": [
+    "DA_WorththeWaitII",
+    "TFT_Augment_WorthTheWaitPrismatic"
+  ],
+  "DA_WovenMagic": [
+    "DA_WovenMagic",
+    "TFT_Augment_TheVidalion"
+  ],
+  "DA_YoungAndWildAndFree": [
+    "DA_YoungAndWildAndFree",
+    "TFT9_Augment_YoungAndWildAndFree"
+  ],
+  "TFT10_Augment_CrashTestDummies": [
+    "TFT10_Augment_CrashTestDummies"
+  ],
+  "TFT10_Augment_FullyAdapted": [
+    "TFT10_Augment_FullyAdapted"
+  ],
+  "TFT10_Augment_LittleBuddies": [
+    "TFT10_Augment_LittleBuddies"
+  ],
+  "TFT10_Augment_Scapegoat": [
+    "TFT10_Augment_Scapegoat"
+  ],
+  "TFT11_Augment_AtWhatCost": [
+    "TFT11_Augment_AtWhatCost"
+  ],
+  "TFT11_Augment_BloodBank": [
+    "TFT11_Augment_BloodBank"
+  ],
+  "TFT11_Augment_OverEncumbered": [
+    "TFT11_Augment_OverEncumbered"
+  ],
+  "TFT11_Augment_Prizefighter": [
+    "TFT11_Augment_Prizefighter"
+  ],
+  "TFT11_Augment_RadiantRefactor": [
+    "TFT11_Augment_RadiantRefactor"
+  ],
+  "TFT11_Augment_RainingGold": [
+    "TFT11_Augment_RainingGold",
+    "TFT11_Augment_RainingGoldPlus"
+  ],
+  "TFT11_Augment_Reinfourcement": [
+    "TFT11_Augment_Reinfourcement"
+  ],
+  "TFT11_Augment_ScoreboardScrapper": [
+    "TFT11_Augment_ScoreboardScrapper"
+  ],
+  "TFT11_Augment_TinyButDeadly": [
+    "TFT11_Augment_TinyButDeadly"
+  ],
+  "TFT6_Augment_CyberneticUplink3": [
+    "TFT6_Augment_CyberneticUplink3"
+  ],
+  "TFT6_Augment_Distancing": [
+    "TFT6_Augment_Distancing"
+  ],
+  "TFT6_Augment_Distancing2": [
+    "TFT6_Augment_Distancing2"
+  ],
+  "TFT6_Augment_ForceOfNature": [
+    "TFT6_Augment_ForceOfNature",
+    "TFT6_Augment_ForceOfNaturePlus"
+  ],
+  "TFT6_Augment_Keepers1": [
+    "TFT6_Augment_Keepers1"
+  ],
+  "TFT6_Augment_Keepers2": [
+    "TFT6_Augment_Keepers2"
+  ],
+  "TFT6_Augment_SecondWind1": [
+    "TFT6_Augment_SecondWind1"
+  ],
+  "TFT6_Augment_SecondWind2": [
+    "TFT6_Augment_SecondWind2"
+  ],
+  "TFT6_Augment_SunfireBoard": [
+    "TFT6_Augment_SunfireBoard"
+  ],
+  "TFT6_Augment_ThriftShop": [
+    "TFT6_Augment_ThriftShop"
+  ],
+  "TFT6_Augment_TinyTitans": [
+    "TFT6_Augment_TinyTitans"
+  ],
+  "TFT6_Augment_Twins2": [
+    "TFT6_Augment_Twins2"
+  ],
+  "TFT7_Augment_AFK": [
+    "TFT7_Augment_AFK"
+  ],
+  "TFT7_Augment_BestFriends1": [
+    "TFT7_Augment_BestFriends1"
+  ],
+  "TFT7_Augment_BestFriends2": [
+    "TFT7_Augment_BestFriends2"
+  ],
+  "TFT7_Augment_BigFriend": [
+    "TFT7_Augment_BigFriend"
+  ],
+  "TFT7_Augment_BigFriend2": [
+    "TFT7_Augment_BigFriend2"
+  ],
+  "TFT7_Augment_CursedCrown": [
+    "TFT7_Augment_CursedCrown"
+  ],
+  "TFT7_Augment_Preparation": [
+    "TFT7_Augment_Preparation"
+  ],
+  "TFT7_Augment_Preparation2": [
+    "TFT7_Augment_Preparation2"
+  ],
+  "TFT9_Augment_AllThatShimmers": [
+    "TFT9_Augment_AllThatShimmers",
+    "TFT_Augment_AllThatShimmersPlus"
+  ],
+  "TFT9_Augment_BardPlaybook3": [
+    "TFT9_Augment_BardPlaybook3"
+  ],
+  "TFT9_Augment_Commander_FinalAscension": [
+    "TFT9_Augment_Commander_FinalAscension"
+  ],
+  "TFT9_Augment_Commander_TeamingUp1": [
+    "TFT9_Augment_Commander_TeamingUp1"
+  ],
+  "TFT9_Augment_DravenSpoilsOfWar": [
+    "TFT9_Augment_DravenSpoilsOfWar"
+  ],
+  "TFT9_Augment_DravenSpoilsOfWar2": [
+    "TFT9_Augment_DravenSpoilsOfWar2"
+  ],
+  "TFT9_Augment_DravenSpoilsOfWar3": [
+    "TFT9_Augment_DravenSpoilsOfWar3"
+  ],
+  "TFT9_Augment_OneTwosThree": [
+    "TFT9_Augment_OneTwosThree"
+  ],
+  "TFT9_Augment_PumpingUp": [
+    "TFT9_Augment_PumpingUp"
+  ],
+  "TFT9_Augment_PumpingUp2": [
+    "TFT9_Augment_PumpingUp2"
+  ],
+  "TFT9_Augment_PumpingUp3": [
+    "TFT9_Augment_PumpingUp3"
+  ],
+  "TFT9_Augment_RiskyMoves": [
+    "TFT9_Augment_RiskyMoves"
+  ],
+  "TFT9_Augment_StarsAreBorn": [
+    "TFT9_Augment_StarsAreBorn"
+  ],
+  "TFT9_Augment_StarterKit": [
+    "TFT9_Augment_StarterKit"
+  ],
+  "TFT9_Augment_TiniestTitanPlus": [
+    "TFT9_Augment_TiniestTitanPlus"
+  ],
+  "TFT9_Augment_YouHaveMyBow": [
+    "TFT9_Augment_YouHaveMyBow"
+  ],
+  "TFT_Augment_AimForTheTop": [
+    "TFT_Augment_AimForTheTop"
+  ],
+  "TFT_Augment_AnExaltedAdventure": [
+    "TFT_Augment_AnExaltedAdventure"
+  ],
+  "TFT_Augment_AnotherOne": [
+    "TFT_Augment_AnotherOne",
+    "TFT_Augment_AnotherOnePlus"
+  ],
+  "TFT_Augment_AuraFarming": [
+    "TFT_Augment_AuraFarming"
+  ],
+  "TFT_Augment_BackupDancers": [
+    "TFT_Augment_BackupDancers"
+  ],
+  "TFT_Augment_BlazingSoul": [
+    "TFT_Augment_BlazingSoul"
+  ],
+  "TFT_Augment_BlazingSoul2": [
+    "TFT_Augment_BlazingSoul2"
+  ],
+  "TFT_Augment_BloodRage": [
+    "TFT_Augment_BloodRage"
+  ],
+  "TFT_Augment_BoosterPackPlusPlus": [
+    "TFT_Augment_BoosterPackPlusPlus"
+  ],
+  "TFT_Augment_ChaosEvolution": [
+    "TFT_Augment_ChaosEvolution"
+  ],
+  "TFT_Augment_ChargeTransfer1": [
+    "TFT_Augment_ChargeTransfer1"
+  ],
+  "TFT_Augment_ChargeTransfer2": [
+    "TFT_Augment_ChargeTransfer2"
+  ],
+  "TFT_Augment_ClimbTheLadder1": [
+    "TFT_Augment_ClimbTheLadder1"
+  ],
+  "TFT_Augment_ClimbTheLadder2": [
+    "TFT_Augment_ClimbTheLadder2"
+  ],
+  "TFT_Augment_CloningFacility": [
+    "TFT_Augment_CloningFacility"
+  ],
+  "TFT_Augment_ComponentQuestRod": [
+    "TFT_Augment_ComponentQuestRod"
+  ],
+  "TFT_Augment_CosmicRestart": [
+    "TFT_Augment_CosmicRestart"
+  ],
+  "TFT_Augment_Crossfire2": [
+    "TFT_Augment_Crossfire2"
+  ],
+  "TFT_Augment_CrownguardSpirit": [
+    "TFT_Augment_CrownguardSpirit"
+  ],
+  "TFT_Augment_Dhampyr1": [
+    "TFT_Augment_Dhampyr1"
+  ],
+  "TFT_Augment_EfficientShopper": [
+    "TFT_Augment_EfficientShopper"
+  ],
+  "TFT_Augment_EvilBeyondMeasure": [
+    "TFT_Augment_EvilBeyondMeasure"
+  ],
+  "TFT_Augment_EyeForAnEye": [
+    "TFT_Augment_EyeForAnEye",
+    "TFT_Augment_EyeForAnEyePlus"
+  ],
+  "TFT_Augment_FeedTheFlames": [
+    "TFT_Augment_FeedTheFlames"
+  ],
+  "TFT_Augment_FiresalePlus": [
+    "TFT_Augment_FiresalePlus"
+  ],
+  "TFT_Augment_FoodfightTactics": [
+    "TFT_Augment_FoodfightTactics"
+  ],
+  "TFT_Augment_ForwardThinking": [
+    "TFT_Augment_ForwardThinking"
+  ],
+  "TFT_Augment_FuriousBlows": [
+    "TFT_Augment_FuriousBlows"
+  ],
+  "TFT_Augment_GoldForDummies": [
+    "TFT_Augment_GoldForDummies"
+  ],
+  "TFT_Augment_GoldenQuest": [
+    "TFT_Augment_GoldenQuest"
+  ],
+  "TFT_Augment_Golemify": [
+    "TFT_Augment_Golemify"
+  ],
+  "TFT_Augment_GuardbreakerSpirit": [
+    "TFT_Augment_GuardbreakerSpirit"
+  ],
+  "TFT_Augment_HeadStart": [
+    "TFT_Augment_HeadStart"
+  ],
+  "TFT_Augment_HeavyIsTheCrown": [
+    "TFT_Augment_HeavyIsTheCrown"
+  ],
+  "TFT_Augment_HeftyRolls": [
+    "TFT_Augment_HeftyRolls"
+  ],
+  "TFT_Augment_HighVoltage": [
+    "TFT_Augment_HighVoltage"
+  ],
+  "TFT_Augment_HomeCooking": [
+    "TFT_Augment_HomeCooking"
+  ],
+  "TFT_Augment_HowlingGale": [
+    "TFT_Augment_HowlingGale"
+  ],
+  "TFT_Augment_Incoming": [
+    "TFT_Augment_Incoming"
+  ],
+  "TFT_Augment_ItemCollector1": [
+    "TFT_Augment_ItemCollector1"
+  ],
+  "TFT_Augment_ItemCollector2": [
+    "TFT_Augment_ItemCollector2"
+  ],
+  "TFT_Augment_JustSlayer": [
+    "TFT_Augment_JustSlayer"
+  ],
+  "TFT_Augment_LastSecondSave": [
+    "TFT_Augment_LastSecondSave"
+  ],
+  "TFT_Augment_Lineup": [
+    "TFT_Augment_Lineup"
+  ],
+  "TFT_Augment_Misfits": [
+    "TFT_Augment_Misfits"
+  ],
+  "TFT_Augment_Moonlight": [
+    "TFT_Augment_Moonlight"
+  ],
+  "TFT_Augment_MuseumHeist": [
+    "TFT_Augment_MuseumHeist"
+  ],
+  "TFT_Augment_NineLives": [
+    "TFT_Augment_NineLives"
+  ],
+  "TFT_Augment_NobleSacrifice": [
+    "TFT_Augment_NobleSacrifice"
+  ],
+  "TFT_Augment_Overheal": [
+    "TFT_Augment_Overheal"
+  ],
+  "TFT_Augment_Placebo": [
+    "TFT_Augment_Placebo",
+    "TFT_Augment_PlaceboPlus"
+  ],
+  "TFT_Augment_PocketRecombobulator": [
+    "TFT_Augment_PocketRecombobulator"
+  ],
+  "TFT_Augment_Protagonist": [
+    "TFT_Augment_Protagonist"
+  ],
+  "TFT_Augment_PsychicForge": [
+    "TFT_Augment_PsychicForge"
+  ],
+  "TFT_Augment_Pyromaniac": [
+    "TFT_Augment_Pyromaniac"
+  ],
+  "TFT_Augment_QualityOverQuantity": [
+    "TFT_Augment_QualityOverQuantity"
+  ],
+  "TFT_Augment_QuietQuitting": [
+    "TFT_Augment_QuietQuitting"
+  ],
+  "TFT_Augment_RerollTransfer": [
+    "TFT_Augment_RerollTransfer"
+  ],
+  "TFT_Augment_RestartMission": [
+    "TFT_Augment_RestartMission"
+  ],
+  "TFT_Augment_RiggedShopPlus": [
+    "TFT_Augment_RiggedShopPlus"
+  ],
+  "TFT_Augment_SavingsAccount": [
+    "TFT_Augment_SavingsAccount"
+  ],
+  "TFT_Augment_ShojinSpirit": [
+    "TFT_Augment_ShojinSpirit"
+  ],
+  "TFT_Augment_SideEffects": [
+    "TFT_Augment_SideEffects"
+  ],
+  "TFT_Augment_SizeMatters": [
+    "TFT_Augment_SizeMatters"
+  ],
+  "TFT_Augment_SpiritLink1": [
+    "TFT_Augment_SpiritLink1"
+  ],
+  "TFT_Augment_StoryOfSeven": [
+    "TFT_Augment_StoryOfSeven"
+  ],
+  "TFT_Augment_SubscriptionService": [
+    "TFT_Augment_SubscriptionService"
+  ],
+  "TFT_Augment_Survivor": [
+    "TFT_Augment_Survivor"
+  ],
+  "TFT_Augment_TableScraps": [
+    "TFT_Augment_TableScraps"
+  ],
+  "TFT_Augment_TeslaCoil": [
+    "TFT_Augment_TeslaCoil"
+  ],
+  "TFT_Augment_TheDarkinBlade": [
+    "TFT_Augment_TheDarkinBlade"
+  ],
+  "TFT_Augment_ThornPlatedArmor": [
+    "TFT_Augment_ThornPlatedArmor"
+  ],
+  "TFT_Augment_TitanicTitan": [
+    "TFT_Augment_TitanicTitan"
+  ],
+  "TFT_Augment_TombRaider1": [
+    "TFT_Augment_TombRaider1"
+  ],
+  "TFT_Augment_TombRaider2": [
+    "TFT_Augment_TombRaider2"
+  ],
+  "TFT_Augment_TreasureHunt": [
+    "TFT_Augment_TreasureHunt"
+  ],
+  "TFT_Augment_Trifecta1": [
+    "TFT_Augment_Trifecta1"
+  ],
+  "TFT_Augment_Trifecta2": [
+    "TFT_Augment_Trifecta2"
+  ],
+  "TFT_Augment_TwoMuchValue": [
+    "TFT_Augment_TwoMuchValue"
+  ],
+  "TFT_Augment_TwoTanky": [
+    "TFT_Augment_TwoTanky"
+  ],
+  "TFT_Augment_TwoTrick": [
+    "TFT_Augment_TwoTrick"
+  ],
+  "TFT_Augment_Underdogs": [
+    "TFT_Augment_Underdogs"
+  ],
+  "TFT_Augment_Unforgotten": [
+    "TFT_Augment_Unforgotten"
+  ],
+  "TFT_Augment_UnlimitedPower": [
+    "TFT_Augment_UnlimitedPower"
+  ],
+  "TFT_Augment_UrfsGambit": [
+    "TFT_Augment_UrfsGambit"
+  ],
+  "TFT_Augment_WarmogsBuckle": [
+    "TFT_Augment_WarmogsBuckle"
+  ],
+  "TFT_Augment_WaterLotus1": [
+    "TFT_Augment_WaterLotus1"
+  ],
+  "TFT_Augment_WaterLotus2": [
+    "TFT_Augment_WaterLotus2"
+  ],
+  "TFT_Augment_Waverider": [
+    "TFT_Augment_Waverider"
+  ],
+  "TFT_Augment_WinOut": [
+    "TFT_Augment_WinOut"
+  ]
+}

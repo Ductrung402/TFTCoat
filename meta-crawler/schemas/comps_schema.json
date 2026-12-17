@@ -1,0 +1,117 @@
+{
+  "name": "CoachingTFT Meta Comps",
+  "baseSelector": "article.meta-comp",
+  "fields": [
+    {
+      "name": "comp_id",
+      "type": "attribute",
+      "attribute": "id"
+    },
+    {
+      "name": "class_name",
+      "type": "attribute",
+      "attribute": "class"
+    },
+    {
+      "name": "tier",
+      "selector": ".tier-badge",
+      "type": "text"
+    },
+    {
+      "name": "name",
+      "selector": ".comp-title h2",
+      "type": "text"
+    },
+    {
+      "name": "tags",
+      "selector": ".comp-tags span",
+      "type": "list",
+      "fields": [
+        {
+          "name": "text",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "traits",
+      "selector": ".comp-traits .comp-trait-chip",
+      "type": "list",
+      "fields": [
+        {
+          "name": "aria_label",
+          "type": "attribute",
+          "attribute": "aria-label"
+        },
+        {
+          "name": "count",
+          "selector": "b",
+          "type": "text"
+        },
+        {
+          "name": "icon_src",
+          "selector": "img",
+          "type": "attribute",
+          "attribute": "src"
+        }
+      ]
+    },
+    {
+      "name": "units",
+      "selector": ".champion-strip .champion-tile",
+      "type": "nested_list",
+      "fields": [
+        {
+          "name": "name",
+          "type": "attribute",
+          "attribute": "title"
+        },
+        {
+          "name": "label",
+          "selector": "> span",
+          "type": "text"
+        },
+        {
+          "name": "cost_class",
+          "type": "attribute",
+          "attribute": "class"
+        },
+        {
+          "name": "stars_label",
+          "selector": ".star-row",
+          "type": "attribute",
+          "attribute": "aria-label"
+        },
+        {
+          "name": "stars_text",
+          "selector": ".star-row",
+          "type": "text"
+        },
+        {
+          "name": "img_src",
+          "selector": ".champion-icon img",
+          "type": "attribute",
+          "attribute": "src"
+        },
+        {
+          "name": "items",
+          "selector": ".tile-items .tile-item",
+          "type": "nested_list",
+          "fields": [
+            {
+              "name": "title",
+              "type": "attribute",
+              "attribute": "title"
+            },
+            {
+              "name": "img_src",
+              "selector": "img",
+              "type": "attribute",
+              "attribute": "src"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

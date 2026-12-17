@@ -1,0 +1,20 @@
+{
+  "modelFile": "tft_augment_cls.onnx",
+  "classesFile": "classes_augment_visual.txt",
+  "inputName": "input",
+  "outputName": "probs",
+  "inputShape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "colorOrder": "RGB",
+  "valueRange": [
+    0.0,
+    1.0
+  ],
+  "outputType": "softmax_probabilities",
+  "numClasses": 320,
+  "opset": 17
+}

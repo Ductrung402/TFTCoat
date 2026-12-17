@@ -1,0 +1,3670 @@
+{
+  "patch": "19.1c",
+  "syncedAt": 1797478562809,
+  "champions": [
+    {
+      "id": "TFT_Unit_Lillia",
+      "plannerCode": "001",
+      "gameKeys": [
+        "TFT_Lillia",
+        "Lillia"
+      ],
+      "name": {
+        "vi": "Lillia",
+        "en": "Lillia"
+      },
+      "cost": 1,
+      "traits": [
+        "Trait_Vanguard",
+        "Trait_Starlight"
+      ],
+      "role": "Tank",
+      "damageType": "magic",
+      "range": 1,
+      "iconUrl": null,
+      "stats": {
+        "hp": 700,
+        "armor": 40,
+        "mr": 40,
+        "ad": 45,
+        "as": 0.6,
+        "crit": 0.25,
+        "mana": 90,
+        "initialMana": 30
+      },
+      "recommendedItems": [
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_RedBuff"
+      ],
+      "unlockRule": null,
+      "tier": "B"
+    },
+    {
+      "id": "TFT_Unit_Kennen",
+      "plannerCode": "002",
+      "gameKeys": [
+        "TFT_Kennen",
+        "Kennen"
+      ],
+      "name": {
+        "vi": "Kennen",
+        "en": "Kennen"
+      },
+      "cost": 1,
+      "traits": [
+        "Trait_Vanguard",
+        "Trait_Neon"
+      ],
+      "role": "Tank",
+      "damageType": "magic",
+      "range": 1,
+      "iconUrl": null,
+      "stats": {
+        "hp": 680,
+        "armor": 38,
+        "mr": 38,
+        "ad": 45,
+        "as": 0.6,
+        "crit": 0.25,
+        "mana": 85,
+        "initialMana": 25
+      },
+      "recommendedItems": [
+        "TFT_Item_IonicSpark",
+        "TFT_Item_RedBuff",
+        "TFT_Item_GargoyleStoneplate"
+      ],
+      "unlockRule": null,
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Unit_Annie",
+      "plannerCode": "003",
+      "gameKeys": [
+        "TFT_Annie",
+        "Annie"
+      ],
+      "name": {
+        "vi": "Annie",
+        "en": "Annie"
+      },
+      "cost": 1,
+      "traits": [
+        "Trait_Arcanist"
+      ],
+      "role": "Caster",
+      "damageType": "magic",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 520,
+        "armor": 20,
+        "mr": 20,
+        "ad": 40,
+        "as": 0.7,
+        "crit": 0.25,
+        "mana": 50,
+        "initialMana": 0
+      },
+      "recommendedItems": [
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_GuinsoosRageblade",
+        "TFT_Item_JeweledGauntlet"
+      ],
+      "unlockRule": null,
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Unit_Jinx",
+      "plannerCode": "004",
+      "gameKeys": [
+        "TFT_Jinx",
+        "Jinx"
+      ],
+      "name": {
+        "vi": "Jinx",
+        "en": "Jinx"
+      },
+      "cost": 1,
+      "traits": [
+        "Trait_Marksman",
+        "Trait_Neon"
+      ],
+      "role": "Marksman",
+      "damageType": "physical",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 510,
+        "armor": 20,
+        "mr": 20,
+        "ad": 52,
+        "as": 0.75,
+        "crit": 0.25,
+        "mana": 60,
+        "initialMana": 10
+      },
+      "recommendedItems": [
+        "TFT_Item_GuinsoosRageblade",
+        "TFT_Item_InfinityEdge",
+        "TFT_Item_LastWhisper"
+      ],
+      "unlockRule": null,
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Unit_Seraphine",
+      "plannerCode": "005",
+      "gameKeys": [
+        "TFT_Seraphine",
+        "Seraphine",
+        "TFT_Seraphine_Alt"
+      ],
+      "formGroup": "seraphine",
+      "name": {
+        "vi": "Seraphine",
+        "en": "Seraphine"
+      },
+      "cost": 2,
+      "traits": [
+        "Trait_Arcanist",
+        "Trait_Starlight"
+      ],
+      "role": "Caster",
+      "damageType": "magic",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 600,
+        "armor": 22,
+        "mr": 22,
+        "ad": 42,
+        "as": 0.7,
+        "crit": 0.25,
+        "mana": 75,
+        "initialMana": 20
+      },
+      "recommendedItems": [
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_Morellonomicon",
+        "TFT_Item_RabadonsDeathcap"
+      ],
+      "unlockRule": null,
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Unit_Senna",
+      "plannerCode": "006",
+      "gameKeys": [
+        "TFT_Senna",
+        "Senna"
+      ],
+      "name": {
+        "vi": "Senna",
+        "en": "Senna"
+      },
+      "cost": 2,
+      "traits": [
+        "Trait_Marksman",
+        "Trait_Neon"
+      ],
+      "role": "Marksman",
+      "damageType": "physical",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 590,
+        "armor": 22,
+        "mr": 22,
+        "ad": 58,
+        "as": 0.75,
+        "crit": 0.25,
+        "mana": 65,
+        "initialMana": 15
+      },
+      "recommendedItems": [
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_InfinityEdge",
+        "TFT_Item_LastWhisper"
+      ],
+      "unlockRule": null,
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Unit_Gnar",
+      "plannerCode": "007",
+      "gameKeys": [
+        "TFT_Gnar",
+        "Gnar",
+        "TFT_GnarSmall"
+      ],
+      "formGroup": "gnar",
+      "name": {
+        "vi": "Gnar",
+        "en": "Gnar"
+      },
+      "cost": 2,
+      "traits": [
+        "Trait_Vanguard",
+        "Trait_Slayer"
+      ],
+      "role": "Fighter",
+      "damageType": "physical",
+      "range": 2,
+      "iconUrl": null,
+      "stats": {
+        "hp": 740,
+        "armor": 38,
+        "mr": 38,
+        "ad": 58,
+        "as": 0.7,
+        "crit": 0.25,
+        "mana": 70,
+        "initialMana": 20
+      },
+      "recommendedItems": [
+        "TFT_Item_TitansResolve",
+        "TFT_Item_Bloodthirster",
+        "TFT_Item_SteraksGage"
+      ],
+      "unlockRule": null,
+      "tier": "B"
+    },
+    {
+      "id": "TFT_Unit_Neeko",
+      "plannerCode": "008",
+      "gameKeys": [
+        "TFT_Neeko",
+        "Neeko"
+      ],
+      "name": {
+        "vi": "Neeko",
+        "en": "Neeko"
+      },
+      "cost": 3,
+      "traits": [
+        "Trait_Vanguard",
+        "Trait_Starlight"
+      ],
+      "role": "Tank",
+      "damageType": "magic",
+      "range": 1,
+      "iconUrl": null,
+      "stats": {
+        "hp": 900,
+        "armor": 48,
+        "mr": 48,
+        "ad": 55,
+        "as": 0.65,
+        "crit": 0.25,
+        "mana": 90,
+        "initialMana": 35
+      },
+      "recommendedItems": [
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_Crownguard",
+        "TFT_Item_IonicSpark"
+      ],
+      "unlockRule": null,
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Unit_Ekko",
+      "plannerCode": "009",
+      "gameKeys": [
+        "TFT_Ekko",
+        "Ekko"
+      ],
+      "name": {
+        "vi": "Ekko",
+        "en": "Ekko"
+      },
+      "cost": 3,
+      "traits": [
+        "Trait_Vanguard",
+        "Trait_Neon"
+      ],
+      "role": "Tank",
+      "damageType": "magic",
+      "range": 1,
+      "iconUrl": null,
+      "stats": {
+        "hp": 880,
+        "armor": 45,
+        "mr": 45,
+        "ad": 54,
+        "as": 0.68,
+        "crit": 0.25,
+        "mana": 80,
+        "initialMana": 30
+      },
+      "recommendedItems": [
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_IonicSpark",
+        "TFT_Item_Redemption"
+      ],
+      "unlockRule": null,
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Unit_Lulu",
+      "plannerCode": "00a",
+      "gameKeys": [
+        "TFT_Lulu",
+        "Lulu"
+      ],
+      "name": {
+        "vi": "Lulu",
+        "en": "Lulu"
+      },
+      "cost": 3,
+      "traits": [
+        "Trait_Arcanist",
+        "Trait_Hyperbeat"
+      ],
+      "role": "Caster",
+      "damageType": "magic",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 660,
+        "armor": 24,
+        "mr": 24,
+        "ad": 45,
+        "as": 0.72,
+        "crit": 0.25,
+        "mana": 55,
+        "initialMana": 15
+      },
+      "recommendedItems": [
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_GuinsoosRageblade",
+        "TFT_Item_RabadonsDeathcap"
+      ],
+      "unlockRule": null,
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Unit_Ahri",
+      "plannerCode": "00b",
+      "gameKeys": [
+        "TFT_Ahri",
+        "Ahri"
+      ],
+      "name": {
+        "vi": "Ahri",
+        "en": "Ahri"
+      },
+      "cost": 4,
+      "traits": [
+        "Trait_Arcanist",
+        "Trait_Starlight"
+      ],
+      "role": "Caster",
+      "damageType": "magic",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 850,
+        "armor": 30,
+        "mr": 30,
+        "ad": 50,
+        "as": 0.75,
+        "crit": 0.25,
+        "mana": 45,
+        "initialMana": 15
+      },
+      "recommendedItems": [
+        "TFT_Item_BlueBuff",
+        "TFT_Item_JeweledGauntlet",
+        "TFT_Item_HextechGunblade"
+      ],
+      "unlockRule": null,
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Unit_Caitlyn",
+      "plannerCode": "00c",
+      "gameKeys": [
+        "TFT_Caitlyn",
+        "Caitlyn"
+      ],
+      "name": {
+        "vi": "Caitlyn",
+        "en": "Caitlyn"
+      },
+      "cost": 4,
+      "traits": [
+        "Trait_Marksman",
+        "Trait_Neon"
+      ],
+      "role": "Marksman",
+      "damageType": "physical",
+      "range": 5,
+      "iconUrl": null,
+      "stats": {
+        "hp": 780,
+        "armor": 26,
+        "mr": 26,
+        "ad": 75,
+        "as": 0.8,
+        "crit": 0.25,
+        "mana": 80,
+        "initialMana": 20
+      },
+      "recommendedItems": [
+        "TFT_Item_InfinityEdge",
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_LastWhisper"
+      ],
+      "unlockRule": null,
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Unit_Akali",
+      "plannerCode": "00d",
+      "gameKeys": [
+        "TFT_Akali",
+        "Akali",
+        "TFT_Akali_Neon"
+      ],
+      "formGroup": "akali",
+      "name": {
+        "vi": "Akali",
+        "en": "Akali"
+      },
+      "cost": 4,
+      "traits": [
+        "Trait_Slayer",
+        "Trait_Starlight"
+      ],
+      "role": "Assassin",
+      "damageType": "physical",
+      "range": 1,
+      "iconUrl": null,
+      "stats": {
+        "hp": 920,
+        "armor": 36,
+        "mr": 36,
+        "ad": 72,
+        "as": 0.85,
+        "crit": 0.25,
+        "mana": 60,
+        "initialMana": 20
+      },
+      "recommendedItems": [
+        "TFT_Item_Bloodthirster",
+        "TFT_Item_GuardianAngel",
+        "TFT_Item_UnstableConcoction"
+      ],
+      "unlockRule": {
+        "description": {
+          "vi": "Đạt tổng 10 cấp sao tướng Ánh Sao trên sân để mở khóa dạng nâng cấp.",
+          "en": "Reach 10 total star levels of Starlight units on board to unlock."
+        },
+        "requiredTrait": "Trait_Starlight",
+        "requiredStars": 10,
+        "tokens": [
+          {
+            "kind": "stars",
+            "value": 10
+          },
+          {
+            "kind": "trait",
+            "traitId": "Trait_Starlight"
+          }
+        ]
+      },
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Unit_Blitzcrank",
+      "plannerCode": "00e",
+      "gameKeys": [
+        "TFT_Blitzcrank",
+        "Blitzcrank"
+      ],
+      "name": {
+        "vi": "Blitzcrank",
+        "en": "Blitzcrank"
+      },
+      "cost": 4,
+      "traits": [
+        "Trait_Vanguard",
+        "Trait_Collab"
+      ],
+      "role": "Tank",
+      "damageType": "magic",
+      "range": 1,
+      "iconUrl": null,
+      "stats": {
+        "hp": 1120,
+        "armor": 60,
+        "mr": 60,
+        "ad": 60,
+        "as": 0.6,
+        "crit": 0.25,
+        "mana": 100,
+        "initialMana": 40
+      },
+      "recommendedItems": [
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_DragonsClaw",
+        "TFT_Item_BrambleVest"
+      ],
+      "unlockRule": null,
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Unit_Sona",
+      "plannerCode": "00f",
+      "gameKeys": [
+        "TFT_Sona",
+        "Sona",
+        "TFT_Sona_Kinetic",
+        "TFT_Sona_Ethereal"
+      ],
+      "formGroup": "sona",
+      "name": {
+        "vi": "Sona",
+        "en": "Sona"
+      },
+      "cost": 5,
+      "traits": [
+        "Trait_Arcanist",
+        "Trait_Hyperbeat"
+      ],
+      "role": "Specialist",
+      "damageType": "magic",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 920,
+        "armor": 35,
+        "mr": 35,
+        "ad": 55,
+        "as": 0.85,
+        "crit": 0.25,
+        "mana": 110,
+        "initialMana": 40
+      },
+      "recommendedItems": [
+        "TFT_Item_GuinsoosRageblade",
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_ArchangelsStaff"
+      ],
+      "unlockRule": null,
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Unit_Lucian",
+      "plannerCode": "010",
+      "gameKeys": [
+        "TFT_Lucian",
+        "Lucian"
+      ],
+      "name": {
+        "vi": "Lucian",
+        "en": "Lucian"
+      },
+      "cost": 5,
+      "traits": [
+        "Trait_Marksman",
+        "Trait_Collab"
+      ],
+      "role": "Marksman",
+      "damageType": "physical",
+      "range": 4,
+      "iconUrl": null,
+      "stats": {
+        "hp": 900,
+        "armor": 32,
+        "mr": 32,
+        "ad": 82,
+        "as": 0.9,
+        "crit": 0.25,
+        "mana": 90,
+        "initialMana": 30
+      },
+      "recommendedItems": [
+        "TFT_Item_InfinityEdge",
+        "TFT_Item_LastWhisper",
+        "TFT_Item_RapidFireCannon"
+      ],
+      "unlockRule": {
+        "description": {
+          "vi": "Đạt cấp 8 và kích hoạt ít nhất 4 tộc/hệ khác nhau.",
+          "en": "Reach Level 8 with at least 4 active traits."
+        },
+        "requiredLevel": 8,
+        "tokens": [
+          {
+            "kind": "level",
+            "value": 8
+          }
+        ]
+      },
+      "tier": "A"
+    }
+  ],
+  "traits": [
+    {
+      "id": "Trait_Vanguard",
+      "name": {
+        "vi": "Vệ Binh",
+        "en": "Vanguard"
+      },
+      "type": "class",
+      "countMode": "units",
+      "description": {
+        "vi": "Tăng Giáp và Kháng Phép cho toàn đội, tướng Vệ Binh nhận gấp đôi.",
+        "en": "Grants Armor and Magic Resist to allies; Vanguards gain double."
+      },
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze",
+          "effectSummary": "+25 Armor/MR"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver",
+          "effectSummary": "+55 Armor/MR"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold",
+          "effectSummary": "+100 Armor/MR"
+        }
+      ],
+      "emblemItemId": "TFT_Item_Emblem_Vanguard"
+    },
+    {
+      "id": "Trait_Arcanist",
+      "name": {
+        "vi": "Pháp Sư",
+        "en": "Arcanist"
+      },
+      "type": "class",
+      "countMode": "units",
+      "description": {
+        "vi": "Pháp Sư nhận thêm Sức Mạnh Phép Thuật cộng dồn mỗi lần tung chiêu.",
+        "en": "Arcanists gain bonus Ability Power stacking on cast."
+      },
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze",
+          "effectSummary": "+25% AP"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver",
+          "effectSummary": "+55% AP"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold",
+          "effectSummary": "+95% AP"
+        }
+      ],
+      "emblemItemId": "TFT_Item_Emblem_Arcanist"
+    },
+    {
+      "id": "Trait_Marksman",
+      "name": {
+        "vi": "Xạ Thủ",
+        "en": "Marksman"
+      },
+      "type": "class",
+      "countMode": "units",
+      "description": {
+        "vi": "Tăng Tốc Độ Đánh và Khuếch Đại Sát Thương theo khoảng cách.",
+        "en": "Gains Attack Speed and Damage Amp based on distance."
+      },
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze",
+          "effectSummary": "+18% AS, +10% Amp"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold",
+          "effectSummary": "+40% AS, +25% Amp"
+        }
+      ],
+      "emblemItemId": "TFT_Item_Emblem_Marksman"
+    },
+    {
+      "id": "Trait_Slayer",
+      "name": {
+        "vi": "Đồ Tể",
+        "en": "Slayer"
+      },
+      "type": "class",
+      "countMode": "units",
+      "description": {
+        "vi": "Nhận Hút Máu Toàn Phần và Sát Thương Vật Lý.",
+        "en": "Gains Omnivamp and bonus Attack Damage."
+      },
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze",
+          "effectSummary": "+15% AD, 10% Vamp"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold",
+          "effectSummary": "+35% AD, 20% Vamp"
+        }
+      ],
+      "emblemItemId": "TFT_Item_Emblem_Slayer"
+    },
+    {
+      "id": "Trait_Starlight",
+      "name": {
+        "vi": "Ánh Sao",
+        "en": "Starlight"
+      },
+      "type": "origin",
+      "countMode": "stars",
+      "description": {
+        "vi": "Mốc kích hoạt tính theo tổng số sao của tướng Ánh Sao trên sân.",
+        "en": "Breakpoints scale by total star levels of Starlight units on board."
+      },
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 5,
+          "style": "bronze",
+          "effectSummary": "+12% Max HP Shield"
+        },
+        {
+          "min": 6,
+          "max": 9,
+          "style": "silver",
+          "effectSummary": "+35% Attack Speed"
+        },
+        {
+          "min": 10,
+          "max": 14,
+          "style": "gold",
+          "effectSummary": "+25% Bonus Stats"
+        },
+        {
+          "min": 15,
+          "max": null,
+          "style": "chromatic",
+          "effectSummary": "4-Star Ascension"
+        }
+      ],
+      "emblemItemId": "TFT_Item_Emblem_Starlight"
+    },
+    {
+      "id": "Trait_Neon",
+      "name": {
+        "vi": "Đêm Rực Rỡ",
+        "en": "Neon"
+      },
+      "type": "origin",
+      "countMode": "units",
+      "description": {
+        "vi": "Tích điểm Nhịp Điệu sau mỗi vòng đấu để nhận rương phần thưởng.",
+        "en": "Accumulates Rhythm points each round to unlock reward caches."
+      },
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze",
+          "effectSummary": "1x Rhythm Gain"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver",
+          "effectSummary": "2x Rhythm Gain"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold",
+          "effectSummary": "4x Rhythm Gain + True Damage"
+        }
+      ],
+      "emblemItemId": "TFT_Item_Emblem_Neon"
+    },
+    {
+      "id": "Trait_Hyperbeat",
+      "name": {
+        "vi": "Phấn Khích",
+        "en": "Hyperbeat"
+      },
+      "type": "origin",
+      "countMode": "units",
+      "description": {
+        "vi": "Cộng dồn điểm Phấn Khích khi tung kỹ năng để mở khóa mốc quà.",
+        "en": "Builds Hype stacks on ability casts to unlock gift milestones."
+      },
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique",
+          "effectSummary": "+10 Mana to adjacent allies"
+        },
+        {
+          "min": 2,
+          "max": null,
+          "style": "gold",
+          "effectSummary": "+20 Mana & +25% AS"
+        }
+      ],
+      "emblemItemId": "TFT_Item_Emblem_Hyperbeat"
+    },
+    {
+      "id": "Trait_Collab",
+      "name": {
+        "vi": "Hợp Tác",
+        "en": "Collab"
+      },
+      "type": "origin",
+      "countMode": "units",
+      "description": {
+        "vi": "Nhận thêm chỉ số với mỗi mốc Tộc/Hệ khác nhau được kích hoạt.",
+        "en": "Gains bonus stats for each active non-unique trait."
+      },
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "silver",
+          "effectSummary": "+4% HP/AD/AP per trait"
+        },
+        {
+          "min": 3,
+          "max": null,
+          "style": "gold",
+          "effectSummary": "+7% HP/AD/AP per trait"
+        }
+      ],
+      "emblemItemId": null
+    }
+  ],
+  "items": [
+    {
+      "id": "TFT_Item_BFSword",
+      "aliases": [
+        "BF",
+        "BFSword",
+        "DA_Component_BFSword"
+      ],
+      "name": {
+        "vi": "Kiếm B.F.",
+        "en": "B.F. Sword"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.1
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_RecurveBow",
+      "aliases": [
+        "Bow",
+        "RecurveBow",
+        "DA_Component_RecurveBow"
+      ],
+      "name": {
+        "vi": "Cung Gỗ",
+        "en": "Recurve Bow"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "as": 10
+      },
+      "roleAffinity": [
+        "as",
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_NeedlesslyLargeRod",
+      "aliases": [
+        "Rod",
+        "LargeRod",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "name": {
+        "vi": "Gậy Quá Khổ",
+        "en": "Needlessly Large Rod"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 10
+      },
+      "roleAffinity": [
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_TearOfTheGoddess",
+      "aliases": [
+        "Tear",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "name": {
+        "vi": "Nước Mắt Nữ Thần",
+        "en": "Tear of the Goddess"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "mana": 15
+      },
+      "roleAffinity": [
+        "ap",
+        "utility"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_ChainVest",
+      "aliases": [
+        "Vest",
+        "ChainVest",
+        "DA_Component_ChainVest"
+      ],
+      "name": {
+        "vi": "Giáp Lưới",
+        "en": "Chain Vest"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "armor": 20
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_NegatronCloak",
+      "aliases": [
+        "Cloak",
+        "NegatronCloak",
+        "DA_Component_NegatronCloak"
+      ],
+      "name": {
+        "vi": "Áo Choàng Bạc",
+        "en": "Negatron Cloak"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "mr": 20
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_GiantsBelt",
+      "aliases": [
+        "Belt",
+        "GiantsBelt",
+        "DA_Component_GiantsBelt"
+      ],
+      "name": {
+        "vi": "Đai Khổng Lồ",
+        "en": "Giant's Belt"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 150
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_SparringGloves",
+      "aliases": [
+        "Gloves",
+        "SparringGloves",
+        "DA_Component_SparringGloves"
+      ],
+      "name": {
+        "vi": "Găng Đấu Tập",
+        "en": "Sparring Gloves"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "crit": 0.2
+      },
+      "roleAffinity": [
+        "ad",
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_Spatula",
+      "aliases": [
+        "Spatula",
+        "DA_Component_Spatula"
+      ],
+      "name": {
+        "vi": "Siêu Xẻng",
+        "en": "Spatula"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {},
+      "roleAffinity": [
+        "utility"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_FryingPan",
+      "aliases": [
+        "Pan",
+        "FryingPan",
+        "DA_Component_FryingPan"
+      ],
+      "name": {
+        "vi": "Chảo Vàng",
+        "en": "Frying Pan"
+      },
+      "category": "component",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {},
+      "roleAffinity": [
+        "utility"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_Deathblade",
+      "aliases": [
+        "DA_Deathblade"
+      ],
+      "name": {
+        "vi": "Kiếm Tử Thần",
+        "en": "Deathblade"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_BFSword"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.55
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_MadredsBloodrazor",
+      "aliases": [
+        "GiantSlayer",
+        "DA_GiantSlayer"
+      ],
+      "name": {
+        "vi": "Diệt Khổng Lồ",
+        "en": "Giant Slayer"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_RecurveBow"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.25,
+        "ap": 25,
+        "as": 10
+      },
+      "roleAffinity": [
+        "ad",
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_HextechGunblade",
+      "aliases": [
+        "Gunblade",
+        "DA_HextechGunblade"
+      ],
+      "name": {
+        "vi": "Kiếm Súng Hextech",
+        "en": "Hextech Gunblade"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_NeedlesslyLargeRod"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.15,
+        "ap": 15
+      },
+      "roleAffinity": [
+        "ap",
+        "ad"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_SpearOfShojin",
+      "aliases": [
+        "Shojin",
+        "DA_SpearOfShojin"
+      ],
+      "name": {
+        "vi": "Ngọn Giáo Shojin",
+        "en": "Spear of Shojin"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_TearOfTheGoddess"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.15,
+        "ap": 15,
+        "mana": 15
+      },
+      "roleAffinity": [
+        "ap",
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_GuardianAngel",
+      "aliases": [
+        "EdgeOfNight",
+        "DA_EdgeOfNight"
+      ],
+      "name": {
+        "vi": "Áo Choàng Bóng Tối",
+        "en": "Edge of Night"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_ChainVest"
+      ],
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.1,
+        "armor": 20
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_Bloodthirster",
+      "aliases": [
+        "BT",
+        "DA_Bloodthirster"
+      ],
+      "name": {
+        "vi": "Huyết Kiếm",
+        "en": "Bloodthirster"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_NegatronCloak"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.2,
+        "mr": 20
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_SteraksGage",
+      "aliases": [
+        "Steraks",
+        "DA_SteraksGage"
+      ],
+      "name": {
+        "vi": "Móng Vuốt Sterak",
+        "en": "Sterak's Gage"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_GiantsBelt"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.15,
+        "hp": 200
+      },
+      "roleAffinity": [
+        "ad",
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_InfinityEdge",
+      "aliases": [
+        "IE",
+        "DA_InfinityEdge"
+      ],
+      "name": {
+        "vi": "Vô Cực Kiếm",
+        "en": "Infinity Edge"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_BFSword",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.35,
+        "crit": 0.35
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_RapidFireCannon",
+      "aliases": [
+        "RedBuff",
+        "DA_RedBuff"
+      ],
+      "name": {
+        "vi": "Bùa Đỏ",
+        "en": "Red Buff"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_RecurveBow"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "as": 40
+      },
+      "roleAffinity": [
+        "as",
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_GuinsoosRageblade",
+      "aliases": [
+        "Guinsoo",
+        "Rageblade",
+        "DA_GuinsoosRageblade"
+      ],
+      "name": {
+        "vi": "Cuồng Đao Guinsoo",
+        "en": "Guinsoo's Rageblade"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_NeedlesslyLargeRod"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 10,
+        "as": 15
+      },
+      "roleAffinity": [
+        "as",
+        "ap",
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_StatikkShiv",
+      "aliases": [
+        "VoidStaff",
+        "DA_VoidStaff"
+      ],
+      "name": {
+        "vi": "Trượng Hư Vô",
+        "en": "Void Staff"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_TearOfTheGoddess"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 20,
+        "as": 15,
+        "mana": 15
+      },
+      "roleAffinity": [
+        "ap",
+        "as"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_TitansResolve",
+      "aliases": [
+        "Titans",
+        "DA_TitansResolve"
+      ],
+      "name": {
+        "vi": "Quyền Năng Khổng Lồ",
+        "en": "Titan's Resolve"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_ChainVest"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "as": 10,
+        "armor": 20
+      },
+      "roleAffinity": [
+        "ad",
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_RunaansHurricane",
+      "aliases": [
+        "KrakensFury",
+        "DA_KrakensFury"
+      ],
+      "name": {
+        "vi": "Thịnh Nộ Thủy Quái",
+        "en": "Kraken's Fury"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_NegatronCloak"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.1,
+        "as": 15,
+        "mr": 20
+      },
+      "roleAffinity": [
+        "ad",
+        "as"
+      ],
+      "tier": "B"
+    },
+    {
+      "id": "TFT_Item_Leviathan",
+      "aliases": [
+        "NashorsTooth",
+        "DA_NashorsTooth"
+      ],
+      "name": {
+        "vi": "Nanh Nashor",
+        "en": "Nashor's Tooth"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_GiantsBelt"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 15,
+        "as": 10,
+        "hp": 150
+      },
+      "roleAffinity": [
+        "ap",
+        "as"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_LastWhisper",
+      "aliases": [
+        "LW",
+        "MortalReminder",
+        "DA_LastWhisper"
+      ],
+      "name": {
+        "vi": "Cung Xanh",
+        "en": "Last Whisper"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_RecurveBow",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.15,
+        "as": 20,
+        "crit": 0.2
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_RabadonsDeathcap",
+      "aliases": [
+        "Deathcap",
+        "DA_RabadonsDeathcap"
+      ],
+      "name": {
+        "vi": "Mũ Phù Thủy Rabadon",
+        "en": "Rabadon's Deathcap"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_NeedlesslyLargeRod"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 50
+      },
+      "roleAffinity": [
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_ArchangelsStaff",
+      "aliases": [
+        "Archangels",
+        "DA_ArchangelsStaff"
+      ],
+      "name": {
+        "vi": "Quyền Trượng Thiên Thần",
+        "en": "Archangel's Staff"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_TearOfTheGoddess"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 20,
+        "mana": 15
+      },
+      "roleAffinity": [
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_Crownguard",
+      "aliases": [
+        "DA_Crownguard"
+      ],
+      "name": {
+        "vi": "Vương Miện Hoàng Gia",
+        "en": "Crownguard"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_ChainVest"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 20,
+        "hp": 100,
+        "armor": 20
+      },
+      "roleAffinity": [
+        "tank",
+        "ap"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_IonicSpark",
+      "aliases": [
+        "Spark",
+        "DA_IonicSpark"
+      ],
+      "name": {
+        "vi": "Nỏ Sét",
+        "en": "Ionic Spark"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_NegatronCloak"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 15,
+        "hp": 150,
+        "mr": 25
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_Morellonomicon",
+      "aliases": [
+        "Morello",
+        "DA_Morellonomicon"
+      ],
+      "name": {
+        "vi": "Quỷ Thư Morello",
+        "en": "Morellonomicon"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_GiantsBelt"
+      ],
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 25,
+        "as": 10,
+        "hp": 150
+      },
+      "roleAffinity": [
+        "ap",
+        "utility"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_JeweledGauntlet",
+      "aliases": [
+        "JG",
+        "DA_JeweledGauntlet"
+      ],
+      "name": {
+        "vi": "Găng Bảo Thạch",
+        "en": "Jeweled Gauntlet"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NeedlesslyLargeRod",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 35,
+        "crit": 0.35
+      },
+      "roleAffinity": [
+        "ap"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_BlueBuff",
+      "aliases": [
+        "BB",
+        "DA_BlueBuff"
+      ],
+      "name": {
+        "vi": "Bùa Xanh",
+        "en": "Blue Buff"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_TearOfTheGoddess"
+      ],
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.2,
+        "ap": 20,
+        "mana": 30
+      },
+      "roleAffinity": [
+        "ap"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_FrozenHeart",
+      "aliases": [
+        "ProtectorsVow",
+        "DA_ProtectorsVow"
+      ],
+      "name": {
+        "vi": "Lời Thề Hộ Vệ",
+        "en": "Protector's Vow"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_ChainVest"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "armor": 20,
+        "mana": 30
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_AdaptiveHelm",
+      "aliases": [
+        "DA_AdaptiveHelm"
+      ],
+      "name": {
+        "vi": "Mũ Thích Nghi",
+        "en": "Adaptive Helm"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_NegatronCloak"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 15,
+        "mr": 20,
+        "mana": 15
+      },
+      "roleAffinity": [
+        "tank",
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_Redemption",
+      "aliases": [
+        "SpiritVisage",
+        "DA_SpiritVisage"
+      ],
+      "name": {
+        "vi": "Giáp Tâm Linh",
+        "en": "Spirit Visage"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_GiantsBelt"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 200,
+        "mana": 15,
+        "manaRegen": 2
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_UnstableConcoction",
+      "aliases": [
+        "HoJ",
+        "HandOfJustice",
+        "DA_HandOfJustice"
+      ],
+      "name": {
+        "vi": "Bàn Tay Công Lý",
+        "en": "Hand of Justice"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_TearOfTheGoddess",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.15,
+        "ap": 15,
+        "mana": 15,
+        "crit": 0.2
+      },
+      "roleAffinity": [
+        "ad",
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_BrambleVest",
+      "aliases": [
+        "Bramble",
+        "DA_BrambleVest"
+      ],
+      "name": {
+        "vi": "Áo Choàng Gai",
+        "en": "Bramble Vest"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_ChainVest"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 100,
+        "armor": 55
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_GargoyleStoneplate",
+      "aliases": [
+        "Gargoyle",
+        "DA_GargoyleStoneplate"
+      ],
+      "name": {
+        "vi": "Thú Tượng Thạch Giáp",
+        "en": "Gargoyle Stoneplate"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_NegatronCloak"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 100,
+        "armor": 30,
+        "mr": 30
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_RedBuff",
+      "aliases": [
+        "SunfireCape",
+        "Sunfire",
+        "DA_SunfireCape"
+      ],
+      "name": {
+        "vi": "Áo Choàng Lửa",
+        "en": "Sunfire Cape"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_GiantsBelt"
+      ],
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 250,
+        "armor": 20
+      },
+      "roleAffinity": [
+        "tank",
+        "utility"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_NightHarvester",
+      "aliases": [
+        "SteadfastHeart",
+        "DA_SteadfastHeart"
+      ],
+      "name": {
+        "vi": "Trái Tim Kiên Định",
+        "en": "Steadfast Heart"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_ChainVest",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 200,
+        "armor": 20,
+        "crit": 0.2
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_DragonsClaw",
+      "aliases": [
+        "DClaw",
+        "DA_DragonsClaw"
+      ],
+      "name": {
+        "vi": "Vuốt Rồng",
+        "en": "Dragon's Claw"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NegatronCloak",
+        "TFT_Item_NegatronCloak"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 100,
+        "mr": 65
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_SpectralGauntlet",
+      "aliases": [
+        "Evenshroud",
+        "DA_Evenshroud"
+      ],
+      "name": {
+        "vi": "Giáp Vai Nguyệt Thần",
+        "en": "Evenshroud"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NegatronCloak",
+        "TFT_Item_GiantsBelt"
+      ],
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 200,
+        "mr": 20
+      },
+      "roleAffinity": [
+        "tank",
+        "utility"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_Quicksilver",
+      "aliases": [
+        "QSS",
+        "DA_Quicksilver"
+      ],
+      "name": {
+        "vi": "Áo Choàng Thủy Ngân",
+        "en": "Quicksilver"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_NegatronCloak",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "as": 30,
+        "mr": 20,
+        "crit": 0.2
+      },
+      "roleAffinity": [
+        "ad",
+        "as"
+      ],
+      "tier": "B"
+    },
+    {
+      "id": "TFT_Item_WarmogsArmor",
+      "aliases": [
+        "Warmogs",
+        "DA_WarmogsArmor"
+      ],
+      "name": {
+        "vi": "Giáp Máu Warmog",
+        "en": "Warmog's Armor"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_GiantsBelt",
+        "TFT_Item_GiantsBelt"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 600
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_PowerGauntlet",
+      "aliases": [
+        "StrikersFlail",
+        "Guardbreaker",
+        "DA_StrikersFlail"
+      ],
+      "name": {
+        "vi": "Chùy Đoản Côn",
+        "en": "Striker's Flail"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_GiantsBelt",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "as": 15,
+        "hp": 150,
+        "crit": 0.2
+      },
+      "roleAffinity": [
+        "ad",
+        "ap"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_ThiefsGloves",
+      "aliases": [
+        "TG",
+        "DA_ThiefsGloves"
+      ],
+      "name": {
+        "vi": "Găng Đạo Tặc",
+        "en": "Thief's Gloves"
+      },
+      "category": "completed",
+      "composition": [
+        "TFT_Item_SparringGloves",
+        "TFT_Item_SparringGloves"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 150,
+        "crit": 0.4
+      },
+      "roleAffinity": [
+        "utility"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_Emblem_Starlight",
+      "aliases": [
+        "DA_Starlight_Emblem"
+      ],
+      "name": {
+        "vi": "Ấn Ánh Sao",
+        "en": "Starlight Emblem"
+      },
+      "category": "emblem",
+      "composition": [
+        "TFT_Item_Spatula",
+        "TFT_Item_NeedlesslyLargeRod"
+      ],
+      "isUnique": false,
+      "traitGranted": "Trait_Starlight",
+      "iconUrl": null,
+      "stats": {
+        "ap": 10
+      },
+      "roleAffinity": [
+        "ap"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_Emblem_Neon",
+      "aliases": [
+        "DA_Neon_Emblem"
+      ],
+      "name": {
+        "vi": "Ấn Đêm Rực Rỡ",
+        "en": "Neon Emblem"
+      },
+      "category": "emblem",
+      "composition": [
+        "TFT_Item_Spatula",
+        "TFT_Item_BFSword"
+      ],
+      "isUnique": false,
+      "traitGranted": "Trait_Neon",
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.1
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_Emblem_Vanguard",
+      "aliases": [
+        "DA_Vanguard_Emblem"
+      ],
+      "name": {
+        "vi": "Ấn Vệ Binh",
+        "en": "Vanguard Emblem"
+      },
+      "category": "emblem",
+      "composition": [
+        "TFT_Item_Spatula",
+        "TFT_Item_ChainVest"
+      ],
+      "isUnique": false,
+      "traitGranted": "Trait_Vanguard",
+      "iconUrl": null,
+      "stats": {
+        "armor": 20
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_Emblem_Slayer",
+      "aliases": [
+        "DA_Slayer_Emblem"
+      ],
+      "name": {
+        "vi": "Ấn Đồ Tể",
+        "en": "Slayer Emblem"
+      },
+      "category": "emblem",
+      "composition": [
+        "TFT_Item_FryingPan",
+        "TFT_Item_NegatronCloak"
+      ],
+      "isUnique": false,
+      "traitGranted": "Trait_Slayer",
+      "iconUrl": null,
+      "stats": {
+        "mr": 20
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "A"
+    },
+    {
+      "id": "TFT_Item_ForceOfNature",
+      "aliases": [
+        "TacticiansCrown",
+        "DA_TacticiansCrown"
+      ],
+      "name": {
+        "vi": "Vương Miện Chiến Thuật",
+        "en": "Tactician's Crown"
+      },
+      "category": "emblem",
+      "composition": [
+        "TFT_Item_Spatula",
+        "TFT_Item_Spatula"
+      ],
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {},
+      "roleAffinity": [
+        "utility"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_Artifact_ZhonyasParadox",
+      "aliases": [
+        "Zhonyas"
+      ],
+      "name": {
+        "vi": "Lưỡng Cực Zhonya",
+        "en": "Zhonya's Paradox"
+      },
+      "category": "artifact",
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ap": 45,
+        "armor": 30,
+        "mr": 30
+      },
+      "roleAffinity": [
+        "ap"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_Artifact_TheCollector",
+      "aliases": [
+        "Collector"
+      ],
+      "name": {
+        "vi": "Đại Bác Hải Tặc",
+        "en": "Gold Collector"
+      },
+      "category": "artifact",
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "ad": 0.25,
+        "crit": 0.3
+      },
+      "roleAffinity": [
+        "ad"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Item_Artifact_InnervatingLocket",
+      "aliases": [
+        "Locket"
+      ],
+      "name": {
+        "vi": "Dây Chuyền Tự Lực",
+        "en": "Innervating Locket"
+      },
+      "category": "artifact",
+      "isUnique": true,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {
+        "hp": 250,
+        "mana": 15
+      },
+      "roleAffinity": [
+        "tank"
+      ],
+      "tier": "S"
+    },
+    {
+      "id": "TFT_Consumable_ItemRemover",
+      "aliases": [
+        "Remover"
+      ],
+      "name": {
+        "vi": "Nam Châm Ma Thuật",
+        "en": "Magnetic Remover"
+      },
+      "category": "consumable",
+      "isUnique": false,
+      "traitGranted": null,
+      "iconUrl": null,
+      "stats": {},
+      "roleAffinity": [
+        "utility"
+      ],
+      "tier": "B"
+    }
+  ],
+  "augments": [
+    {
+      "id": "TFT_Augment_BigGrabBag",
+      "aliases": [
+        "Big Grab Bag",
+        "Túi Đồ Cỡ Lớn"
+      ],
+      "name": {
+        "vi": "Túi Đồ Cỡ Lớn",
+        "en": "Big Grab Bag"
+      },
+      "rarity": "gold",
+      "globalTier": "S",
+      "compTiers": {
+        "Comp_Starlight_Ahri": "S",
+        "Comp_Neon_Caitlyn": "A"
+      },
+      "stats": {
+        "avgPlacement": 4.12,
+        "pickRate": 0.14,
+        "top4Rate": 0.57,
+        "winRate": 0.16
+      }
+    },
+    {
+      "id": "TFT_Augment_JeweledLotus",
+      "aliases": [
+        "Jeweled Lotus",
+        "Liên Hoa Bảo Thạch"
+      ],
+      "name": {
+        "vi": "Liên Hoa Bảo Thạch",
+        "en": "Jeweled Lotus"
+      },
+      "rarity": "prismatic",
+      "globalTier": "S",
+      "compTiers": {
+        "Comp_Starlight_Ahri": "S",
+        "Comp_Neon_Caitlyn": "S"
+      },
+      "stats": {
+        "avgPlacement": 3.98,
+        "pickRate": 0.11,
+        "top4Rate": 0.61,
+        "winRate": 0.19
+      }
+    },
+    {
+      "id": "TFT_Augment_CyberneticBulk",
+      "aliases": [
+        "Cybernetic Bulk",
+        "Siêu Công Nghệ Khổng Lồ"
+      ],
+      "name": {
+        "vi": "Siêu Công Nghệ Khổng Lồ",
+        "en": "Cybernetic Bulk"
+      },
+      "rarity": "gold",
+      "globalTier": "A",
+      "compTiers": {
+        "Comp_Vanguard_Marksman": "S"
+      },
+      "stats": {
+        "avgPlacement": 4.25,
+        "pickRate": 0.12,
+        "top4Rate": 0.54,
+        "winRate": 0.13
+      }
+    },
+    {
+      "id": "TFT_Augment_StarlightCrown",
+      "aliases": [
+        "Starlight Crown",
+        "Vương Miện Ánh Sao"
+      ],
+      "name": {
+        "vi": "Vương Miện Ánh Sao",
+        "en": "Starlight Crown"
+      },
+      "rarity": "prismatic",
+      "globalTier": "S",
+      "compTiers": {
+        "Comp_Starlight_Ahri": "S"
+      },
+      "stats": {
+        "avgPlacement": 3.85,
+        "pickRate": 0.08,
+        "top4Rate": 0.64,
+        "winRate": 0.22
+      }
+    },
+    {
+      "id": "TFT_Augment_RichGetRicher",
+      "aliases": [
+        "Rich Get Richer",
+        "Giàu Càng Thêm Giàu"
+      ],
+      "name": {
+        "vi": "Giàu Càng Thêm Giàu",
+        "en": "Rich Get Richer"
+      },
+      "rarity": "gold",
+      "globalTier": "A",
+      "compTiers": {
+        "Comp_Neon_Caitlyn": "S"
+      },
+      "stats": {
+        "avgPlacement": 4.31,
+        "pickRate": 0.15,
+        "top4Rate": 0.53,
+        "winRate": 0.14
+      }
+    },
+    {
+      "id": "TFT_Augment_PumpingUp",
+      "aliases": [
+        "Pumping Up",
+        "Khởi Động"
+      ],
+      "name": {
+        "vi": "Khởi Động",
+        "en": "Pumping Up"
+      },
+      "rarity": "silver",
+      "globalTier": "B",
+      "compTiers": {
+        "Comp_Neon_Caitlyn": "A",
+        "Comp_Reroll_Senna": "A"
+      },
+      "stats": {
+        "avgPlacement": 4.44,
+        "pickRate": 0.09,
+        "top4Rate": 0.5,
+        "winRate": 0.11
+      }
+    },
+    {
+      "id": "TFT_Augment_PandorasItems",
+      "aliases": [
+        "Pandora's Items",
+        "Hộp Pandora"
+      ],
+      "name": {
+        "vi": "Hộp Pandora",
+        "en": "Pandora's Items"
+      },
+      "rarity": "silver",
+      "globalTier": "A",
+      "compTiers": {
+        "Comp_Starlight_Ahri": "A"
+      },
+      "stats": {
+        "avgPlacement": 4.35,
+        "pickRate": 0.18,
+        "top4Rate": 0.52,
+        "winRate": 0.12
+      }
+    },
+    {
+      "id": "TFT_Augment_LittleBuddies",
+      "aliases": [
+        "Little Buddies",
+        "Những Người Bạn Nhỏ"
+      ],
+      "name": {
+        "vi": "Những Người Bạn Nhỏ",
+        "en": "Little Buddies"
+      },
+      "rarity": "gold",
+      "globalTier": "B",
+      "compTiers": {
+        "Comp_Vanguard_Marksman": "A"
+      },
+      "stats": {
+        "avgPlacement": 4.48,
+        "pickRate": 0.07,
+        "top4Rate": 0.49,
+        "winRate": 0.1
+      }
+    },
+    {
+      "id": "TFT_Augment_HeroicGrabBag",
+      "aliases": [
+        "Heroic Grab Bag",
+        "Túi Đồ Anh Hùng"
+      ],
+      "name": {
+        "vi": "Túi Đồ Anh Hùng",
+        "en": "Heroic Grab Bag"
+      },
+      "rarity": "gold",
+      "globalTier": "A",
+      "compTiers": {
+        "Comp_Reroll_Senna": "S"
+      },
+      "stats": {
+        "avgPlacement": 4.21,
+        "pickRate": 0.1,
+        "top4Rate": 0.55,
+        "winRate": 0.14
+      }
+    },
+    {
+      "id": "TFT_Augment_Ascension",
+      "aliases": [
+        "Ascension",
+        "Thăng Hoa"
+      ],
+      "name": {
+        "vi": "Thăng Hoa",
+        "en": "Ascension"
+      },
+      "rarity": "gold",
+      "globalTier": "B",
+      "compTiers": {
+        "Comp_Vanguard_Marksman": "B"
+      },
+      "stats": {
+        "avgPlacement": 4.52,
+        "pickRate": 0.08,
+        "top4Rate": 0.48,
+        "winRate": 0.1
+      }
+    },
+    {
+      "id": "TFT_Augment_TinyTitans",
+      "aliases": [
+        "Tiny Titans",
+        "Khổng Lồ Tí Hon"
+      ],
+      "name": {
+        "vi": "Khổng Lồ Tí Hon",
+        "en": "Tiny Titans"
+      },
+      "rarity": "silver",
+      "globalTier": "C",
+      "compTiers": {},
+      "stats": {
+        "avgPlacement": 4.71,
+        "pickRate": 0.06,
+        "top4Rate": 0.44,
+        "winRate": 0.08
+      }
+    }
+  ],
+  "comps": [
+    {
+      "id": "Comp_Starlight_Ahri",
+      "name": "Ánh Sao Pháp Sư (Ahri Carry)",
+      "isCustom": false,
+      "tier": "S",
+      "playstyle": "fast-8",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 3.92,
+        "top4Rate": 0.62,
+        "winRate": 0.18,
+        "pickRate": 0.14
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "TFT_Unit_Lillia",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_WarmogsArmor"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Annie",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_JeweledGauntlet"
+              ],
+              "altItems": [
+                "TFT_Item_SpearOfShojin"
+              ]
+            },
+            {
+              "championId": "TFT_Unit_Seraphine",
+              "row": 3,
+              "col": 6,
+              "role": "support",
+              "targetStars": 1,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "TFT_Unit_Lillia",
+              "row": 0,
+              "col": 1,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Neeko",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Crownguard",
+                "TFT_Item_IonicSpark"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 5,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Seraphine",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_JeweledGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Lulu",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Annie",
+              "row": 3,
+              "col": 6,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "TFT_Unit_Lillia",
+              "row": 0,
+              "col": 1,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Neeko",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Crownguard",
+                "TFT_Item_IonicSpark"
+              ],
+              "altItems": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_RedBuff"
+              ]
+            },
+            {
+              "championId": "TFT_Unit_Ekko",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Akali",
+              "row": 1,
+              "col": 6,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Bloodthirster",
+                "TFT_Item_UnstableConcoction"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Ahri",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_HextechGunblade"
+              ],
+              "altItems": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_RabadonsDeathcap"
+              ]
+            },
+            {
+              "championId": "TFT_Unit_Sona",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_GuinsoosRageblade"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Seraphine",
+              "row": 3,
+              "col": 4,
+              "role": "support",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Lulu",
+              "row": 3,
+              "col": 6,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_BlueBuff",
+        "TFT_Item_JeweledGauntlet",
+        "TFT_Item_HextechGunblade",
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_IonicSpark"
+      ],
+      "recommendedAugments": [
+        "TFT_Augment_StarlightCrown",
+        "TFT_Augment_BigGrabBag",
+        "TFT_Augment_JeweledLotus"
+      ],
+      "neededEmblems": [
+        "TFT_Item_Emblem_Starlight"
+      ],
+      "positioningNotes": "Đặt Neeko giữa hàng đầu để hút sát thương, Ahri góc trái hàng cuối để tránh sát thủ.",
+      "levelingGuide": "Lên cấp 4 ở 2-1, cấp 6 ở 3-2, xả tiền cấp 8 ở 4-2 tìm Ahri 2★ và Neeko 2★."
+    },
+    {
+      "id": "Comp_Neon_Caitlyn",
+      "name": "Đêm Rực Rỡ Xạ Thủ (Caitlyn + Blitzcrank)",
+      "isCustom": false,
+      "tier": "S",
+      "playstyle": "fast-8",
+      "difficulty": "easy",
+      "stats": {
+        "avgPlacement": 4.05,
+        "top4Rate": 0.59,
+        "winRate": 0.16,
+        "pickRate": 0.13
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Lillia",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Jinx",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": [
+                "TFT_Item_GuinsoosRageblade"
+              ]
+            },
+            {
+              "championId": "TFT_Unit_Senna",
+              "row": 3,
+              "col": 5,
+              "role": "support",
+              "targetStars": 1,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Ekko",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Gnar",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Senna",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Jinx",
+              "row": 3,
+              "col": 4,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Lulu",
+              "row": 3,
+              "col": 0,
+              "role": "support",
+              "targetStars": 1,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "TFT_Unit_Blitzcrank",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_DragonsClaw",
+                "TFT_Item_BrambleVest"
+              ],
+              "altItems": [
+                "TFT_Item_GargoyleStoneplate"
+              ]
+            },
+            {
+              "championId": "TFT_Unit_Ekko",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpectralGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Neeko",
+              "row": 0,
+              "col": 5,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Caitlyn",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": [
+                "TFT_Item_RapidFireCannon",
+                "TFT_Item_MadredsBloodrazor"
+              ]
+            },
+            {
+              "championId": "TFT_Unit_Lucian",
+              "row": 3,
+              "col": 4,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_RapidFireCannon",
+                "TFT_Item_GuinsoosRageblade"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Senna",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Jinx",
+              "row": 3,
+              "col": 0,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_InfinityEdge",
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_LastWhisper",
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_SpectralGauntlet"
+      ],
+      "recommendedAugments": [
+        "TFT_Augment_RichGetRicher",
+        "TFT_Augment_JeweledLotus",
+        "TFT_Augment_BigGrabBag"
+      ],
+      "neededEmblems": [
+        "TFT_Item_Emblem_Neon"
+      ],
+      "positioningNotes": "Đặt Caitlyn ở góc đối diện carry địch, Blitzcrank hàng trên cùng che chắn trực tiếp.",
+      "levelingGuide": "Giữ chuỗi bằng Senna/Jinx, fast 8 ở 4-2 tìm Blitzcrank + Caitlyn."
+    },
+    {
+      "id": "Comp_Reroll_Senna",
+      "name": "Senna Đêm Rực Rỡ Reroll (Cấp 6)",
+      "isCustom": false,
+      "tier": "A",
+      "playstyle": "reroll-2",
+      "difficulty": "easy",
+      "stats": {
+        "avgPlacement": 4.18,
+        "top4Rate": 0.56,
+        "winRate": 0.14,
+        "pickRate": 0.1
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_RedBuff"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Senna",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_InfinityEdge"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Jinx",
+              "row": 3,
+              "col": 5,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Lillia",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 1,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 7,
+          "units": [
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_RedBuff"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Ekko",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_SpectralGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Gnar",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Neeko",
+              "row": 0,
+              "col": 5,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Senna",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Jinx",
+              "row": 3,
+              "col": 4,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Caitlyn",
+              "row": 3,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade"
+              ],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_InfinityEdge",
+        "TFT_Item_LastWhisper",
+        "TFT_Item_SpectralGauntlet"
+      ],
+      "recommendedAugments": [
+        "TFT_Augment_HeroicGrabBag",
+        "TFT_Augment_PumpingUp",
+        "TFT_Augment_PandorasItems"
+      ],
+      "neededEmblems": [
+        "TFT_Item_Emblem_Neon"
+      ],
+      "positioningNotes": "Slow roll ở cấp 6 trên 50 vàng để dát vàng Senna 3★ và Kennen 3★.",
+      "levelingGuide": "Không mua XP đầu trận, lên 6 ở 3-2 rồi slow roll."
+    },
+    {
+      "id": "Comp_Vanguard_Marksman",
+      "name": "Vệ Binh Đấu Sĩ (Gnar + Lucian)",
+      "isCustom": false,
+      "tier": "A",
+      "playstyle": "standard",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.3,
+        "top4Rate": 0.52,
+        "winRate": 0.12,
+        "pickRate": 0.08
+      },
+      "stages": {
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "TFT_Unit_Blitzcrank",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_GargoyleStoneplate"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Neeko",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Gnar",
+              "row": 0,
+              "col": 4,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_TitansResolve",
+                "TFT_Item_Bloodthirster",
+                "TFT_Item_SteraksGage"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Ekko",
+              "row": 0,
+              "col": 5,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Akali",
+              "row": 1,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Bloodthirster",
+                "TFT_Item_GuardianAngel"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Lucian",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_RapidFireCannon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Caitlyn",
+              "row": 3,
+              "col": 0,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "TFT_Unit_Kennen",
+              "row": 0,
+              "col": 1,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_TitansResolve",
+        "TFT_Item_Bloodthirster",
+        "TFT_Item_SteraksGage",
+        "TFT_Item_WarmogsArmor"
+      ],
+      "recommendedAugments": [
+        "TFT_Augment_CyberneticBulk",
+        "TFT_Augment_LittleBuddies",
+        "TFT_Augment_Ascension"
+      ],
+      "neededEmblems": [
+        "TFT_Item_Emblem_Vanguard"
+      ],
+      "positioningNotes": "Dàn 5 Vệ Binh hàng đầu, Gnar đánh cận chiến kề Blitzcrank.",
+      "levelingGuide": "Giữ nhịp chuẩn: lv6 tại 3-2, lv7 tại 4-1, lv8 tại 4-5."
+    }
+  ],
+  "earlyFormations": [
+    {
+      "id": "Early_Annie_Vanguard",
+      "name": "Annie Pháp Sư + Vệ Binh (Giữ đồ Ahri)",
+      "targetStage": "2-1..3-2",
+      "holderChampionId": "TFT_Unit_Annie",
+      "targetCarryIds": [
+        "TFT_Unit_Ahri",
+        "TFT_Unit_Sona"
+      ],
+      "units": [
+        {
+          "championId": "TFT_Unit_Lillia",
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_WarmogsArmor"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Kennen",
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_IonicSpark"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Annie",
+          "row": 3,
+          "col": 0,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_BlueBuff",
+            "TFT_Item_JeweledGauntlet"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Seraphine",
+          "row": 3,
+          "col": 6,
+          "role": "support",
+          "targetStars": 1,
+          "items": [],
+          "altItems": []
+        }
+      ],
+      "notes": "Annie 2★ cầm đồ phép giữ máu cực tốt tới Stage 4 rồi bán chuyển cho Ahri."
+    },
+    {
+      "id": "Early_Jinx_Neon",
+      "name": "Jinx + Senna Đêm Rực Rỡ (Giữ đồ Caitlyn)",
+      "targetStage": "2-1..3-2",
+      "holderChampionId": "TFT_Unit_Jinx",
+      "targetCarryIds": [
+        "TFT_Unit_Caitlyn",
+        "TFT_Unit_Lucian"
+      ],
+      "units": [
+        {
+          "championId": "TFT_Unit_Kennen",
+          "row": 0,
+          "col": 3,
+          "role": "tank",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_GargoyleStoneplate"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Lillia",
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "targetStars": 2,
+          "items": [],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Jinx",
+          "row": 3,
+          "col": 6,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_InfinityEdge",
+            "TFT_Item_LastWhisper"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Senna",
+          "row": 3,
+          "col": 4,
+          "role": "support",
+          "targetStars": 2,
+          "items": [],
+          "altItems": []
+        }
+      ],
+      "notes": "Ưu tiên ghép Cung Xanh hoặc Cuồng Đao sớm để đè máu đầu trận."
+    },
+    {
+      "id": "Early_Gnar_Bruiser",
+      "name": "Gnar Vệ Binh Đồ Tể (Giữ đồ Đấu sĩ)",
+      "targetStage": "2-1..3-5",
+      "holderChampionId": "TFT_Unit_Gnar",
+      "targetCarryIds": [
+        "TFT_Unit_Akali",
+        "TFT_Unit_Gnar"
+      ],
+      "units": [
+        {
+          "championId": "TFT_Unit_Lillia",
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "targetStars": 2,
+          "items": [],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Gnar",
+          "row": 0,
+          "col": 3,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_TitansResolve",
+            "TFT_Item_Bloodthirster"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Kennen",
+          "row": 0,
+          "col": 4,
+          "role": "tank",
+          "targetStars": 2,
+          "items": [],
+          "altItems": []
+        },
+        {
+          "championId": "TFT_Unit_Jinx",
+          "row": 3,
+          "col": 6,
+          "role": "support",
+          "targetStars": 1,
+          "items": [],
+          "altItems": []
+        }
+      ],
+      "notes": "Giữ trang bị đấu sĩ AD để xoay bài sang Akali hoặc Gnar 3★."
+    }
+  ],
+  "setMechanics": {
+    "setCode": "TFTSet19",
+    "rewardTrackName": "Đêm Rực Rỡ (Bling)",
+    "rewardTiers": [
+      {
+        "level": 1,
+        "threshold": 30,
+        "valueLabel": "3 Vàng",
+        "options": [
+          {
+            "odds": "100%",
+            "rewards": [
+              {
+                "name": "3 Vàng",
+                "count": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "threshold": 75,
+        "valueLabel": "1 Mảnh + 2 Vàng",
+        "options": [
+          {
+            "odds": "60%",
+            "rewards": [
+              {
+                "name": "Mảnh Trang Bị",
+                "count": 1
+              }
+            ]
+          },
+          {
+            "odds": "40%",
+            "rewards": [
+              {
+                "name": "Nam Châm Ma Thuật",
+                "count": 1,
+                "itemId": "TFT_Consumable_ItemRemover"
+              },
+              {
+                "name": "4 Vàng",
+                "count": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "threshold": 150,
+        "valueLabel": "Trang Bị Hoàn Chỉnh",
+        "options": [
+          {
+            "odds": "50%",
+            "rewards": [
+              {
+                "name": "Gói Trang Bị Hoàn Chỉnh",
+                "count": 1
+              }
+            ]
+          },
+          {
+            "odds": "50%",
+            "rewards": [
+              {
+                "name": "Ấn Đêm Rực Rỡ",
+                "count": 1,
+                "itemId": "TFT_Item_Emblem_Neon"
+              },
+              {
+                "name": "5 Vàng",
+                "count": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "threshold": 250,
+        "valueLabel": "2 Món Hoàn Chỉnh + Tạo Tác",
+        "options": [
+          {
+            "odds": "100%",
+            "rewards": [
+              {
+                "name": "Gói Tạo Tác",
+                "count": 1
+              },
+              {
+                "name": "8 Vàng",
+                "count": 8
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "hyperpopThresholds": [
+      20,
+      50,
+      90,
+      140,
+      200
+    ],
+    "balanceNotes": [
+      {
+        "patch": "19.1c",
+        "date": "2026-12-08",
+        "summary": "Cân bằng đầu mùa: tăng chống chịu cho tướng 4 vàng và chỉnh nhẹ năng lượng khởi đầu.",
+        "changes": [
+          {
+            "target": "Ahri",
+            "kind": "buff",
+            "detail": "Máu cơ bản 800 → 850"
+          },
+          {
+            "target": "Caitlyn",
+            "kind": "adjust",
+            "detail": "Năng lượng 20/80, sát thương kỹ năng điều chỉnh theo AD"
+          },
+          {
+            "target": "Blitzcrank",
+            "kind": "buff",
+            "detail": "Giáp & Kháng phép 55 → 60"
+          }
+        ]
+      }
+    ]
+  }
+}

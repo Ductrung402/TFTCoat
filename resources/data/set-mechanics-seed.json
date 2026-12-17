@@ -1,0 +1,11 @@
+{
+  "setCode": "TFTSet19",
+  "rewardTrackName": "Đêm Rực Rỡ (Bling)",
+  "rewardTiers": [
+    { "level": 1, "threshold": 30, "valueLabel": "3 Vàng", "options": [{ "odds": "100%", "rewards": [{ "name": "3 Vàng", "count": 3 }] }] },
+    { "level": 2, "threshold": 75, "valueLabel": "1 Mảnh + 2 Vàng", "options": [{ "odds": "60%", "rewards": [{ "name": "Mảnh Trang Bị", "count": 1 }] }] },
+    { "level": 3, "threshold": 150, "valueLabel": "Trang Bị Hoàn Chỉnh", "options": [{ "odds": "50%", "rewards": [{ "name": "Gói Trang Bị Hoàn Chỉnh", "count": 1 }] }] },
+    { "level": 4, "threshold": 250, "valueLabel": "2 Món Hoàn Chỉnh + Tạo Tác", "options": [{ "odds": "100%", "rewards": [{ "name": "Gói Tạo Tác", "count": 1 }, { "name": "8 Vàng", "count": 8 }] }] }
+  ],
+  "hyperpopThresholds": [20, 50, 90, 140, 200]
+}

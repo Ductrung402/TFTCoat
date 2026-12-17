@@ -1,0 +1,37 @@
+{
+  "name": "TFT Public Item Tiers",
+  "baseSelector": ".item-tier-row, .tier-item-card, .item-card",
+  "fields": [
+    {
+      "name": "item_id",
+      "type": "attribute",
+      "attribute": "data-id"
+    },
+    {
+      "name": "tier",
+      "type": "attribute",
+      "attribute": "data-tier"
+    },
+    {
+      "name": "tier_text",
+      "selector": ".tier-badge",
+      "type": "text"
+    },
+    {
+      "name": "name",
+      "selector": ".item-name, h3, span",
+      "type": "text"
+    },
+    {
+      "name": "title",
+      "type": "attribute",
+      "attribute": "title"
+    },
+    {
+      "name": "img_src",
+      "selector": "img",
+      "type": "attribute",
+      "attribute": "src"
+    }
+  ]
+}

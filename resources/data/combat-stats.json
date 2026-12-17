@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "roles": {
+    "Tank": { "tankWeight": 1.0, "defaultHp": 950, "defaultArmor": 50, "defaultMr": 50 },
+    "Fighter": { "tankWeight": 0.5, "defaultHp": 800, "defaultArmor": 40, "defaultMr": 40 },
+    "Assassin": { "tankWeight": 0.0, "defaultHp": 680, "defaultArmor": 25, "defaultMr": 25 },
+    "Marksman": { "tankWeight": 0.0, "defaultHp": 560, "defaultArmor": 20, "defaultMr": 20 },
+    "Caster": { "tankWeight": 0.0, "defaultHp": 580, "defaultArmor": 20, "defaultMr": 20 },
+    "Specialist": { "tankWeight": 0.25, "defaultHp": 720, "defaultArmor": 30, "defaultMr": 30 }
+  },
+  "balanceTarget": {
+    "idealTankShare": 0.5,
+    "tolerance": 0.15,
+    "minUnitsRequired": 3
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "tftcoat",
+  "productName": "TFTCoat",
+  "version": "2.0.0",
+  "description": "TFTCoat - Independent No-Overwolf Electron + Python DXGI Event-Driven TFT Assistant",
+  "private": true,
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sync:riot-meta": "npx tsx scripts/sync-riot-meta.ts",
+    "build:templates": "npx tsx scripts/build-item-templates.ts",
+    "sidecar:test": "python -m pytest sidecar/tests"
+  },
+  "dependencies": {
+    "lucide-react": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.18.0",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^35.0.0",
+    "electron-vite": "^6.0.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.19.3",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

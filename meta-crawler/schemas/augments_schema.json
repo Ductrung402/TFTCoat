@@ -1,0 +1,42 @@
+{
+  "name": "CoachingTFT Set 19 Augments",
+  "baseSelector": "article.loi-the",
+  "fields": [
+    {
+      "name": "dom_id",
+      "type": "attribute",
+      "attribute": "id"
+    },
+    {
+      "name": "class_name",
+      "type": "attribute",
+      "attribute": "class"
+    },
+    {
+      "name": "name_vi",
+      "selector": ".loi-the-ten h3",
+      "type": "text"
+    },
+    {
+      "name": "name_en",
+      "selector": ".loi-the-ten small[lang=\"en\"]",
+      "type": "text"
+    },
+    {
+      "name": "rarity_label",
+      "selector": ".loi-chip-bac",
+      "type": "text"
+    },
+    {
+      "name": "description",
+      "selector": ".loi-the-mota",
+      "type": "text"
+    },
+    {
+      "name": "img_src",
+      "selector": "img.loi-anh",
+      "type": "attribute",
+      "attribute": "src"
+    }
+  ]
+}
