@@ -1,7 +1,7 @@
 {
   "patch": "19.2",
-  "updatedAt": "2026-12-19T22:54:21.466346+00:00",
-  "syncedAt": 1797720861466,
+  "updatedAt": "2026-12-22T02:02:01.350762+00:00",
+  "syncedAt": 1797904921350,
   "source": "coachingtft-public",
   "comps": [
     {
@@ -30,7 +30,7 @@
               "items": [
                 "TFT_Item_GuardianAngel",
                 "TFT_Item_UnstableConcoction",
-                "TFT_Item_UnstableConcoction"
+                "TFT_Item_Deathblade"
               ],
               "altItems": []
             },
@@ -83,7 +83,7 @@
               "items": [
                 "TFT_Item_GuardianAngel",
                 "TFT_Item_UnstableConcoction",
-                "TFT_Item_UnstableConcoction"
+                "TFT_Item_Deathblade"
               ],
               "altItems": []
             },
@@ -132,10 +132,10 @@
               "altItems": []
             },
             {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
+              "championId": "DA_Ekko19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
               "targetStars": 2,
               "items": [],
               "altItems": []
@@ -154,7 +154,7 @@
               "items": [
                 "TFT_Item_GuardianAngel",
                 "TFT_Item_UnstableConcoction",
-                "TFT_Item_UnstableConcoction"
+                "TFT_Item_Deathblade"
               ],
               "altItems": []
             },
@@ -203,19 +203,19 @@
               "altItems": []
             },
             {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
+              "championId": "DA_Ekko19",
+              "row": 3,
+              "col": 1,
+              "role": "flex",
               "targetStars": 2,
               "items": [],
               "altItems": []
             },
             {
-              "championId": "DA_Ekko19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
+              "championId": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
               "targetStars": 2,
               "items": [],
               "altItems": []
@@ -235,10 +235,10 @@
       "coreItems": [
         "TFT_Item_GuardianAngel",
         "TFT_Item_UnstableConcoction",
+        "TFT_Item_Deathblade",
         "TFT_Item_SpectralGauntlet",
         "TFT_Item_RedBuff",
-        "TFT_Item_IonicSpark",
-        "TFT_Item_Leviathan"
+        "TFT_Item_IonicSpark"
       ],
       "recommendedAugments": [
         "DA_Kennen19_HeroAugment",
@@ -761,272 +761,6 @@
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
     },
     {
-      "id": "Crawl_comp-638",
-      "name": "Jhin Classic",
-      "isCustom": false,
-      "tier": "A",
-      "playstyle": "fast-8",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.27,
-        "top4Rate": 0.54,
-        "winRate": 0.13,
-        "pickRate": 0.134
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Thresh19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_Redemption",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vladimir19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_AdaptiveHelm",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Jhin19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_Deathblade",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_LastWhisper"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Smeech19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_Bloodthirster",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_TitansResolve"
-              ],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Thresh19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_Redemption",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vladimir19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_AdaptiveHelm",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Jhin19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_Deathblade",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_LastWhisper"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Smeech19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_Bloodthirster",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_TitansResolve"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Mel19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 8,
-          "units": [
-            {
-              "championId": "DA_Thresh19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_Redemption",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vladimir19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_AdaptiveHelm",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Jhin19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_Deathblade",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_LastWhisper"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Smeech19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_Bloodthirster",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_TitansResolve"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Mel19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Nasus19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Lucian19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_Redemption",
-        "TFT_Item_Crownguard",
-        "TFT_Item_BlueBuff",
-        "TFT_Item_AdaptiveHelm",
-        "TFT_Item_Morellonomicon"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Thresh19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
-    },
-    {
       "id": "Crawl_comp-627",
       "name": "Cổ Phong",
       "isCustom": false,
@@ -1034,10 +768,10 @@
       "playstyle": "fast-9",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.3,
-        "top4Rate": 0.53,
+        "avgPlacement": 4.27,
+        "top4Rate": 0.54,
         "winRate": 0.13,
-        "pickRate": 0.132
+        "pickRate": 0.134
       },
       "stages": {
         "early": {
@@ -1293,8 +1027,259 @@
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 9."
     },
     {
-      "id": "Crawl_comp-633",
-      "name": "ADHeartsteel",
+      "id": "Crawl_comp-660",
+      "name": "Aurora Carry",
+      "isCustom": false,
+      "tier": "A",
+      "playstyle": "fast-8",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.3,
+        "top4Rate": 0.53,
+        "winRate": 0.13,
+        "pickRate": 0.132
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Alistar19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_FrozenHeart",
+                "TFT_Item_FrozenHeart",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Locke19",
+              "row": 3,
+              "col": 0,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Aurora19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuardianAngel"
+              ],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Alistar19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_FrozenHeart",
+                "TFT_Item_FrozenHeart",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Locke19",
+              "row": 3,
+              "col": 0,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Aurora19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 2,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuardianAngel"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Mel19",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "DA_Alistar19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_FrozenHeart",
+                "TFT_Item_FrozenHeart",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Locke19",
+              "row": 3,
+              "col": 0,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Aurora19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 2,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuardianAngel"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Mel19",
+              "row": 3,
+              "col": 2,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_FrozenHeart",
+        "TFT_Item_ThiefsGloves",
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_JeweledGauntlet",
+        "TFT_Item_PowerGauntlet",
+        "TFT_Item_GuardianAngel"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Alistar19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
+    },
+    {
+      "id": "Crawl_comp-670",
+      "name": "APAhri Yuumi",
       "isCustom": false,
       "tier": "A",
       "playstyle": "fast-8",
@@ -1304,6 +1289,251 @@
         "top4Rate": 0.52,
         "winRate": 0.12,
         "pickRate": 0.13
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Garen19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_SteraksGage",
+                "TFT_Item_SteraksGage"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Yuumi19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_19_Ahri",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Leona19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Garen19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_SteraksGage",
+                "TFT_Item_SteraksGage"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Yuumi19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_19_Ahri",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Leona19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_KSante19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "DA_Garen19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_SteraksGage",
+                "TFT_Item_SteraksGage"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Yuumi19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_19_Ahri",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Leona19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_KSante19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Illaoi19",
+              "row": 0,
+              "col": 5,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Lucian19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_SteraksGage",
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_StatikkShiv",
+        "TFT_Item_Morellonomicon",
+        "TFT_Item_JeweledGauntlet"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Garen19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
+    },
+    {
+      "id": "Crawl_comp-633",
+      "name": "ADHeartsteel",
+      "isCustom": false,
+      "tier": "A",
+      "playstyle": "fast-8",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.18,
+        "top4Rate": 0.56,
+        "winRate": 0.14,
+        "pickRate": 0.128
       },
       "stages": {
         "early": {
@@ -1553,253 +1783,6 @@
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
     },
     {
-      "id": "Crawl_comp-654",
-      "name": "Draven Kai'sa",
-      "isCustom": false,
-      "tier": "A",
-      "playstyle": "reroll-3",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.18,
-        "top4Rate": 0.56,
-        "winRate": 0.14,
-        "pickRate": 0.128
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Braum19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Kaisa19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "DA_IllBeats19_Emblem"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Draven19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_TwistedFate19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Braum19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Kaisa19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "DA_IllBeats19_Emblem"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Draven19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_TwistedFate19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 7,
-          "units": [
-            {
-              "championId": "DA_Braum19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Kaisa19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "DA_IllBeats19_Emblem"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Draven19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_TwistedFate19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Illaoi19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Olaf19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
-        "TFT_Item_Crownguard",
-        "TFT_Item_GuinsoosRageblade",
-        "TFT_Item_LastWhisper",
-        "DA_IllBeats19_Emblem"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [
-        "DA_IllBeats19_Emblem"
-      ],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Braum19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Slow roll 3★ tại cấp 7."
-    },
-    {
       "id": "Crawl_comp-667",
       "name": "Jax Guardian",
       "isCustom": false,
@@ -2045,11 +2028,11 @@
       "levelingGuide": "Slow roll 3★ tại cấp 5–6."
     },
     {
-      "id": "Crawl_comp-660",
-      "name": "Aurora Carry",
+      "id": "Crawl_comp-654",
+      "name": "Draven Kai'sa",
       "isCustom": false,
       "tier": "A",
-      "playstyle": "fast-8",
+      "playstyle": "reroll-3",
       "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.24,
@@ -2062,51 +2045,51 @@
           "targetLevel": 4,
           "units": [
             {
-              "championId": "DA_Alistar19",
+              "championId": "DA_Braum19",
               "row": 0,
               "col": 1,
               "role": "carry",
-              "targetStars": 2,
+              "targetStars": 3,
               "items": [
-                "TFT_Item_FrozenHeart",
-                "TFT_Item_FrozenHeart",
-                "TFT_Item_FrozenHeart"
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Crownguard"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Locke19",
+              "championId": "DA_Kaisa19",
               "row": 3,
               "col": 0,
-              "role": "flex",
-              "targetStars": 2,
+              "role": "carry",
+              "targetStars": 3,
               "items": [
-                "TFT_Item_ThiefsGloves"
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "DA_IllBeats19_Emblem"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Aurora19",
+              "championId": "DA_Draven19",
               "row": 3,
               "col": 6,
               "role": "carry",
-              "targetStars": 2,
+              "targetStars": 3,
               "items": [
                 "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_InfinityEdge",
                 "TFT_Item_PowerGauntlet"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
+              "championId": "DA_TwistedFate19",
+              "row": 3,
+              "col": 1,
               "role": "support",
               "targetStars": 2,
-              "items": [
-                "TFT_Item_GuardianAngel"
-              ],
+              "items": [],
               "altItems": []
             }
           ]
@@ -2115,70 +2098,67 @@
           "targetLevel": 6,
           "units": [
             {
-              "championId": "DA_Alistar19",
+              "championId": "DA_Braum19",
               "row": 0,
               "col": 1,
               "role": "carry",
-              "targetStars": 2,
+              "targetStars": 3,
               "items": [
-                "TFT_Item_FrozenHeart",
-                "TFT_Item_FrozenHeart",
-                "TFT_Item_FrozenHeart"
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Crownguard"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Locke19",
+              "championId": "DA_Kaisa19",
               "row": 3,
               "col": 0,
-              "role": "flex",
-              "targetStars": 2,
+              "role": "carry",
+              "targetStars": 3,
               "items": [
-                "TFT_Item_ThiefsGloves"
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "DA_IllBeats19_Emblem"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Aurora19",
+              "championId": "DA_Draven19",
               "row": 3,
               "col": 6,
               "role": "carry",
-              "targetStars": 2,
+              "targetStars": 3,
               "items": [
                 "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_InfinityEdge",
                 "TFT_Item_PowerGauntlet"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuardianAngel"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
+              "championId": "DA_TwistedFate19",
               "row": 3,
               "col": 1,
-              "role": "carry",
+              "role": "flex",
               "targetStars": 2,
-              "items": [
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
+              "items": [],
               "altItems": []
             },
             {
-              "championId": "DA_Mel19",
+              "championId": "DA_Vayne19",
               "row": 3,
               "col": 2,
               "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
               "targetStars": 2,
               "items": [],
               "altItems": []
@@ -2186,70 +2166,58 @@
           ]
         },
         "final": {
-          "targetLevel": 8,
+          "targetLevel": 7,
           "units": [
             {
-              "championId": "DA_Alistar19",
+              "championId": "DA_Braum19",
               "row": 0,
               "col": 1,
               "role": "carry",
-              "targetStars": 2,
+              "targetStars": 3,
               "items": [
-                "TFT_Item_FrozenHeart",
-                "TFT_Item_FrozenHeart",
-                "TFT_Item_FrozenHeart"
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Crownguard"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Locke19",
+              "championId": "DA_Kaisa19",
               "row": 3,
               "col": 0,
-              "role": "flex",
-              "targetStars": 2,
+              "role": "carry",
+              "targetStars": 3,
               "items": [
-                "TFT_Item_ThiefsGloves"
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "DA_IllBeats19_Emblem"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Aurora19",
+              "championId": "DA_Draven19",
               "row": 3,
               "col": 6,
               "role": "carry",
-              "targetStars": 2,
+              "targetStars": 3,
               "items": [
                 "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_InfinityEdge",
                 "TFT_Item_PowerGauntlet"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuardianAngel"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
+              "championId": "DA_TwistedFate19",
               "row": 3,
               "col": 1,
-              "role": "carry",
+              "role": "flex",
               "targetStars": 2,
-              "items": [
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
+              "items": [],
               "altItems": []
             },
             {
-              "championId": "DA_Mel19",
+              "championId": "DA_Vayne19",
               "row": 3,
               "col": 2,
               "role": "flex",
@@ -2267,228 +2235,7 @@
               "altItems": []
             },
             {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_FrozenHeart",
-        "TFT_Item_ThiefsGloves",
-        "TFT_Item_SpearOfShojin",
-        "TFT_Item_JeweledGauntlet",
-        "TFT_Item_PowerGauntlet",
-        "TFT_Item_GuardianAngel"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Alistar19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
-    },
-    {
-      "id": "Crawl_comp-662",
-      "name": "Vayne Juggernaut",
-      "isCustom": false,
-      "tier": "A",
-      "playstyle": "fast-8",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.27,
-        "top4Rate": 0.54,
-        "winRate": 0.13,
-        "pickRate": 0.122
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Zac19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_FrozenHeart"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Draven19",
-              "row": 3,
-              "col": 0,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_LastWhisper"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_RunaansHurricane",
-                "TFT_Item_MadredsBloodrazor"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_TwistedFate19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Zac19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_FrozenHeart"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Draven19",
-              "row": 3,
-              "col": 0,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_LastWhisper"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_RunaansHurricane",
-                "TFT_Item_MadredsBloodrazor"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_TwistedFate19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yorick19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Braum19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 8,
-          "units": [
-            {
-              "championId": "DA_Zac19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_FrozenHeart"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Draven19",
-              "row": 3,
-              "col": 0,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_LastWhisper"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_RunaansHurricane",
-                "TFT_Item_MadredsBloodrazor"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_TwistedFate19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yorick19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Braum19",
+              "championId": "DA_Illaoi19",
               "row": 0,
               "col": 3,
               "role": "tank",
@@ -2504,15 +2251,6 @@
               "targetStars": 2,
               "items": [],
               "altItems": []
-            },
-            {
-              "championId": "DA_Gnar19",
-              "row": 0,
-              "col": 5,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
             }
           ]
         }
@@ -2520,499 +2258,20 @@
       "coreItems": [
         "TFT_Item_GargoyleStoneplate",
         "TFT_Item_WarmogsArmor",
-        "TFT_Item_FrozenHeart",
-        "TFT_Item_LastWhisper",
+        "TFT_Item_Crownguard",
         "TFT_Item_GuinsoosRageblade",
-        "TFT_Item_RunaansHurricane"
+        "TFT_Item_LastWhisper",
+        "DA_IllBeats19_Emblem"
       ],
       "recommendedAugments": [
         "DA_Kennen19_HeroAugment",
         "DA_Corrosion",
         "DA_PartialAscension"
       ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Zac19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
-    },
-    {
-      "id": "Crawl_comp-670",
-      "name": "APAhri Yuumi",
-      "isCustom": false,
-      "tier": "A",
-      "playstyle": "fast-8",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.3,
-        "top4Rate": 0.53,
-        "winRate": 0.13,
-        "pickRate": 0.12
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Garen19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_SteraksGage"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yuumi19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_19_Ahri",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Leona19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Garen19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_SteraksGage"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yuumi19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_19_Ahri",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Leona19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 8,
-          "units": [
-            {
-              "championId": "DA_Garen19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_SteraksGage"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yuumi19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_19_Ahri",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Leona19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Illaoi19",
-              "row": 0,
-              "col": 5,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Lucian19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_SteraksGage",
-        "TFT_Item_SpearOfShojin",
-        "TFT_Item_StatikkShiv",
-        "TFT_Item_Morellonomicon",
-        "TFT_Item_JeweledGauntlet"
+      "neededEmblems": [
+        "DA_IllBeats19_Emblem"
       ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Garen19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
-    },
-    {
-      "id": "Crawl_comp-672",
-      "name": "AD/APJazz Reroll",
-      "isCustom": false,
-      "tier": "A",
-      "playstyle": "reroll-3",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.33,
-        "top4Rate": 0.52,
-        "winRate": 0.12,
-        "pickRate": 0.118
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Redemption"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Lucian19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_InfinityEdge"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Redemption"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Lucian19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_InfinityEdge"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Ezreal19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Tristana19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 7,
-          "units": [
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Redemption"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Lucian19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_InfinityEdge"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Ezreal19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Tristana19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Ziggs19",
-              "row": 3,
-              "col": 3,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
-        "TFT_Item_Redemption",
-        "TFT_Item_SpearOfShojin",
-        "TFT_Item_JeweledGauntlet",
-        "TFT_Item_Morellonomicon"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Galio19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Braum19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
       "levelingGuide": "Slow roll 3★ tại cấp 7."
     },
     {
@@ -3023,10 +2282,10 @@
       "playstyle": "reroll-3",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.18,
-        "top4Rate": 0.56,
-        "winRate": 0.14,
-        "pickRate": 0.116
+        "avgPlacement": 4.27,
+        "top4Rate": 0.54,
+        "winRate": 0.13,
+        "pickRate": 0.122
       },
       "stages": {
         "early": {
@@ -3273,6 +2532,242 @@
       "levelingGuide": "Slow roll 3★ tại cấp 7."
     },
     {
+      "id": "Crawl_comp-672",
+      "name": "AD/APJazz Reroll",
+      "isCustom": false,
+      "tier": "A",
+      "playstyle": "reroll-3",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.3,
+        "top4Rate": 0.53,
+        "winRate": 0.13,
+        "pickRate": 0.12
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Lucian19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_InfinityEdge"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Lucian19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_InfinityEdge"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Ezreal19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Tristana19",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 7,
+          "units": [
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Lucian19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_InfinityEdge"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Ezreal19",
+              "row": 3,
+              "col": 1,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Tristana19",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Ziggs19",
+              "row": 3,
+              "col": 3,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_Redemption",
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_JeweledGauntlet",
+        "TFT_Item_Morellonomicon"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Galio19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Slow roll 3★ tại cấp 7."
+    },
+    {
       "id": "Crawl_comp-659",
       "name": "Ahri Sentinel",
       "isCustom": false,
@@ -3280,10 +2775,10 @@
       "playstyle": "fast-8",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.47,
-        "top4Rate": 0.49,
-        "winRate": 0.1,
-        "pickRate": 0.114
+        "avgPlacement": 4.59,
+        "top4Rate": 0.46,
+        "winRate": 0.09,
+        "pickRate": 0.118
       },
       "stages": {
         "early": {
@@ -3530,6 +3025,511 @@
       ],
       "neededEmblems": [],
       "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Garen19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
+    },
+    {
+      "id": "Crawl_comp-638",
+      "name": "Jhin Classic",
+      "isCustom": false,
+      "tier": "B",
+      "playstyle": "fast-8",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.44,
+        "top4Rate": 0.5,
+        "winRate": 0.11,
+        "pickRate": 0.116
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Thresh19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_Redemption",
+                "TFT_Item_Crownguard"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vladimir19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_AdaptiveHelm",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Jhin19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Deathblade",
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Smeech19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Bloodthirster",
+                "TFT_Item_SteraksGage",
+                "TFT_Item_TitansResolve"
+              ],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Thresh19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_Redemption",
+                "TFT_Item_Crownguard"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vladimir19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_AdaptiveHelm",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Jhin19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Deathblade",
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Smeech19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Bloodthirster",
+                "TFT_Item_SteraksGage",
+                "TFT_Item_TitansResolve"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Mel19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_KSante19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "DA_Thresh19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_Redemption",
+                "TFT_Item_Crownguard"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vladimir19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_AdaptiveHelm",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Jhin19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Deathblade",
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Smeech19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_Bloodthirster",
+                "TFT_Item_SteraksGage",
+                "TFT_Item_TitansResolve"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Mel19",
+              "row": 3,
+              "col": 1,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_KSante19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Nasus19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Lucian19",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_Redemption",
+        "TFT_Item_Crownguard",
+        "TFT_Item_BlueBuff",
+        "TFT_Item_AdaptiveHelm",
+        "TFT_Item_Morellonomicon"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Thresh19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
+    },
+    {
+      "id": "Crawl_comp-662",
+      "name": "Vayne Juggernaut",
+      "isCustom": false,
+      "tier": "B",
+      "playstyle": "fast-8",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.47,
+        "top4Rate": 0.49,
+        "winRate": 0.1,
+        "pickRate": 0.114
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Zac19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_RunaansHurricane",
+                "TFT_Item_MadredsBloodrazor"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_TwistedFate19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Zac19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_RunaansHurricane",
+                "TFT_Item_MadredsBloodrazor"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_TwistedFate19",
+              "row": 3,
+              "col": 1,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Yorick19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "DA_Zac19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_LastWhisper"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_RunaansHurricane",
+                "TFT_Item_MadredsBloodrazor"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_TwistedFate19",
+              "row": 3,
+              "col": 1,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Yorick19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Olaf19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Gnar19",
+              "row": 0,
+              "col": 5,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_FrozenHeart",
+        "TFT_Item_LastWhisper",
+        "TFT_Item_GuinsoosRageblade",
+        "TFT_Item_RunaansHurricane"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Zac19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
     },
     {
@@ -3811,7 +3811,7 @@
               "targetStars": 2,
               "items": [
                 "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption",
                 "TFT_Item_Redemption"
               ],
               "altItems": []
@@ -3864,7 +3864,7 @@
               "targetStars": 2,
               "items": [
                 "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption",
                 "TFT_Item_Redemption"
               ],
               "altItems": []
@@ -3935,7 +3935,7 @@
               "targetStars": 2,
               "items": [
                 "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption",
                 "TFT_Item_Redemption"
               ],
               "altItems": []
@@ -4025,11 +4025,11 @@
       },
       "coreItems": [
         "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
         "TFT_Item_Redemption",
         "TFT_Item_UnstableConcoction",
         "TFT_Item_JeweledGauntlet",
-        "TFT_Item_Morellonomicon"
+        "TFT_Item_Morellonomicon",
+        "TFT_Item_GuinsoosRageblade"
       ],
       "recommendedAugments": [
         "DA_Kennen19_HeroAugment",
@@ -5082,259 +5082,6 @@
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
     },
     {
-      "id": "Crawl_comp-668",
-      "name": "Graves Rapidfire",
-      "isCustom": false,
-      "tier": "B",
-      "playstyle": "fast-8",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.5,
-        "top4Rate": 0.48,
-        "winRate": 0.1,
-        "pickRate": 0.1
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Zac19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_SpectralGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_ThiefsGloves"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Graves19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "DA_Swiftstriker19_Emblem",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_GuardianAngel"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Kayle19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_RapidFireCannon",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_StatikkShiv"
-              ],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Zac19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_SpectralGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_ThiefsGloves"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Graves19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "DA_Swiftstriker19_Emblem",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_GuardianAngel"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Kayle19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_RapidFireCannon",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_StatikkShiv"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Locke19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yorick19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 8,
-          "units": [
-            {
-              "championId": "DA_Zac19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_SpectralGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_ThiefsGloves"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Graves19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "DA_Swiftstriker19_Emblem",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_GuardianAngel"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Kayle19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_RapidFireCannon",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_StatikkShiv"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Locke19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yorick19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Olaf19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Taric19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
-        "TFT_Item_SpectralGauntlet",
-        "TFT_Item_ThiefsGloves",
-        "DA_Swiftstriker19_Emblem",
-        "TFT_Item_UnstableConcoction"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [
-        "DA_Swiftstriker19_Emblem"
-      ],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Zac19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
-    },
-    {
       "id": "Crawl_comp-640",
       "name": "Zeri Exo",
       "isCustom": false,
@@ -5342,10 +5089,10 @@
       "playstyle": "fast-9",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.53,
-        "top4Rate": 0.47,
-        "winRate": 0.09,
-        "pickRate": 0.098
+        "avgPlacement": 4.5,
+        "top4Rate": 0.48,
+        "winRate": 0.1,
+        "pickRate": 0.1
       },
       "stages": {
         "early": {
@@ -5608,10 +5355,10 @@
       "playstyle": "fast-9",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.56,
-        "top4Rate": 0.46,
+        "avgPlacement": 4.53,
+        "top4Rate": 0.47,
         "winRate": 0.09,
-        "pickRate": 0.096
+        "pickRate": 0.098
       },
       "stages": {
         "early": {
@@ -5883,10 +5630,10 @@
       "playstyle": "reroll-3",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.59,
+        "avgPlacement": 4.56,
         "top4Rate": 0.46,
         "winRate": 0.09,
-        "pickRate": 0.094
+        "pickRate": 0.096
       },
       "stages": {
         "early": {
@@ -6134,10 +5881,10 @@
       "playstyle": "reroll-3",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.44,
-        "top4Rate": 0.5,
-        "winRate": 0.11,
-        "pickRate": 0.092
+        "avgPlacement": 4.59,
+        "top4Rate": 0.46,
+        "winRate": 0.09,
+        "pickRate": 0.094
       },
       "stages": {
         "early": {
@@ -6369,242 +6116,6 @@
       "levelingGuide": "Slow roll 3★ tại cấp 7."
     },
     {
-      "id": "Crawl_comp-661",
-      "name": "Bard Jazz",
-      "isCustom": false,
-      "tier": "B",
-      "playstyle": "reroll-3",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.47,
-        "top4Rate": 0.49,
-        "winRate": 0.1,
-        "pickRate": 0.09
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Amumu19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_Redemption",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Mel19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Amumu19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_Redemption",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Mel19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 7,
-          "units": [
-            {
-              "championId": "DA_Amumu19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_Redemption",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Bard19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Mel19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Jax19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_Redemption",
-        "TFT_Item_Crownguard",
-        "TFT_Item_SpearOfShojin",
-        "TFT_Item_JeweledGauntlet",
-        "TFT_Item_PowerGauntlet"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Amumu19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Slow roll 3★ tại cấp 7."
-    },
-    {
       "id": "Crawl_comp-636",
       "name": "Viego Butcher",
       "isCustom": false,
@@ -6612,10 +6123,10 @@
       "playstyle": "reroll-3",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.5,
-        "top4Rate": 0.48,
-        "winRate": 0.1,
-        "pickRate": 0.088
+        "avgPlacement": 4.44,
+        "top4Rate": 0.5,
+        "winRate": 0.11,
+        "pickRate": 0.092
       },
       "stages": {
         "early": {
@@ -6857,10 +6368,10 @@
       "playstyle": "reroll-1",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.53,
-        "top4Rate": 0.47,
-        "winRate": 0.09,
-        "pickRate": 0.086
+        "avgPlacement": 4.47,
+        "top4Rate": 0.49,
+        "winRate": 0.1,
+        "pickRate": 0.09
       },
       "stages": {
         "early": {
@@ -7084,10 +6595,10 @@
       "playstyle": "reroll-3",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.56,
-        "top4Rate": 0.46,
-        "winRate": 0.09,
-        "pickRate": 0.084
+        "avgPlacement": 4.5,
+        "top4Rate": 0.48,
+        "winRate": 0.1,
+        "pickRate": 0.088
       },
       "stages": {
         "early": {
@@ -7338,10 +6849,10 @@
       "playstyle": "reroll-2",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.59,
-        "top4Rate": 0.46,
+        "avgPlacement": 4.53,
+        "top4Rate": 0.47,
         "winRate": 0.09,
-        "pickRate": 0.082
+        "pickRate": 0.086
       },
       "stages": {
         "early": {
@@ -7583,10 +7094,10 @@
       "playstyle": "reroll-1",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.44,
-        "top4Rate": 0.5,
-        "winRate": 0.11,
-        "pickRate": 0.08
+        "avgPlacement": 4.56,
+        "top4Rate": 0.46,
+        "winRate": 0.09,
+        "pickRate": 0.084
       },
       "stages": {
         "early": {
@@ -7819,6 +7330,513 @@
       "neededEmblems": [],
       "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Kennen19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
       "levelingGuide": "Slow roll 3★ tại cấp 5–6."
+    },
+    {
+      "id": "Crawl_comp-632",
+      "name": "Rock",
+      "isCustom": false,
+      "tier": "C",
+      "playstyle": "fast-8",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.87,
+        "top4Rate": 0.42,
+        "winRate": 0.08,
+        "pickRate": 0.082
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Shyvana19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_RedBuff"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuardianAngel",
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_UnstableConcoction"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_RunaansHurricane"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Locke19",
+              "row": 3,
+              "col": 6,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Shyvana19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_RedBuff"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuardianAngel",
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_UnstableConcoction"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_RunaansHurricane"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Locke19",
+              "row": 3,
+              "col": 6,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Camille19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 8,
+          "units": [
+            {
+              "championId": "DA_Shyvana19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_RedBuff"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuardianAngel",
+                "TFT_Item_InfinityEdge",
+                "TFT_Item_UnstableConcoction"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_RunaansHurricane"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Locke19",
+              "row": 3,
+              "col": 6,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Camille19",
+              "row": 3,
+              "col": 1,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Varus19",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_RedBuff",
+        "TFT_Item_GuardianAngel",
+        "TFT_Item_InfinityEdge",
+        "TFT_Item_UnstableConcoction"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Shyvana19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
+    },
+    {
+      "id": "Crawl_comp-664",
+      "name": "Vayne Jazz",
+      "isCustom": false,
+      "tier": "C",
+      "playstyle": "fast-9",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.72,
+        "top4Rate": 0.42,
+        "winRate": 0.08,
+        "pickRate": 0.08
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Smeech19",
+              "row": 1,
+              "col": 2,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Rell19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vladimir19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 4,
+              "role": "support",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Smeech19",
+              "row": 1,
+              "col": 2,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Rell19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vladimir19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 4,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_RunaansHurricane"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Yone19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 9,
+          "units": [
+            {
+              "championId": "DA_Smeech19",
+              "row": 1,
+              "col": 2,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Rell19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_FrozenHeart"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vladimir19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
+              "row": 1,
+              "col": 4,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_ThiefsGloves"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Vayne19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GuinsoosRageblade",
+                "TFT_Item_LastWhisper",
+                "TFT_Item_RunaansHurricane"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Yone19",
+              "row": 3,
+              "col": 1,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Samira19",
+              "row": 3,
+              "col": 2,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_ThiefsGloves",
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_FrozenHeart",
+        "TFT_Item_BlueBuff",
+        "TFT_Item_JeweledGauntlet"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Smeech19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 9."
     },
     {
       "id": "Crawl_comp-650",
@@ -8087,11 +8105,11 @@
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
     },
     {
-      "id": "Crawl_comp-664",
-      "name": "Vayne Jazz",
+      "id": "Crawl_comp-668",
+      "name": "Graves Rapidfire",
       "isCustom": false,
       "tier": "C",
-      "playstyle": "fast-9",
+      "playstyle": "fast-8",
       "difficulty": "medium",
       "stats": {
         "avgPlacement": 4.78,
@@ -8104,7 +8122,20 @@
           "targetLevel": 4,
           "units": [
             {
-              "championId": "DA_Smeech19",
+              "championId": "DA_Zac19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_SpectralGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
               "row": 1,
               "col": 2,
               "role": "flex",
@@ -8115,39 +8146,28 @@
               "altItems": []
             },
             {
-              "championId": "DA_Rell19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_FrozenHeart"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vladimir19",
+              "championId": "DA_Graves19",
               "row": 3,
               "col": 0,
               "role": "carry",
               "targetStars": 2,
               "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_Morellonomicon"
+                "DA_Swiftstriker19_Emblem",
+                "TFT_Item_UnstableConcoction",
+                "TFT_Item_GuardianAngel"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 4,
-              "role": "support",
+              "championId": "DA_Kayle19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
               "targetStars": 2,
               "items": [
-                "TFT_Item_ThiefsGloves"
+                "TFT_Item_RapidFireCannon",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_StatikkShiv"
               ],
               "altItems": []
             }
@@ -8157,7 +8177,20 @@
           "targetLevel": 6,
           "units": [
             {
-              "championId": "DA_Smeech19",
+              "championId": "DA_Zac19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_SpectralGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Pyke19",
               "row": 1,
               "col": 2,
               "role": "flex",
@@ -8168,318 +8201,45 @@
               "altItems": []
             },
             {
-              "championId": "DA_Rell19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_FrozenHeart"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vladimir19",
+              "championId": "DA_Graves19",
               "row": 3,
               "col": 0,
               "role": "carry",
               "targetStars": 2,
               "items": [
-                "TFT_Item_BlueBuff",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_Morellonomicon"
+                "DA_Swiftstriker19_Emblem",
+                "TFT_Item_UnstableConcoction",
+                "TFT_Item_GuardianAngel"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 4,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_ThiefsGloves"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
+              "championId": "DA_Kayle19",
               "row": 3,
               "col": 6,
               "role": "carry",
               "targetStars": 2,
               "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_RunaansHurricane"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yone19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 9,
-          "units": [
-            {
-              "championId": "DA_Smeech19",
-              "row": 1,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_ThiefsGloves"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Rell19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_FrozenHeart"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vladimir19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_BlueBuff",
+                "TFT_Item_RapidFireCannon",
                 "TFT_Item_JeweledGauntlet",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 4,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_ThiefsGloves"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_RunaansHurricane"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Yone19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Galio19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Samira19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_ThiefsGloves",
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
-        "TFT_Item_FrozenHeart",
-        "TFT_Item_BlueBuff",
-        "TFT_Item_JeweledGauntlet"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Smeech19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 9."
-    },
-    {
-      "id": "Crawl_comp-632",
-      "name": "Rock",
-      "isCustom": false,
-      "tier": "C",
-      "playstyle": "fast-8",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.81,
-        "top4Rate": 0.42,
-        "winRate": 0.08,
-        "pickRate": 0.074
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_RedBuff"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuardianAngel",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_RunaansHurricane"
+                "TFT_Item_StatikkShiv"
               ],
               "altItems": []
             },
             {
               "championId": "DA_Locke19",
               "row": 3,
-              "col": 6,
+              "col": 1,
               "role": "support",
               "targetStars": 2,
               "items": [],
               "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_RedBuff"
-              ],
-              "altItems": []
             },
             {
-              "championId": "DA_Pyke19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuardianAngel",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Vayne19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_RunaansHurricane"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Locke19",
-              "row": 3,
-              "col": 6,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
+              "championId": "DA_Yorick19",
               "row": 0,
               "col": 2,
               "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Camille19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
               "targetStars": 2,
               "items": [],
               "altItems": []
@@ -8490,7 +8250,7 @@
           "targetLevel": 8,
           "units": [
             {
-              "championId": "DA_Shyvana19",
+              "championId": "DA_Zac19",
               "row": 0,
               "col": 1,
               "role": "carry",
@@ -8498,7 +8258,7 @@
               "items": [
                 "TFT_Item_GargoyleStoneplate",
                 "TFT_Item_WarmogsArmor",
-                "TFT_Item_RedBuff"
+                "TFT_Item_SpectralGauntlet"
               ],
               "altItems": []
             },
@@ -8506,51 +8266,53 @@
               "championId": "DA_Pyke19",
               "row": 1,
               "col": 2,
-              "role": "carry",
+              "role": "flex",
               "targetStars": 2,
               "items": [
-                "TFT_Item_GuardianAngel",
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_UnstableConcoction"
+                "TFT_Item_ThiefsGloves"
               ],
               "altItems": []
             },
             {
-              "championId": "DA_Vayne19",
+              "championId": "DA_Graves19",
               "row": 3,
               "col": 0,
               "role": "carry",
               "targetStars": 2,
               "items": [
-                "TFT_Item_GuinsoosRageblade",
-                "TFT_Item_LastWhisper",
-                "TFT_Item_RunaansHurricane"
+                "DA_Swiftstriker19_Emblem",
+                "TFT_Item_UnstableConcoction",
+                "TFT_Item_GuardianAngel"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Kayle19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_RapidFireCannon",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_StatikkShiv"
               ],
               "altItems": []
             },
             {
               "championId": "DA_Locke19",
               "row": 3,
-              "col": 6,
+              "col": 1,
               "role": "flex",
               "targetStars": 2,
               "items": [],
               "altItems": []
             },
             {
-              "championId": "DA_Swain19",
+              "championId": "DA_Yorick19",
               "row": 0,
               "col": 2,
               "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Camille19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
               "targetStars": 2,
               "items": [],
               "altItems": []
@@ -8565,10 +8327,10 @@
               "altItems": []
             },
             {
-              "championId": "DA_Varus19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
+              "championId": "DA_Taric19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
               "targetStars": 2,
               "items": [],
               "altItems": []
@@ -8579,9 +8341,9 @@
       "coreItems": [
         "TFT_Item_GargoyleStoneplate",
         "TFT_Item_WarmogsArmor",
-        "TFT_Item_RedBuff",
-        "TFT_Item_GuardianAngel",
-        "TFT_Item_InfinityEdge",
+        "TFT_Item_SpectralGauntlet",
+        "TFT_Item_ThiefsGloves",
+        "DA_Swiftstriker19_Emblem",
         "TFT_Item_UnstableConcoction"
       ],
       "recommendedAugments": [
@@ -8589,9 +8351,492 @@
         "DA_Corrosion",
         "DA_PartialAscension"
       ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Shyvana19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "neededEmblems": [
+        "DA_Swiftstriker19_Emblem"
+      ],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Zac19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
       "levelingGuide": "Lên cấp tiêu chuẩn và hoàn thiện đội hình ở cấp 8."
+    },
+    {
+      "id": "Crawl_comp-661",
+      "name": "Bard Jazz",
+      "isCustom": false,
+      "tier": "C",
+      "playstyle": "reroll-3",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.81,
+        "top4Rate": 0.42,
+        "winRate": 0.08,
+        "pickRate": 0.074
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Amumu19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_Redemption",
+                "TFT_Item_Crownguard"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Mel19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Amumu19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_Redemption",
+                "TFT_Item_Crownguard"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Mel19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_KSante19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 7,
+          "units": [
+            {
+              "championId": "DA_Amumu19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_Redemption",
+                "TFT_Item_Crownguard"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Mel19",
+              "row": 3,
+              "col": 6,
+              "role": "carry",
+              "targetStars": 2,
+              "items": [
+                "TFT_Item_BlueBuff",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Galio19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Swain19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_KSante19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Jax19",
+              "row": 3,
+              "col": 1,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_Redemption",
+        "TFT_Item_Crownguard",
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_JeweledGauntlet",
+        "TFT_Item_PowerGauntlet"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Amumu19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Slow roll 3★ tại cấp 7."
+    },
+    {
+      "id": "Crawl_comp-634",
+      "name": "K/DA Reroll",
+      "isCustom": false,
+      "tier": "C",
+      "playstyle": "reroll-1",
+      "difficulty": "medium",
+      "stats": {
+        "avgPlacement": 4.84,
+        "top4Rate": 0.42,
+        "winRate": 0.08,
+        "pickRate": 0.072
+      },
+      "stages": {
+        "early": {
+          "targetLevel": 4,
+          "units": [
+            {
+              "championId": "DA_Evelynn19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Gragas19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 4,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "mid": {
+          "targetLevel": 6,
+          "units": [
+            {
+              "championId": "DA_Evelynn19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Gragas19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 4,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Leona19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Ekko19",
+              "row": 3,
+              "col": 6,
+              "role": "support",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        },
+        "final": {
+          "targetLevel": 5,
+          "units": [
+            {
+              "championId": "DA_Evelynn19",
+              "row": 1,
+              "col": 2,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_JeweledGauntlet",
+                "TFT_Item_PowerGauntlet"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Gragas19",
+              "row": 0,
+              "col": 1,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_GargoyleStoneplate",
+                "TFT_Item_WarmogsArmor",
+                "TFT_Item_Redemption"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 0,
+              "role": "carry",
+              "targetStars": 3,
+              "items": [
+                "TFT_Item_SpearOfShojin",
+                "TFT_Item_StatikkShiv",
+                "TFT_Item_Morellonomicon"
+              ],
+              "altItems": []
+            },
+            {
+              "championId": "DA_AkaliKDA19",
+              "row": 1,
+              "col": 4,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Leona19",
+              "row": 0,
+              "col": 2,
+              "role": "tank",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Ekko19",
+              "row": 3,
+              "col": 6,
+              "role": "flex",
+              "targetStars": 2,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Lillia19",
+              "row": 0,
+              "col": 3,
+              "role": "tank",
+              "targetStars": 3,
+              "items": [],
+              "altItems": []
+            },
+            {
+              "championId": "DA_Neeko19",
+              "row": 0,
+              "col": 4,
+              "role": "tank",
+              "targetStars": 3,
+              "items": [],
+              "altItems": []
+            }
+          ]
+        }
+      },
+      "coreItems": [
+        "TFT_Item_SpearOfShojin",
+        "TFT_Item_JeweledGauntlet",
+        "TFT_Item_PowerGauntlet",
+        "TFT_Item_GargoyleStoneplate",
+        "TFT_Item_WarmogsArmor",
+        "TFT_Item_Redemption"
+      ],
+      "recommendedAugments": [
+        "DA_Kennen19_HeroAugment",
+        "DA_Corrosion",
+        "DA_PartialAscension"
+      ],
+      "neededEmblems": [],
+      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Evelynn19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
+      "levelingGuide": "Slow roll 3★ tại cấp 5–6."
     },
     {
       "id": "Crawl_comp-639",
@@ -8601,10 +8846,10 @@
       "playstyle": "reroll-2",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.84,
+        "avgPlacement": 4.87,
         "top4Rate": 0.42,
         "winRate": 0.08,
-        "pickRate": 0.072
+        "pickRate": 0.07
       },
       "stages": {
         "early": {
@@ -8846,10 +9091,10 @@
       "playstyle": "reroll-2",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.87,
+        "avgPlacement": 4.72,
         "top4Rate": 0.42,
         "winRate": 0.08,
-        "pickRate": 0.07
+        "pickRate": 0.068
       },
       "stages": {
         "early": {
@@ -9091,10 +9336,10 @@
       "playstyle": "reroll-2",
       "difficulty": "medium",
       "stats": {
-        "avgPlacement": 4.72,
+        "avgPlacement": 4.75,
         "top4Rate": 0.42,
         "winRate": 0.08,
-        "pickRate": 0.068
+        "pickRate": 0.066
       },
       "stages": {
         "early": {
@@ -9317,251 +9562,6 @@
       ],
       "neededEmblems": [],
       "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Nasus19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Slow roll 3★ tại cấp 5–6."
-    },
-    {
-      "id": "Crawl_comp-634",
-      "name": "K/DA Reroll",
-      "isCustom": false,
-      "tier": "C",
-      "playstyle": "reroll-1",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.75,
-        "top4Rate": 0.42,
-        "winRate": 0.08,
-        "pickRate": 0.066
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Evelynn19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gragas19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Redemption"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Seraphine19_Indie",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_AkaliKDA19",
-              "row": 1,
-              "col": 4,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Evelynn19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gragas19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Redemption"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Seraphine19_Indie",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_AkaliKDA19",
-              "row": 1,
-              "col": 4,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Leona19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Ekko19",
-              "row": 3,
-              "col": 6,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 5,
-          "units": [
-            {
-              "championId": "DA_Evelynn19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gragas19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Redemption"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Seraphine19_Indie",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_SpearOfShojin",
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_AkaliKDA19",
-              "row": 1,
-              "col": 4,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Leona19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Ekko19",
-              "row": 3,
-              "col": 6,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Lillia19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 3,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Neeko19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 3,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_SpearOfShojin",
-        "TFT_Item_JeweledGauntlet",
-        "TFT_Item_PowerGauntlet",
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
-        "TFT_Item_Redemption"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Evelynn19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
       "levelingGuide": "Slow roll 3★ tại cấp 5–6."
     },
     {
@@ -9828,756 +9828,6 @@
       ],
       "neededEmblems": [],
       "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Kobuko19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Slow roll 3★ tại cấp 5–6."
-    },
-    {
-      "id": "Crawl_comp-642",
-      "name": "Kayn Slayer",
-      "isCustom": false,
-      "tier": "C",
-      "playstyle": "reroll-1",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.81,
-        "top4Rate": 0.42,
-        "winRate": 0.08,
-        "pickRate": 0.062
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Kayn19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Sett19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_RedBuff",
-                "TFT_Item_SpectralGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Katarina19",
-              "row": 1,
-              "col": 4,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GuardianAngel",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Briar19",
-              "row": 3,
-              "col": 0,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Kayn19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Sett19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_RedBuff",
-                "TFT_Item_SpectralGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Katarina19",
-              "row": 1,
-              "col": 4,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GuardianAngel",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Briar19",
-              "row": 3,
-              "col": 0,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Camille19",
-              "row": 3,
-              "col": 6,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 5,
-          "units": [
-            {
-              "championId": "DA_Kayn19",
-              "row": 1,
-              "col": 2,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_InfinityEdge",
-                "TFT_Item_SteraksGage",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Sett19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_RedBuff",
-                "TFT_Item_SpectralGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Katarina19",
-              "row": 1,
-              "col": 4,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GuardianAngel",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Briar19",
-              "row": 3,
-              "col": 0,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Camille19",
-              "row": 3,
-              "col": 6,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Nasus19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Elise19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_InfinityEdge",
-        "TFT_Item_SteraksGage",
-        "TFT_Item_UnstableConcoction",
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_RedBuff",
-        "TFT_Item_SpectralGauntlet"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Kayn19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Slow roll 3★ tại cấp 5–6."
-    },
-    {
-      "id": "Crawl_comp-649",
-      "name": "Annie Hero",
-      "isCustom": false,
-      "tier": "C",
-      "playstyle": "reroll-2",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.84,
-        "top4Rate": 0.42,
-        "winRate": 0.08,
-        "pickRate": 0.06
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Tibbers19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Annie19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_Leviathan",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gwen19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Tibbers19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Annie19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_Leviathan",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gwen19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Aurora19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Tibbers19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_Crownguard"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Annie19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_Leviathan",
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gwen19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_StatikkShiv",
-                "TFT_Item_Morellonomicon"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Aurora19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_KSante19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 4,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Lux19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Elise19",
-              "row": 3,
-              "col": 3,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
-        "TFT_Item_Crownguard",
-        "TFT_Item_Leviathan",
-        "TFT_Item_JeweledGauntlet",
-        "TFT_Item_PowerGauntlet"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Tibbers19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
-      "levelingGuide": "Slow roll 3★ tại cấp 5–6."
-    },
-    {
-      "id": "Crawl_comp-645",
-      "name": "Elise Hero",
-      "isCustom": false,
-      "tier": "C",
-      "playstyle": "reroll-1",
-      "difficulty": "medium",
-      "stats": {
-        "avgPlacement": 4.87,
-        "top4Rate": 0.42,
-        "winRate": 0.08,
-        "pickRate": 0.058
-      },
-      "stages": {
-        "early": {
-          "targetLevel": 4,
-          "units": [
-            {
-              "championId": "DA_Elise19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_RedBuff"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gwen19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_StatikkShiv"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Nunu19",
-              "row": 3,
-              "col": 1,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "mid": {
-          "targetLevel": 6,
-          "units": [
-            {
-              "championId": "DA_Elise19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_RedBuff"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gwen19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_StatikkShiv"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Nunu19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Jinx19",
-              "row": 3,
-              "col": 2,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Aurora19",
-              "row": 3,
-              "col": 3,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        },
-        "final": {
-          "targetLevel": 8,
-          "units": [
-            {
-              "championId": "DA_Elise19",
-              "row": 3,
-              "col": 0,
-              "role": "carry",
-              "targetStars": 3,
-              "items": [
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_PowerGauntlet"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Shyvana19",
-              "row": 0,
-              "col": 1,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_GargoyleStoneplate",
-                "TFT_Item_WarmogsArmor",
-                "TFT_Item_RedBuff"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Gwen19",
-              "row": 3,
-              "col": 6,
-              "role": "carry",
-              "targetStars": 2,
-              "items": [
-                "TFT_Item_JeweledGauntlet",
-                "TFT_Item_UnstableConcoction",
-                "TFT_Item_StatikkShiv"
-              ],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Nunu19",
-              "row": 3,
-              "col": 1,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Jinx19",
-              "row": 3,
-              "col": 2,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Aurora19",
-              "row": 3,
-              "col": 3,
-              "role": "flex",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Tibbers19",
-              "row": 0,
-              "col": 2,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Swain19",
-              "row": 0,
-              "col": 3,
-              "role": "tank",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            },
-            {
-              "championId": "DA_Annie19",
-              "row": 3,
-              "col": 4,
-              "role": "support",
-              "targetStars": 2,
-              "items": [],
-              "altItems": []
-            }
-          ]
-        }
-      },
-      "coreItems": [
-        "TFT_Item_JeweledGauntlet",
-        "TFT_Item_UnstableConcoction",
-        "TFT_Item_PowerGauntlet",
-        "TFT_Item_GargoyleStoneplate",
-        "TFT_Item_WarmogsArmor",
-        "TFT_Item_RedBuff"
-      ],
-      "recommendedAugments": [
-        "DA_Kennen19_HeroAugment",
-        "DA_Corrosion",
-        "DA_PartialAscension"
-      ],
-      "neededEmblems": [],
-      "positioningNotes": "Ưu tiên trang bị chuẩn cho DA_Elise19 ở tuyến phù hợp, dàn chống chịu hàng đầu.",
       "levelingGuide": "Slow roll 3★ tại cấp 5–6."
     }
   ],
@@ -15911,7 +15161,7 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 39
+      "usageCount": 36
     },
     {
       "id": "TFT_Item_SpearOfShojin",
@@ -15931,7 +15181,7 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 28
+      "usageCount": 24
     },
     {
       "id": "TFT_Item_Morellonomicon",
@@ -15941,7 +15191,7 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 24
+      "usageCount": 23
     },
     {
       "id": "TFT_Item_PowerGauntlet",
@@ -15951,7 +15201,7 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 23
+      "usageCount": 21
     },
     {
       "id": "TFT_Item_WarmogsArmor",
@@ -15961,13 +15211,13 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 23
+      "usageCount": 20
     },
     {
-      "id": "TFT_Item_UnstableConcoction",
+      "id": "TFT_Item_Redemption",
       "name": {
-        "vi": "TFT_Item_UnstableConcoction",
-        "en": "Bàn Tay Công Lý"
+        "vi": "TFT_Item_Redemption",
+        "en": "Dây Chuyền Chuộc Tội"
       },
       "tier": "S",
       "category": "completed",
@@ -15981,33 +15231,23 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 19
-    },
-    {
-      "id": "TFT_Item_Redemption",
-      "name": {
-        "vi": "TFT_Item_Redemption",
-        "en": "Dây Chuyền Chuộc Tội"
-      },
-      "tier": "S",
-      "category": "completed",
-      "usageCount": 18
-    },
-    {
-      "id": "TFT_Item_InfinityEdge",
-      "name": {
-        "vi": "TFT_Item_InfinityEdge",
-        "en": "Vô Cực Kiếm"
-      },
-      "tier": "S",
-      "category": "completed",
-      "usageCount": 18
+      "usageCount": 17
     },
     {
       "id": "TFT_Item_LastWhisper",
       "name": {
         "vi": "TFT_Item_LastWhisper",
         "en": "Cung Xanh"
+      },
+      "tier": "S",
+      "category": "completed",
+      "usageCount": 17
+    },
+    {
+      "id": "TFT_Item_InfinityEdge",
+      "name": {
+        "vi": "TFT_Item_InfinityEdge",
+        "en": "Vô Cực Kiếm"
       },
       "tier": "S",
       "category": "completed",
@@ -16021,7 +15261,7 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 17
+      "usageCount": 16
     },
     {
       "id": "TFT_Item_SteraksGage",
@@ -16031,7 +15271,17 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 16
+      "usageCount": 15
+    },
+    {
+      "id": "TFT_Item_UnstableConcoction",
+      "name": {
+        "vi": "TFT_Item_UnstableConcoction",
+        "en": "Bàn Tay Công Lý"
+      },
+      "tier": "S",
+      "category": "completed",
+      "usageCount": 14
     },
     {
       "id": "TFT_Item_GuinsoosRageblade",
@@ -16071,7 +15321,7 @@
       },
       "tier": "S",
       "category": "completed",
-      "usageCount": 10
+      "usageCount": 9
     },
     {
       "id": "TFT_Item_BlueBuff",
@@ -16082,16 +15332,6 @@
       "tier": "S",
       "category": "completed",
       "usageCount": 9
-    },
-    {
-      "id": "TFT_Item_RedBuff",
-      "name": {
-        "vi": "TFT_Item_RedBuff",
-        "en": "Áo Choàng Lửa"
-      },
-      "tier": "S",
-      "category": "completed",
-      "usageCount": 8
     },
     {
       "id": "TFT_Item_Bloodthirster",
@@ -16124,14 +15364,14 @@
       "usageCount": 7
     },
     {
-      "id": "TFT_Item_SpectralGauntlet",
+      "id": "TFT_Item_RedBuff",
       "name": {
-        "vi": "TFT_Item_SpectralGauntlet",
-        "en": "Giáp Vai Nguyệt Thần"
+        "vi": "TFT_Item_RedBuff",
+        "en": "Áo Choàng Lửa"
       },
       "tier": "A",
       "category": "completed",
-      "usageCount": 5
+      "usageCount": 6
     },
     {
       "id": "TFT_Item_RapidFireCannon",
@@ -16142,6 +15382,26 @@
       "tier": "A",
       "category": "completed",
       "usageCount": 5
+    },
+    {
+      "id": "TFT_Item_Deathblade",
+      "name": {
+        "vi": "TFT_Item_Deathblade",
+        "en": "Kiếm Tử Thần"
+      },
+      "tier": "A",
+      "category": "completed",
+      "usageCount": 4
+    },
+    {
+      "id": "TFT_Item_SpectralGauntlet",
+      "name": {
+        "vi": "TFT_Item_SpectralGauntlet",
+        "en": "Giáp Vai Nguyệt Thần"
+      },
+      "tier": "A",
+      "category": "completed",
+      "usageCount": 4
     },
     {
       "id": "TFT_Item_IonicSpark",
@@ -16174,26 +15434,6 @@
       "usageCount": 4
     },
     {
-      "id": "TFT_Item_Leviathan",
-      "name": {
-        "vi": "TFT_Item_Leviathan",
-        "en": "Nanh Nashor"
-      },
-      "tier": "B",
-      "category": "completed",
-      "usageCount": 3
-    },
-    {
-      "id": "TFT_Item_Deathblade",
-      "name": {
-        "vi": "TFT_Item_Deathblade",
-        "en": "Kiếm Tử Thần"
-      },
-      "tier": "B",
-      "category": "completed",
-      "usageCount": 3
-    },
-    {
       "id": "TFT_Item_ArchangelsStaff",
       "name": {
         "vi": "TFT_Item_ArchangelsStaff",
@@ -16202,6 +15442,16 @@
       "tier": "B",
       "category": "completed",
       "usageCount": 3
+    },
+    {
+      "id": "TFT_Item_Leviathan",
+      "name": {
+        "vi": "TFT_Item_Leviathan",
+        "en": "Nanh Nashor"
+      },
+      "tier": "B",
+      "category": "completed",
+      "usageCount": 2
     },
     {
       "id": "TFT_Item_MadredsBloodrazor",
@@ -16294,7 +15544,7 @@
           "items": [
             "TFT_Item_GuardianAngel",
             "TFT_Item_UnstableConcoction",
-            "TFT_Item_UnstableConcoction"
+            "TFT_Item_Deathblade"
           ],
           "altItems": []
         },
@@ -16463,72 +15713,7 @@
       "notes": "Giữ máu đầu trận với khung Vayne Graves trước khi xoay sang DA_Zac19, DA_Pyke19."
     },
     {
-      "id": "Early_Crawl_comp-638_4",
-      "name": "Đầu game · Jhin Classic",
-      "targetStage": "2-1..3-2",
-      "holderChampionId": "DA_Thresh19",
-      "targetCarryIds": [
-        "DA_Thresh19",
-        "DA_Vladimir19"
-      ],
-      "units": [
-        {
-          "championId": "DA_Thresh19",
-          "row": 0,
-          "col": 1,
-          "role": "carry",
-          "targetStars": 2,
-          "items": [
-            "TFT_Item_GargoyleStoneplate",
-            "TFT_Item_Redemption",
-            "TFT_Item_Crownguard"
-          ],
-          "altItems": []
-        },
-        {
-          "championId": "DA_Vladimir19",
-          "row": 3,
-          "col": 0,
-          "role": "carry",
-          "targetStars": 2,
-          "items": [
-            "TFT_Item_BlueBuff",
-            "TFT_Item_AdaptiveHelm",
-            "TFT_Item_Morellonomicon"
-          ],
-          "altItems": []
-        },
-        {
-          "championId": "DA_Jhin19",
-          "row": 3,
-          "col": 6,
-          "role": "carry",
-          "targetStars": 2,
-          "items": [
-            "TFT_Item_Deathblade",
-            "TFT_Item_InfinityEdge",
-            "TFT_Item_LastWhisper"
-          ],
-          "altItems": []
-        },
-        {
-          "championId": "DA_Smeech19",
-          "row": 1,
-          "col": 2,
-          "role": "carry",
-          "targetStars": 2,
-          "items": [
-            "TFT_Item_Bloodthirster",
-            "TFT_Item_SteraksGage",
-            "TFT_Item_TitansResolve"
-          ],
-          "altItems": []
-        }
-      ],
-      "notes": "Giữ máu đầu trận với khung Jhin Classic trước khi xoay sang DA_Thresh19, DA_Vladimir19."
-    },
-    {
-      "id": "Early_Crawl_comp-627_5",
+      "id": "Early_Crawl_comp-627_4",
       "name": "Đầu game · Cổ Phong",
       "targetStage": "2-1..3-2",
       "holderChampionId": "DA_LeeSin19",
@@ -16593,7 +15778,129 @@
       "notes": "Giữ máu đầu trận với khung Cổ Phong trước khi xoay sang DA_LeeSin19, DA_Wukong19."
     },
     {
-      "id": "Early_Crawl_comp-633_6",
+      "id": "Early_Crawl_comp-660_5",
+      "name": "Đầu game · Aurora Carry",
+      "targetStage": "2-1..3-2",
+      "holderChampionId": "DA_Alistar19",
+      "targetCarryIds": [
+        "DA_Alistar19",
+        "DA_Locke19"
+      ],
+      "units": [
+        {
+          "championId": "DA_Alistar19",
+          "row": 0,
+          "col": 1,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_FrozenHeart",
+            "TFT_Item_FrozenHeart",
+            "TFT_Item_FrozenHeart"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "DA_Locke19",
+          "row": 3,
+          "col": 0,
+          "role": "flex",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_ThiefsGloves"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "DA_Aurora19",
+          "row": 3,
+          "col": 6,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_SpearOfShojin",
+            "TFT_Item_JeweledGauntlet",
+            "TFT_Item_PowerGauntlet"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "DA_Pyke19",
+          "row": 1,
+          "col": 2,
+          "role": "support",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_GuardianAngel"
+          ],
+          "altItems": []
+        }
+      ],
+      "notes": "Giữ máu đầu trận với khung Aurora Carry trước khi xoay sang DA_Alistar19, DA_Locke19."
+    },
+    {
+      "id": "Early_Crawl_comp-670_6",
+      "name": "Đầu game · APAhri Yuumi",
+      "targetStage": "2-1..3-2",
+      "holderChampionId": "DA_Garen19",
+      "targetCarryIds": [
+        "DA_Garen19",
+        "DA_Yuumi19"
+      ],
+      "units": [
+        {
+          "championId": "DA_Garen19",
+          "row": 0,
+          "col": 1,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_GargoyleStoneplate",
+            "TFT_Item_SteraksGage",
+            "TFT_Item_SteraksGage"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "DA_Yuumi19",
+          "row": 3,
+          "col": 0,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_SpearOfShojin",
+            "TFT_Item_StatikkShiv",
+            "TFT_Item_Morellonomicon"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "DA_19_Ahri",
+          "row": 3,
+          "col": 6,
+          "role": "carry",
+          "targetStars": 2,
+          "items": [
+            "TFT_Item_SpearOfShojin",
+            "TFT_Item_JeweledGauntlet",
+            "TFT_Item_PowerGauntlet"
+          ],
+          "altItems": []
+        },
+        {
+          "championId": "DA_Leona19",
+          "row": 0,
+          "col": 2,
+          "role": "tank",
+          "targetStars": 2,
+          "items": [],
+          "altItems": []
+        }
+      ],
+      "notes": "Giữ máu đầu trận với khung APAhri Yuumi trước khi xoay sang DA_Garen19, DA_Yuumi19."
+    },
+    {
+      "id": "Early_Crawl_comp-633_7",
       "name": "Đầu game · ADHeartsteel",
       "targetStage": "2-1..3-2",
       "holderChampionId": "DA_KSante19",
@@ -16654,67 +15961,6 @@
         }
       ],
       "notes": "Giữ máu đầu trận với khung ADHeartsteel trước khi xoay sang DA_KSante19, DA_Leona19."
-    },
-    {
-      "id": "Early_Crawl_comp-654_7",
-      "name": "Đầu game · Draven Kai'sa",
-      "targetStage": "2-1..3-2",
-      "holderChampionId": "DA_Braum19",
-      "targetCarryIds": [
-        "DA_Braum19",
-        "DA_Kaisa19"
-      ],
-      "units": [
-        {
-          "championId": "DA_Braum19",
-          "row": 0,
-          "col": 1,
-          "role": "carry",
-          "targetStars": 3,
-          "items": [
-            "TFT_Item_GargoyleStoneplate",
-            "TFT_Item_WarmogsArmor",
-            "TFT_Item_Crownguard"
-          ],
-          "altItems": []
-        },
-        {
-          "championId": "DA_Kaisa19",
-          "row": 3,
-          "col": 0,
-          "role": "carry",
-          "targetStars": 3,
-          "items": [
-            "TFT_Item_GuinsoosRageblade",
-            "TFT_Item_LastWhisper",
-            "DA_IllBeats19_Emblem"
-          ],
-          "altItems": []
-        },
-        {
-          "championId": "DA_Draven19",
-          "row": 3,
-          "col": 6,
-          "role": "carry",
-          "targetStars": 3,
-          "items": [
-            "TFT_Item_SpearOfShojin",
-            "TFT_Item_InfinityEdge",
-            "TFT_Item_PowerGauntlet"
-          ],
-          "altItems": []
-        },
-        {
-          "championId": "DA_TwistedFate19",
-          "row": 3,
-          "col": 1,
-          "role": "support",
-          "targetStars": 2,
-          "items": [],
-          "altItems": []
-        }
-      ],
-      "notes": "Giữ máu đầu trận với khung Draven Kai'sa trước khi xoay sang DA_Braum19, DA_Kaisa19."
     },
     {
       "id": "Early_Crawl_comp-667_8",
