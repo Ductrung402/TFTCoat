@@ -1,13 +1,12 @@
 import type { StaticCatalog } from '@core/catalog/static-catalog';
 import type { CompTemplate, LiveMatchState } from '@core/schemas';
-import { selectCompStageTab } from './stage-tabs';
 
 export interface ShopSlotMark {
   slotIndex: number;
   championId: string | null;
   championName: string;
   highlighted: boolean;
-  reason: 'target' | 'three-star' | 'early-guide' | 'skipped-two-star' | 'none';
+  reason: 'target' | 'three-star' | 'early-guide' | 'smeech-unlock' | 'skipped-two-star' | 'none';
   targetStars: number;
   currentStars: number;
 }
@@ -15,6 +14,7 @@ export interface ShopSlotMark {
 export interface ShopSuggestOptions {
   skipTwoStar?: boolean;
   earlyStageLock?: boolean;
+  smeechWantedIds?: string[];
 }
 
 export function evaluateShopSuggestions(
@@ -24,9 +24,7 @@ export function evaluateShopSuggestions(
   opts: ShopSuggestOptions = {},
 ): ShopSlotMark[] {
   const skipTwoStar = opts.skipTwoStar ?? true;
-  const tab = selectCompStageTab(state.stage, state.player.level, pinnedComp);
-  const activePlan =
-    pinnedComp?.stages[tab] ?? pinnedComp?.stages.final ?? null;
+  const activePlan = pinnedComp?.stages.final ?? null;
 
   const targetUnits = new Map<string, { targetStars: number; reason: 'target' | 'early-guide' }>();
 
@@ -37,15 +35,6 @@ export function evaluateShopSuggestions(
         targetStars: Math.max(prev?.targetStars ?? 0, slot.targetStars),
         reason: 'target',
       });
-    }
-    if (pinnedComp && tab !== 'final') {
-      for (const slot of pinnedComp.stages.final.units) {
-        const prev = targetUnits.get(slot.championId);
-        targetUnits.set(slot.championId, {
-          targetStars: Math.max(prev?.targetStars ?? 0, slot.targetStars),
-          reason: 'target',
-        });
-      }
     }
   } else if (opts.earlyStageLock !== false) {
     for (const early of catalog.earlyFormations.slice(0, 2)) {
@@ -80,6 +69,12 @@ export function evaluateShopSuggestions(
     return best;
   };
 
+  const smeechWantedSet = new Set(
+    (opts.smeechWantedIds ?? [])
+      .map((id) => catalog.resolveChampion(id)?.id ?? id)
+      .filter(Boolean),
+  );
+
   return state.shop.map((slot) => {
     if (slot.sold || !slot.championId) {
       return {
@@ -106,6 +101,24 @@ export function evaluateShopSuggestions(
     }
 
     if (!matchTarget) {
+      const currentStars = findOwnedStars(canonicalId);
+      const isSmeechBait =
+        currentStars === 0 &&
+        smeechWantedSet.size > 0 &&
+        [...smeechWantedSet].some(
+          (wId) => wId === canonicalId || catalog.sameChampionGroup(wId, canonicalId),
+        );
+      if (isSmeechBait) {
+        return {
+          slotIndex: slot.slotIndex,
+          championId: canonicalId,
+          championName: champName,
+          highlighted: true,
+          reason: 'smeech-unlock',
+          targetStars: 1,
+          currentStars: 0,
+        };
+      }
       return {
         slotIndex: slot.slotIndex,
         championId: canonicalId,
@@ -113,7 +126,7 @@ export function evaluateShopSuggestions(
         highlighted: false,
         reason: 'none',
         targetStars: 0,
-        currentStars: findOwnedStars(canonicalId),
+        currentStars,
       };
     }
 

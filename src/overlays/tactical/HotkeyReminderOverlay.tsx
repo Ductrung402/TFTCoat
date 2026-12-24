@@ -31,9 +31,6 @@ export function HotkeyReminderOverlay({
 
   const keyList = [
     { key: hk?.panel ?? 'Alt+Q', label: 'Panel' },
-    { key: hk?.tray ?? 'Alt+W', label: t('Khay đồ', lang) },
-    { key: hk?.chat ?? 'Alt+A', label: 'AI Chat' },
-    { key: hk?.icons ?? 'Alt+E', label: t('Cơ chế mùa', lang) },
     { key: hk?.main ?? 'Alt+C', label: t('Mở app', lang) },
   ];
 

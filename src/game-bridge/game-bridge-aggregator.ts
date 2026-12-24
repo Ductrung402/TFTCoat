@@ -82,9 +82,15 @@ export class GameBridgeAggregator {
 
   start(): void {
     if (this.opts.spawnSidecar !== false && this.opts.config.vision.enabled) {
+      const repoRoot = process.cwd();
       this.sidecarProc.start({
         modelsDir: this.opts.config.modelsDir,
+        catalogPath: join(repoRoot, 'resources', 'meta-cache', 'static-catalog.json'),
+        metaSnapshotPath: join(repoRoot, 'data', 'meta-snapshot.json'),
+        templatesDir: join(repoRoot, 'resources', 'meta-cache'),
         configPath: join(this.opts.userDataDir, 'config.json'),
+        clientLanguage: this.opts.config.vision.clientLanguage,
+        enableOcrFallback: this.opts.config.vision.enableOcrFallback,
         onListening: (port, token) => {
           void this.sidecarWs.connect(port, token).catch(() => undefined);
         },
@@ -103,6 +109,7 @@ export class GameBridgeAggregator {
     const scan = await scanRunningGameProcesses().catch(() => ({ running: false, processName: '', riotProcesses: [] }));
     if (scan.running !== this.status.gameDetected) {
       this.patchStatus({ gameDetected: scan.running });
+      this.pushSidecarConfig(this.opts.config);
     }
   }
 
@@ -111,6 +118,7 @@ export class GameBridgeAggregator {
       modelsDir: cfg.modelsDir,
       vision: cfg.vision,
       roiProfile: this.roiProfile,
+      gameDetected: this.status.gameDetected,
     });
   }
 

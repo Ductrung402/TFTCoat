@@ -56,6 +56,16 @@ body,
 }
 
 /* Solid high-contrast overlay rank badges */
+.overlay-drag-handle {
+  -webkit-app-region: drag;
+  cursor: move;
+}
+
+.overlay-no-drag {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
 .ov-rank-s { background: #ef4056; color: #ffffff; }
 .ov-rank-a { background: #f5c518; color: #0d1117; }
 .ov-rank-b { background: #4b9fea; color: #ffffff; }

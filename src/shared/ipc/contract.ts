@@ -5,6 +5,7 @@ export const HotkeyIdSchema = z.enum(['main', 'panel', 'tray', 'chat', 'icons'])
 export type HotkeyId = z.infer<typeof HotkeyIdSchema>;
 
 export const OverlayWindowIdSchema = z.enum([
+  'static-overlay',
   'pinned-panel',
   'shop',
   'augment',
@@ -14,6 +15,7 @@ export const OverlayWindowIdSchema = z.enum([
   'balance',
   'streak-alert',
   'set-mechanics',
+  'smeech-flex-panel',
   'ai-chat',
   'hotkey-reminder',
   'flex-banner',
@@ -190,8 +192,13 @@ export const IPC_CHANNELS = {
   COMPS_SAVE_CUSTOM: 'tftcoat:comps:save-custom',
   COMPS_DELETE_CUSTOM: 'tftcoat:comps:delete-custom',
   COMPS_IMPORT_CODE: 'tftcoat:comps:import-code',
+  COMPS_DECODE_CODE: 'tftcoat:comps:decode-code',
   COMPS_EXPORT_CODE: 'tftcoat:comps:export-code',
+  COMPS_PIN_CUSTOM_BOARD: 'tftcoat:comps:pin-custom-board',
   FLEX_EVALUATE: 'tftcoat:flex:evaluate',
+  SMEECH_SOLVE: 'tftcoat:smeech:solve',
+  TRAIT_FLEX_SOLVE: 'tftcoat:trait-flex:solve',
+  TACTICAL_STATE_SET: 'tftcoat:tactical:set',
 
   BRIDGE_STATUS: 'tftcoat:bridge:status',
   LIVE_GET: 'tftcoat:live:get',
@@ -243,9 +250,42 @@ export const IpcSchemas = {
   FlexEvaluateReq: z.object({
     items: z.array(z.string()),
     championIds: z.array(z.string()),
+    emblems: z.array(z.string()).optional(),
     augmentIds: z.array(z.string()),
     gold: z.number().min(0).optional(),
     stage: z.string().optional(),
+  }),
+  SmeechSolveReq: z.object({
+    boardUnits: z.array(z.string()).optional(),
+    lockedUnits: z.array(z.string()).optional(),
+    emblems: z.array(z.string()).optional(),
+    ownedUnits: z.array(z.string()).optional(),
+    unlockedChampionIds: z.array(z.string()).optional(),
+    collabRoster: z.array(z.string()).optional(),
+    maxSlots: z.number().int().min(1).max(10).optional(),
+    targetTraits: z.number().int().min(1).max(12).optional(),
+    mode: z.enum(['optimal_swap', 'cheapest', 'min_swaps', 'combat_viable']).optional(),
+  }),
+  TraitFlexSolveReq: z.object({
+    targetLevel: z.union([z.literal(7), z.literal(8), z.literal(9), z.literal(10)]),
+    targetTraits: z.number().int().min(0).max(13).optional(),
+    coreUnits: z.array(z.string()),
+    emblems: z.array(z.string()).optional(),
+    collabRoster: z.array(z.string()).optional(),
+    unlockedChampionIds: z.array(z.string()).optional(),
+    requireCollabCount: z.union([z.literal(0), z.literal(3), z.literal(5)]).optional(),
+  }),
+  TacticalStateSetReq: z.object({
+    smeechMode: z.enum(['optimal_swap', 'cheapest', 'min_swaps', 'combat_viable']).optional(),
+    smeechTargetActive: z.boolean().optional(),
+    collabRoster: z.array(z.string()).optional(),
+    collabTargetLevel: z.union([z.literal(7), z.literal(8), z.literal(9)]).optional(),
+  }),
+  PinCustomBoardReq: z.object({
+    name: z.string().min(1).max(80),
+    championIds: z.array(z.string().min(1)).min(1).max(10),
+    targetLevel: z.number().int().min(4).max(10).optional(),
+    notes: z.string().max(400).optional(),
   }),
   TriggerScanReq: z.object({
     target: z.enum(['all', 'augment_cards', 'shop', 'item_bench', 'armory']).default('all'),

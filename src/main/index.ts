@@ -3,10 +3,12 @@ import { existsSync, readFileSync } from 'fs';
 import { isAbsolute, join } from 'path';
 import {
   AugmentSchema,
+  autoPositionUnits,
   compFromTeamPlannerCode,
   CompTemplateSchema,
   CompositeMetaProvider,
   ConfigStore,
+  decodeTeamPlannerCode,
   DEFAULT_META_FEED_URL,
   encodeTeamPlannerCode,
   StaticCatalog,
@@ -18,7 +20,13 @@ import {
   getGameConfigStatus,
   setGameBorderless,
 } from '@bridge/index';
-import { evaluateAllStrategies, evaluateFlexComps } from '@strategy/index';
+import {
+  evaluateAllStrategies,
+  evaluateFlexComps,
+  solveSmeechUnlock,
+  solveTraitFlexBoard,
+  type SetMechanicsOptions,
+} from '@strategy/index';
 import {
   CaptureGuard,
   CompEchoGuard,
@@ -51,6 +59,7 @@ import {
 } from '@shared/ipc/contract';
 import type { LiveSnapshotPayload } from '@shared/ipc/window-api';
 import { AiChatStore, AiStreamClient } from './ai/ai-stream-client';
+import { buildVerifiedAiContext, GeminiAdvisorCoordinator } from './ai/gemini-advisor';
 import { CustomCompsStore } from './system/custom-comps-store';
 import { exportDiagnosticsBundle } from './system/diagnostics';
 import { DiscordPresenceManager } from './system/discord-presence';
@@ -86,7 +95,21 @@ function createMainWindow(): BrowserWindow {
   return win;
 }
 
+const gotSingleInstanceLock = app.requestSingleInstanceLock();
+if (!gotSingleInstanceLock) {
+  app.quit();
+} else {
+  app.on('second-instance', () => {
+    if (mainWindow && !mainWindow.isDestroyed()) {
+      if (mainWindow.isMinimized()) mainWindow.restore();
+      mainWindow.show();
+      mainWindow.focus();
+    }
+  });
+}
+
 app.whenReady().then(() => {
+  if (!gotSingleInstanceLock) return;
   const userDataDir = app.getPath('userData');
   const configStore = new ConfigStore(userDataDir);
   const customComps = new CustomCompsStore(userDataDir);
@@ -156,7 +179,12 @@ app.whenReady().then(() => {
     join(__dirname, '../renderer/overlays/index.html'),
     process.env.ELECTRON_RENDERER_URL,
   );
-  const overlayMgr = new OverlayWindowManager(overlayFactory);
+  const overlayMgr = new OverlayWindowManager(overlayFactory, (id, movedBounds) => {
+    const g = scaler.getBounds();
+    const normX = Number(Math.max(0, Math.min(0.95, (movedBounds.x - g.x) / Math.max(1, g.width))).toFixed(4));
+    const normY = Number(Math.max(0, Math.min(0.95, (movedBounds.y - g.y) / Math.max(1, g.height))).toFixed(4));
+    configStore.update({ windowPositions: { [id]: { x: normX, y: normY } } });
+  });
   const secondScreen = new SecondScreenManager();
   const styleMgr = new OverlayStyleManager(userDataDir);
   const hotkeys = new GlobalHotkeyManager(userDataDir, {
@@ -169,21 +197,43 @@ app.whenReady().then(() => {
 
   const timelineRecorder = new TimelineRecorder(userDataDir);
   const cfgInit = configStore.get();
-  const videoRecorder = new Mp4VideoRecorder(
-    userDataDir,
-    cfgInit.recorder.outputDir || undefined,
-    cfgInit.recorder.fps,
-    cfgInit.recorder.maxStorageGb,
-  );
+  let videoRecorder: Mp4VideoRecorder | null = null;
+  let replayProtocolInstalled = false;
+  const ensureVideoRecorder = (): Mp4VideoRecorder => {
+    const cfgNow = configStore.get();
+    if (!replayProtocolInstalled) {
+      replayProtocolInstalled = true;
+      installReplayProtocol((matchId) => videoRecorder?.resolveVideoPath(matchId) ?? null);
+    }
+    if (!videoRecorder) {
+      videoRecorder = new Mp4VideoRecorder(
+        userDataDir,
+        cfgNow.recorder.outputDir || undefined,
+        cfgNow.recorder.fps,
+        cfgNow.recorder.maxStorageGb,
+      );
+    }
+    return videoRecorder;
+  };
+  if (cfgInit.features.videoRecorder || cfgInit.recorder.autoRecord) {
+    ensureVideoRecorder();
+  }
   const historyStore = new MatchHistoryStore(userDataDir);
   const aiChatStore = new AiChatStore(userDataDir);
   const aiStreamClient = new AiStreamClient();
+  const geminiCoordinator = new GeminiAdvisorCoordinator();
   const matchReviewClient = new MatchReviewClient(userDataDir);
   const discordRpc = new DiscordPresenceManager();
   discordRpc.setEnabled(cfgInit.discordRpcEnabled);
 
   let pinnedCompId: string | null = catalog.comps[0]?.id ?? null;
   let lastWasInMatch = false;
+  let tacticalState: SetMechanicsOptions = {
+    smeechMode: 'optimal_swap',
+    smeechTargetActive: false,
+    collabRoster: [],
+    collabTargetLevel: 8,
+  };
 
   const bridge = new GameBridgeAggregator({
     userDataDir,
@@ -194,17 +244,13 @@ app.whenReady().then(() => {
         captureGuard.setPicking(true, overlayMgr.getAllWindows());
       }
     },
-    onCaptureDone: (zone) => {
-      if (zone === 'augment_cards') {
-        captureGuard.setPicking(false, overlayMgr.getAllWindows());
-      }
+    onCaptureDone: () => {
+      // Keep permanent WDA_EXCLUDEFROMCAPTURE protection intact on Win10 2004+ overlays.
     },
   });
 
   const healthLogger = new HealthLogger(userDataDir, app.getVersion(), () => bridge.getStatus().inMatch);
   const ungracefulLastExit = healthLogger.start();
-
-  installReplayProtocol((matchId) => videoRecorder.resolveVideoPath(matchId));
 
   const getAllComps = (): CompTemplate[] => [...customComps.list(), ...catalog.comps];
   const getPinnedComp = (): CompTemplate | null => {
@@ -216,19 +262,33 @@ app.whenReady().then(() => {
 
   const defineAllOverlays = () => {
     const g = scaler.getBounds();
+    const saved = configStore.get().windowPositions;
+    const withSavedPos = (
+      id: OverlayWindowId,
+      fallback: { x: number; y: number; width: number; height: number },
+    ) => {
+      const pos = saved[id];
+      if (!pos) return fallback;
+      const px = Math.max(
+        g.x,
+        Math.min(g.x + g.width - fallback.width, g.x + Math.round(pos.x * g.width)),
+      );
+      const py = Math.max(
+        g.y,
+        Math.min(g.y + g.height - fallback.height, g.y + Math.round(pos.y * g.height)),
+      );
+      return { ...fallback, x: px, y: py };
+    };
     const panelPos = computePinnedPanelDefaultPosition(g, { width: 440, height: 500 });
-    overlayMgr.define({ id: 'pinned-panel', bounds: { ...panelPos, width: 440, height: 500 }, interactive: true, clipCards: true });
-    overlayMgr.define({ id: 'shop', bounds: scaler.fromNormalized({ x: 0.24, y: 0.84, width: 0.52, height: 0.14 }), interactive: false });
-    overlayMgr.define({ id: 'augment', bounds: scaler.fromNormalized({ x: 0.18, y: 0.22, width: 0.64, height: 0.12 }), interactive: false });
-    overlayMgr.define({ id: 'item-tray', bounds: scaler.fromReference1080({ x: 290, y: 110, width: 290, height: 340 }), interactive: true });
-    overlayMgr.define({ id: 'carousel', bounds: scaler.fromNormalized({ x: 0.34, y: 0.12, width: 0.32, height: 0.22 }), interactive: false });
-    overlayMgr.define({ id: 'armory', bounds: scaler.fromNormalized({ x: 0.2, y: 0.78, width: 0.6, height: 0.16 }), interactive: false });
-    overlayMgr.define({ id: 'balance', bounds: scaler.fromNormalized({ x: 0.38, y: 0.8, width: 0.24, height: 0.055 }), interactive: false });
-    overlayMgr.define({ id: 'streak-alert', bounds: scaler.fromNormalized({ x: 0.25, y: 0.12, width: 0.5, height: 0.07 }), interactive: false });
-    overlayMgr.define({ id: 'set-mechanics', bounds: scaler.fromReference1080({ x: 600, y: 380, width: 320, height: 320 }), interactive: true });
-    overlayMgr.define({ id: 'ai-chat', bounds: scaler.fromReference1080({ x: 40, y: 180, width: 340, height: 400 }), interactive: true });
-    overlayMgr.define({ id: 'hotkey-reminder', bounds: scaler.fromNormalized({ x: 0.22, y: 0.03, width: 0.56, height: 0.05 }), interactive: false });
-    overlayMgr.define({ id: 'flex-banner', bounds: scaler.fromNormalized({ x: 0.34, y: 0.1, width: 0.32, height: 0.08 }), interactive: true });
+    overlayMgr.define({ id: 'static-overlay', bounds: { x: g.x, y: g.y, width: g.width, height: g.height }, interactive: false });
+    overlayMgr.define({ id: 'pinned-panel', bounds: withSavedPos('pinned-panel', { ...panelPos, width: 440, height: 500 }), interactive: true, clipCards: true });
+    overlayMgr.define({ id: 'smeech-flex-panel', bounds: withSavedPos('smeech-flex-panel', scaler.fromReference1080({ x: 30, y: 120, width: 430, height: 540 })), interactive: true, clipCards: true });
+    overlayMgr.define({ id: 'item-tray', bounds: withSavedPos('item-tray', scaler.fromReference1080({ x: 290, y: 110, width: 290, height: 340 })), interactive: true });
+    overlayMgr.define({ id: 'carousel', bounds: withSavedPos('carousel', scaler.fromNormalized({ x: 0.34, y: 0.12, width: 0.32, height: 0.25 })), interactive: true });
+    overlayMgr.define({ id: 'balance', bounds: withSavedPos('balance', scaler.fromNormalized({ x: 0.38, y: 0.79, width: 0.24, height: 0.06 })), interactive: true });
+    overlayMgr.define({ id: 'set-mechanics', bounds: withSavedPos('set-mechanics', scaler.fromReference1080({ x: 600, y: 380, width: 320, height: 320 })), interactive: true });
+    overlayMgr.define({ id: 'ai-chat', bounds: withSavedPos('ai-chat', scaler.fromReference1080({ x: 40, y: 180, width: 340, height: 400 })), interactive: true });
+    overlayMgr.define({ id: 'flex-banner', bounds: withSavedPos('flex-banner', scaler.fromNormalized({ x: 0.34, y: 0.1, width: 0.32, height: 0.08 })), interactive: true });
   };
   defineAllOverlays();
 
@@ -236,7 +296,9 @@ app.whenReady().then(() => {
     const live = bridge.getState();
     const pinned = getPinnedComp();
     const cfg = configStore.get();
-    const strategy = live ? evaluateAllStrategies(live, pinned, catalog, cfg) : null;
+    const strategy = live
+      ? evaluateAllStrategies(live, pinned, catalog, cfg, undefined, tacticalState)
+      : null;
     return {
       liveState: live,
       strategy,
@@ -257,20 +319,58 @@ app.whenReady().then(() => {
     broadcastEvent(IPC_EVENTS.LIVE_SNAPSHOT, buildSnapshot());
   };
 
+  const TEMPORARILY_DISABLED_OVERLAYS = new Set<OverlayWindowId>([
+    'carousel',
+    'item-tray',
+    'balance',
+    'ai-chat',
+    'set-mechanics',
+    'smeech-flex-panel',
+  ]);
+  const userHiddenOverlays = new Set<OverlayWindowId>();
+  const userPinnedVisibleOverlays = new Set<OverlayWindowId>();
+  const recordOverlayToggle = (id: OverlayWindowId, visible: boolean) => {
+    if (visible) {
+      userHiddenOverlays.delete(id);
+    } else {
+      userHiddenOverlays.add(id);
+      userPinnedVisibleOverlays.delete(id);
+    }
+  };
+
   const syncOverlayVisibility = (state: LiveMatchState | null) => {
     const cfg = configStore.get();
     const inMatch = Boolean(state?.inMatch);
-    captureGuard.setPicking(state?.phase === 'augment_pick', overlayMgr.getAllWindows());
+    const gameFocused = state?.visionMeta?.gameForeground !== false;
+    if (state?.phase === 'augment_pick' && gameFocused) {
+      captureGuard.setPicking(true, overlayMgr.getAllWindows());
+    }
+
+    // Temporarily disabled overlays stay hidden regardless of saved config.json flags.
+    for (const disabledId of TEMPORARILY_DISABLED_OVERLAYS) {
+      overlayMgr.hideWindow(disabledId);
+    }
 
     if (!inMatch) {
       for (const id of [
-        'shop',
-        'augment',
-        'item-tray',
-        'carousel',
-        'armory',
-        'balance',
-        'streak-alert',
+        'static-overlay',
+        'pinned-panel',
+        'smeech-flex-panel',
+        'flex-banner',
+      ] as OverlayWindowId[]) {
+        if (!userPinnedVisibleOverlays.has(id)) {
+          overlayMgr.hideWindow(id);
+        }
+      }
+      return;
+    }
+
+    // Alt+Tab / unfocused game: temporarily hide all live overlays without terminating the match
+    if (!gameFocused) {
+      for (const id of [
+        'static-overlay',
+        'pinned-panel',
+        'smeech-flex-panel',
         'flex-banner',
       ] as OverlayWindowId[]) {
         overlayMgr.hideWindow(id);
@@ -278,43 +378,64 @@ app.whenReady().then(() => {
       return;
     }
 
-    if (cfg.features.shopSuggest && state?.phase === 'planning') overlayMgr.showWindow('shop', false);
-    else overlayMgr.hideWindow('shop');
+    const anyStaticLayerEnabled = Boolean(
+      cfg.features.shopSuggest ||
+        cfg.features.augmentSuggest ||
+        cfg.features.itemSelectSuggest ||
+        cfg.features.streakAlert ||
+        cfg.features.hotkeyReminder,
+    );
+    if (anyStaticLayerEnabled && !userHiddenOverlays.has('static-overlay')) {
+      overlayMgr.showWindow('static-overlay', false);
+    } else {
+      overlayMgr.hideWindow('static-overlay');
+    }
 
-    if (cfg.features.augmentSuggest && state?.phase === 'augment_pick') overlayMgr.showWindow('augment', false);
-    else overlayMgr.hideWindow('augment');
+    if (cfg.features.pinnedPanel && !userHiddenOverlays.has('pinned-panel')) {
+      overlayMgr.showWindow('pinned-panel', false);
+    } else {
+      overlayMgr.hideWindow('pinned-panel');
+    }
 
-    if (cfg.features.carouselSuggest && state?.phase === 'carousel') overlayMgr.showWindow('carousel', false);
-    else overlayMgr.hideWindow('carousel');
-
-    if (cfg.features.itemSelectSuggest && state?.phase === 'armory_pick') overlayMgr.showWindow('armory', false);
-    else overlayMgr.hideWindow('armory');
-
-    if (cfg.features.balanceBar) overlayMgr.showWindow('balance', false);
-    else overlayMgr.hideWindow('balance');
+    if (userPinnedVisibleOverlays.has('smeech-flex-panel') && !userHiddenOverlays.has('smeech-flex-panel')) {
+      overlayMgr.showWindow('smeech-flex-panel', false);
+    }
   };
 
   bridge.onStateChange((state) => {
     const cfg = configStore.get();
     if (state.inMatch && !lastWasInMatch) {
       lastWasInMatch = true;
+      userHiddenOverlays.clear();
+      userPinnedVisibleOverlays.clear();
       secondScreen.onMatchStateChange(true, cfg.hideMainInGame, mainWindow, screen.getAllDisplays(), screen.getPrimaryDisplay().id);
       if (cfg.features.pinnedPanel) overlayMgr.showWindow('pinned-panel', false);
-      if (cfg.features.itemTray) overlayMgr.showWindow('item-tray', false);
-      if (cfg.features.hotkeyReminder) overlayMgr.showWindow('hotkey-reminder', false);
-      if (cfg.recorder.autoRecord) videoRecorder.startRecording(state.matchId);
+      if (cfg.features.hotkeyReminder) overlayMgr.showWindow('static-overlay', false);
+      if (cfg.features.videoRecorder && cfg.recorder.autoRecord) {
+        ensureVideoRecorder().startRecording(state.matchId);
+      }
     }
 
     if (state.inMatch) {
-      timelineRecorder.recordState(state, videoRecorder.getActiveStartedAt());
-      discordRpc.updateActivity({ inMatch: true, stage: state.stage, compName: getPinnedComp()?.name });
+      timelineRecorder.recordState(state, videoRecorder?.getActiveStartedAt() ?? null);
+      const pinned = getPinnedComp();
+      const cfgNow = configStore.get();
+      const snapStrategy = evaluateAllStrategies(state, pinned, catalog, cfgNow, undefined, tacticalState);
+      timelineRecorder.recordFeatureSnapshot(state, snapStrategy.features, snapStrategy.localGameplan);
+      discordRpc.updateActivity({ inMatch: true, stage: state.stage, compName: pinned?.name });
     }
 
     if (state.phase === 'ended' && lastWasInMatch) {
       lastWasInMatch = false;
+      tacticalState = {
+        smeechMode: 'optimal_swap',
+        smeechTargetActive: false,
+        collabRoster: [],
+        collabTargetLevel: 8,
+      };
       secondScreen.onMatchStateChange(false, cfg.hideMainInGame, mainWindow, screen.getAllDisplays(), screen.getPrimaryDisplay().id);
       let videoPath: string | null = null;
-      if (videoRecorder.getStatus().recording) {
+      if (videoRecorder?.getStatus().recording) {
         const recStatus = videoRecorder.stopRecording();
         videoPath = recStatus.recordings[0]?.filePath ?? null;
       }
@@ -337,13 +458,34 @@ app.whenReady().then(() => {
     if (mainWindow.isVisible()) mainWindow.hide();
     else mainWindow.show();
   });
-  hotkeys.bind('panel', () => overlayMgr.toggleWindow('pinned-panel'));
-  hotkeys.bind('tray', () => overlayMgr.toggleWindow('item-tray'));
-  hotkeys.bind('chat', () => overlayMgr.toggleWindow('ai-chat'));
-  hotkeys.bind('icons', () => overlayMgr.toggleWindow('set-mechanics'));
+  hotkeys.bind('panel', () => recordOverlayToggle('pinned-panel', overlayMgr.toggleWindow('pinned-panel')));
+  hotkeys.bind('tray', () => {
+    broadcastEvent(IPC_EVENTS.HOTKEY_NOTICE, {
+      text: 'Khay đồ / Đi chợ / Thanh cân bằng đang tạm đóng',
+      kind: 'info',
+    });
+  });
+  hotkeys.bind('chat', () => {
+    broadcastEvent(IPC_EVENTS.HOTKEY_NOTICE, {
+      text: 'Chức năng Chat / Icon đang tạm đóng',
+      kind: 'info',
+    });
+  });
+  hotkeys.bind('icons', () => {
+    broadcastEvent(IPC_EVENTS.HOTKEY_NOTICE, {
+      text: 'Chức năng Chat / Icon đang tạm đóng',
+      kind: 'info',
+    });
+  });
+  globalShortcut.register('Alt+S', () => {
+    broadcastEvent(IPC_EVENTS.HOTKEY_NOTICE, {
+      text: 'Chức năng quét màn hình đang tạm đóng',
+      kind: 'info',
+    });
+  });
 
   idleRelease.configure(
-    (['shop', 'augment', 'carousel', 'armory', 'balance', 'streak-alert'] as OverlayWindowId[]).map((id) => ({
+    (['static-overlay', 'carousel', 'balance', 'flex-banner'] as OverlayWindowId[]).map((id) => ({
       name: id,
       isVisible: () => overlayMgr.getWindow(id)?.isVisible() ?? false,
       release: () => overlayMgr.releaseWindow(id),
@@ -453,12 +595,49 @@ app.whenReady().then(() => {
   });
   ipcMain.handle(IPC_CHANNELS.COMPS_IMPORT_CODE, (_e, raw) => {
     const { code } = IpcSchemas.ImportCodeReq.parse(raw);
+    const decoded = decodeTeamPlannerCode(code, catalog);
+    if (!decoded) {
+      return { ok: false, error: 'Mã Team Planner không đúng định dạng (02...TFTSet19)' };
+    }
+    if (decoded.championIds.length === 0) {
+      return {
+        ok: false,
+        error: `Không khớp tướng Set 19 nào trong mã (${decoded.setTag})${decoded.unknownCodes.length ? `: ${decoded.unknownCodes.slice(0, 4).join(', ')}` : ''}`,
+      };
+    }
     const comp = compFromTeamPlannerCode(code, catalog);
-    if (!comp) return { ok: false, error: 'Chưa có mã Riot Team Planner hợp lệ' };
+    if (!comp) return { ok: false, error: 'Không thể tạo đội hình từ mã Team Planner' };
     customComps.saveComp(comp);
     pinnedCompId = comp.id;
     pushSnapshot();
     return { ok: true, comp };
+  });
+  ipcMain.handle(IPC_CHANNELS.COMPS_DECODE_CODE, (_e, raw) => {
+    const { code } = IpcSchemas.ImportCodeReq.parse(raw);
+    const decoded = decodeTeamPlannerCode(code, catalog);
+    if (!decoded) {
+      return {
+        ok: false,
+        championIds: [],
+        unknownCodes: [],
+        error: 'Mã Team Planner không đúng định dạng (02...TFTSet19)',
+      };
+    }
+    if (decoded.championIds.length === 0) {
+      return {
+        ok: false,
+        championIds: [],
+        setTag: decoded.setTag,
+        unknownCodes: decoded.unknownCodes,
+        error: `Không khớp tướng Set 19 nào trong mã (${decoded.setTag})`,
+      };
+    }
+    return {
+      ok: true,
+      championIds: decoded.championIds,
+      setTag: decoded.setTag,
+      unknownCodes: decoded.unknownCodes,
+    };
   });
   ipcMain.handle(IPC_CHANNELS.COMPS_EXPORT_CODE, (_e, raw) => {
     const { compId } = IpcSchemas.ExportCodeReq.parse(raw);
@@ -474,8 +653,12 @@ app.whenReady().then(() => {
     const input = IpcSchemas.FlexEvaluateReq.parse(raw);
     return evaluateFlexComps(
       {
-        equippedItems: input.items.filter((id) => catalog.resolveItem(id)?.category !== 'component'),
+        equippedItems: input.items.filter((id) => {
+          const cat = catalog.resolveItem(id)?.category;
+          return cat !== 'component' && cat !== 'emblem';
+        }),
         componentIds: input.items.filter((id) => catalog.resolveItem(id)?.category === 'component'),
+        emblems: input.emblems ?? input.items.filter((id) => catalog.resolveItem(id)?.category === 'emblem'),
         championIds: input.championIds,
         augmentIds: input.augmentIds,
         gold: input.gold,
@@ -483,6 +666,71 @@ app.whenReady().then(() => {
       },
       catalog,
     );
+  });
+  ipcMain.handle(IPC_CHANNELS.SMEECH_SOLVE, (_e, raw) => {
+    const input = IpcSchemas.SmeechSolveReq.parse(raw);
+    const live = bridge.getState();
+    return solveSmeechUnlock(
+      {
+        ...input,
+        ownedUnits: input.ownedUnits ?? (live ? Object.keys(live.ownedUnits ?? {}) : []),
+        unlockedChampionIds: input.unlockedChampionIds ?? live?.unlockedChampionIds ?? [],
+        collabRoster: input.collabRoster ?? tacticalState.collabRoster ?? [],
+      },
+      catalog,
+    );
+  });
+  ipcMain.handle(IPC_CHANNELS.TRAIT_FLEX_SOLVE, (_e, raw) => {
+    const input = IpcSchemas.TraitFlexSolveReq.parse(raw);
+    const live = bridge.getState();
+    return solveTraitFlexBoard(
+      {
+        ...input,
+        collabRoster: input.collabRoster ?? tacticalState.collabRoster ?? [],
+        unlockedChampionIds: input.unlockedChampionIds ?? live?.unlockedChampionIds ?? [],
+      },
+      catalog,
+    );
+  });
+  ipcMain.handle(IPC_CHANNELS.TACTICAL_STATE_SET, (_e, raw) => {
+    const patch = IpcSchemas.TacticalStateSetReq.parse(raw);
+    tacticalState = { ...tacticalState, ...patch };
+    pushSnapshot();
+    return tacticalState;
+  });
+  ipcMain.handle(IPC_CHANNELS.COMPS_PIN_CUSTOM_BOARD, (_e, raw) => {
+    const req = IpcSchemas.PinCustomBoardReq.parse(raw);
+    const slots = autoPositionUnits(
+      req.championIds.map((championId) => ({
+        championId,
+        items: [],
+        targetStars: 1,
+      })),
+      (id) => catalog.resolveChampion(id),
+    );
+    const comp = CompTemplateSchema.parse({
+      id: `custom-tactical-${Date.now()}`,
+      name: req.name,
+      isCustom: true,
+      tier: 'S',
+      playstyle: 'flex',
+      difficulty: 'medium',
+      stages: {
+        final: {
+          targetLevel: Math.max(4, Math.min(10, req.targetLevel ?? slots.length)),
+          units: slots,
+        },
+      },
+      coreItems: [],
+      recommendedAugments: [],
+      neededEmblems: [],
+      positioningNotes: req.notes ?? '',
+      levelingGuide: '',
+    });
+    customComps.saveComp(comp);
+    pinnedCompId = comp.id;
+    pushSnapshot();
+    return { comp };
   });
 
   ipcMain.handle(IPC_CHANNELS.BRIDGE_STATUS, () => bridge.getStatus());
@@ -542,6 +790,9 @@ app.whenReady().then(() => {
   });
   ipcMain.handle(IPC_CHANNELS.OVERLAY_QUICK_EDIT, (_e, raw) => {
     const comp = CompTemplateSchema.parse(raw);
+    if (!comp.isCustom) {
+      return { comp: getPinnedComp() ?? comp };
+    }
     panelEdits.set(comp);
     pinnedCompId = comp.id;
     pushSnapshot();
@@ -549,11 +800,27 @@ app.whenReady().then(() => {
   });
   ipcMain.handle(IPC_CHANNELS.OVERLAY_TOGGLE_WINDOW, (_e, raw) => {
     const { windowId, visible } = IpcSchemas.ToggleOverlayReq.parse(raw);
-    return { visible: overlayMgr.toggleWindow(windowId, visible) };
+    if (TEMPORARILY_DISABLED_OVERLAYS.has(windowId)) {
+      overlayMgr.hideWindow(windowId);
+      return { visible: false };
+    }
+    const actualVisible = overlayMgr.toggleWindow(windowId, visible);
+    recordOverlayToggle(windowId, actualVisible);
+    return { visible: actualVisible };
   });
   ipcMain.handle(IPC_CHANNELS.OVERLAY_SET_POSITION, (_e, raw) => {
     const { key, x, y } = IpcSchemas.SetPositionReq.parse(raw);
     configStore.update({ windowPositions: { [key]: { x, y } } });
+    const win = overlayMgr.getWindow(key as OverlayWindowId);
+    if (win) {
+      const g = scaler.getBounds();
+      const cur = win.getBounds();
+      win.setBounds({
+        ...cur,
+        x: g.x + Math.round(x * g.width),
+        y: g.y + Math.round(y * g.height),
+      });
+    }
     return { ok: true };
   });
   ipcMain.handle(IPC_CHANNELS.OVERLAY_FLEX_ACCEPT, (_e, raw) => {
@@ -566,6 +833,7 @@ app.whenReady().then(() => {
   ipcMain.handle(IPC_CHANNELS.AI_CHAT_ASK, (_e, raw) => {
     const { prompt } = IpcSchemas.AiChatAskReq.parse(raw);
     const snap = buildSnapshot();
+    const cfgNow = configStore.get();
     aiChatStore.append({
       id: `u-${Date.now()}`,
       role: 'user',
@@ -574,27 +842,36 @@ app.whenReady().then(() => {
       contextStage: snap.liveState?.stage,
     });
     const messageId = `a-${Date.now()}`;
-    void aiStreamClient
-      .streamAsk(
-        {
-          prompt,
-          config: configStore.get(),
-          liveState: snap.liveState,
-          pinnedComp: snap.pinnedComp,
-          strategy: snap.strategy,
-          catalog,
-        },
-        (delta, done) => broadcastEvent(IPC_EVENTS.AI_CHAT_DELTA, { messageId, delta, done }),
-      )
-      .then((full) => {
-        aiChatStore.append({
-          id: messageId,
-          role: 'assistant',
-          content: full,
-          createdAt: Date.now(),
-          contextStage: snap.liveState?.stage,
-        });
+    const onDone = (full: string) => {
+      aiChatStore.append({
+        id: messageId,
+        role: 'assistant',
+        content: full,
+        createdAt: Date.now(),
+        contextStage: snap.liveState?.stage,
       });
+    };
+
+    if (!cfgNow.aiProvider.endpointUrl.trim() && snap.liveState && snap.strategy) {
+      const ctx = buildVerifiedAiContext(prompt, snap.liveState, snap.pinnedComp, snap.strategy);
+      void geminiCoordinator
+        .ask(ctx, cfgNow, (delta, done) => broadcastEvent(IPC_EVENTS.AI_CHAT_DELTA, { messageId, delta, done }))
+        .then((res) => onDone(res.text));
+    } else {
+      void aiStreamClient
+        .streamAsk(
+          {
+            prompt,
+            config: cfgNow,
+            liveState: snap.liveState,
+            pinnedComp: snap.pinnedComp,
+            strategy: snap.strategy,
+            catalog,
+          },
+          (delta, done) => broadcastEvent(IPC_EVENTS.AI_CHAT_DELTA, { messageId, delta, done }),
+        )
+        .then(onDone);
+    }
     return { ok: true, messageId };
   });
   ipcMain.handle(IPC_CHANNELS.AI_CHAT_HISTORY, () => aiChatStore.list());
@@ -615,12 +892,24 @@ app.whenReady().then(() => {
     const { matchId } = IpcSchemas.MatchIdReq.parse(raw);
     return timelineRecorder.loadTimeline(matchId);
   });
-  ipcMain.handle(IPC_CHANNELS.RECORDER_STATUS, () => videoRecorder.getStatus());
-  ipcMain.handle(IPC_CHANNELS.RECORDER_START, () => videoRecorder.startRecording());
-  ipcMain.handle(IPC_CHANNELS.RECORDER_STOP, () => videoRecorder.stopRecording());
+  ipcMain.handle(IPC_CHANNELS.RECORDER_STATUS, () => {
+    const cfgNow = configStore.get();
+    if (!videoRecorder && !cfgNow.features.videoRecorder && !cfgNow.recorder.autoRecord) {
+      return {
+        recording: false,
+        activeMatchId: null,
+        outputDir: cfgNow.recorder.outputDir || join(userDataDir, 'Videos'),
+        fps: cfgNow.recorder.fps,
+        recordings: [],
+      };
+    }
+    return ensureVideoRecorder().getStatus();
+  });
+  ipcMain.handle(IPC_CHANNELS.RECORDER_START, () => ensureVideoRecorder().startRecording());
+  ipcMain.handle(IPC_CHANNELS.RECORDER_STOP, () => ensureVideoRecorder().stopRecording());
   ipcMain.handle(IPC_CHANNELS.RECORDER_DELETE, (_e, raw) => {
     const { matchId } = IpcSchemas.MatchIdReq.parse(raw);
-    return { ok: videoRecorder.deleteRecording(matchId) };
+    return { ok: ensureVideoRecorder().deleteRecording(matchId) };
   });
   ipcMain.handle(IPC_CHANNELS.REVIEW_ASK, (_e, raw) => {
     const { matchId, question } = IpcSchemas.ReviewAskReq.parse(raw);
@@ -650,6 +939,7 @@ app.whenReady().then(() => {
   app.on('before-quit', () => {
     healthLogger.markClean();
     idleRelease.stop();
+    globalShortcut.unregister('Alt+S');
     hotkeys.dispose();
     overlayMgr.disposeAll();
     bridge.stop();

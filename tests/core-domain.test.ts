@@ -475,7 +475,16 @@ describe('Module M1 core-domain (No-Overwolf)', () => {
     const store = new ConfigStore(dir);
     const updated = store.update({
       language: 'en',
-      vision: { enabled: true, captureBackend: 'wgc', heartbeatMs: 750, postClickDelayMs: 120, augmentConfThreshold: 0.8, onnxThreads: 2 },
+      vision: {
+        enabled: true,
+        captureBackend: 'wgc',
+        clientLanguage: 'vi',
+        enableOcrFallback: false,
+        heartbeatMs: 750,
+        postClickDelayMs: 120,
+        augmentConfThreshold: 0.8,
+        onnxThreads: 2,
+      },
     });
     expect(updated.language).toBe('en');
     expect(updated.vision.captureBackend).toBe('wgc');

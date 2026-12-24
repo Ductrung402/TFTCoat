@@ -22,7 +22,7 @@ export function BalanceOverlay({
   const offTarget = bal?.status === 'low-tank' || bal?.status === 'low-damage';
 
   return (
-    <OverlayShell style={style} transparentContainer className="flex flex-col justify-end px-1 pb-0.5 select-none">
+    <OverlayShell style={style} transparentContainer className="overlay-drag-handle flex flex-col justify-end px-1 pb-0.5 select-none">
       <div className="w-full">
         <div
           className="relative flex h-[20px] rounded-full overflow-hidden bg-[#0b1017]"

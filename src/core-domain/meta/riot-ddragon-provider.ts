@@ -18,6 +18,82 @@ import {
 import type { StaticSyncPayload } from './community-dragon-provider';
 import type { MetaSyncOptions } from './types';
 
+interface Set19TraitsMapFile {
+  setCode?: string;
+  traits: Record<
+    string,
+    {
+      nameEn: string;
+      type: Trait['type'];
+      countMode: Trait['countMode'];
+      breakpoints: Array<{ min: number; max: number | null; style: Trait['breakpoints'][number]['style'] }>;
+    }
+  >;
+  champions: Record<string, string[]>;
+  plannerCodes?: Record<string, string>;
+}
+
+function loadSet19TraitsMap(): Set19TraitsMapFile | null {
+  const candidates = [
+    join(process.cwd(), 'resources', 'data', 'set19-traits-map.json'),
+    join(__dirname, '..', '..', '..', 'resources', 'data', 'set19-traits-map.json'),
+  ];
+  for (const p of candidates) {
+    if (!existsSync(p)) continue;
+    try {
+      const parsed = JSON.parse(readFileSync(p, 'utf8')) as Set19TraitsMapFile;
+      if (parsed && parsed.traits && parsed.champions) return parsed;
+    } catch {
+      continue;
+    }
+  }
+  return null;
+}
+
+export function applySet19TraitsOverlay(
+  champions: Champion[],
+  traits: Trait[],
+): { champions: Champion[]; traits: Trait[] } {
+  const mapData = loadSet19TraitsMap();
+  if (!mapData) return { champions, traits };
+
+  const traitViById = new Map<string, string>();
+  const enrichedTraits = traits.map((t) => {
+    const meta = mapData.traits[t.id];
+    traitViById.set(t.id, t.name.vi);
+    if (!meta) return t;
+    return TraitSchema.parse({
+      ...t,
+      name: { vi: t.name.vi, en: meta.nameEn || t.name.en },
+      type: meta.type,
+      countMode: meta.countMode,
+      breakpoints: meta.breakpoints.map((bp) => ({
+        min: bp.min,
+        max: bp.max,
+        style: bp.style,
+        effectSummary: bp.style === 'unique' ? t.name.vi : '',
+      })),
+    });
+  });
+
+  const enrichedChampions = champions.map((c) => {
+    const tids = mapData.champions[c.id];
+    const mappedNames = tids
+      ? tids.map((tid) => traitViById.get(tid)).filter((v): v is string => Boolean(v))
+      : [];
+    const realCode = mapData.plannerCodes?.[c.id]?.trim().toLowerCase() ?? c.plannerCode;
+    const nextTraits = mappedNames.length > 0 ? mappedNames : c.traits;
+    if (mappedNames.length === 0 && realCode === c.plannerCode) return c;
+    return ChampionSchema.parse({
+      ...c,
+      traits: nextTraits,
+      plannerCode: realCode,
+    });
+  });
+
+  return { champions: enrichedChampions, traits: enrichedTraits };
+}
+
 const DDRAGON_BASE_URL = 'https://ddragon.leagueoflegends.com';
 const REQUEST_TIMEOUT_MS = 10000;
 
@@ -714,8 +790,12 @@ export class RiotDataDragonStaticProvider {
           });
 
         if (parsedChampions.length > 0) {
-          champions = parsedChampions;
-          if (parsedTraits.length > 0) traits = parsedTraits;
+          const overlaid = applySet19TraitsOverlay(
+            parsedChampions,
+            parsedTraits.length > 0 ? parsedTraits : traits,
+          );
+          champions = overlaid.champions;
+          traits = overlaid.traits;
           if (parsedItems.length > 0) items = parsedItems;
           if (parsedAugments.length > 0) augments = parsedAugments;
           patch = `Set ${setNum} · ${latestVer} (Riot Data Dragon)`;
@@ -738,6 +818,12 @@ export class RiotDataDragonStaticProvider {
       } catch (err) {
         warnings.push(`Riot Data Dragon offline fallback: ${err instanceof Error ? err.message : String(err)}`);
       }
+    }
+
+    if (source !== 'remote-synced' && /set\s*19|da_.*19/i.test(`${patch} ${champions[0]?.id ?? ''}`)) {
+      const overlaid = applySet19TraitsOverlay(champions, traits);
+      champions = overlaid.champions;
+      traits = overlaid.traits;
     }
 
     return { source, patch, syncedAt, champions, traits, items, augments, warnings };

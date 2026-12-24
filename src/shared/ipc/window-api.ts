@@ -9,7 +9,10 @@ import type {
   RoiProfile,
 } from '@core/schemas';
 import type { FlexEvaluation } from '@strategy/flex-engine';
+import type { SetMechanicsOptions } from '@strategy/set-mechanics-engine';
+import type { SmeechUnlockInput, SmeechUnlockResult } from '@strategy/smeech-unlock-solver';
 import type { StrategyOutput } from '@strategy/strategy-facade';
+import type { TraitFlexBoardSuggestion, TraitFlexInput } from '@strategy/trait-flex-engine';
 import type {
   AiChatMessage,
   BridgeStatus,
@@ -53,14 +56,31 @@ export interface TftCoatBridgeApi {
   saveCustomComp(comp: CompTemplate): Promise<CompTemplate[]>;
   deleteCustomComp(id: string): Promise<CompTemplate[]>;
   importTeamPlannerCode(code: string): Promise<{ ok: boolean; comp?: CompTemplate; error?: string }>;
+  decodeTeamPlannerCode(code: string): Promise<{
+    ok: boolean;
+    championIds: string[];
+    setTag?: string;
+    unknownCodes: string[];
+    error?: string;
+  }>;
   exportTeamPlannerCode(compId: string): Promise<{ ok: boolean; code?: string; error?: string }>;
   evaluateFlex(input: {
     items: string[];
     championIds: string[];
+    emblems?: string[];
     augmentIds: string[];
     gold?: number;
     stage?: string;
   }): Promise<FlexEvaluation[]>;
+  solveSmeech(input: SmeechUnlockInput): Promise<SmeechUnlockResult>;
+  solveTraitFlex(input: TraitFlexInput): Promise<TraitFlexBoardSuggestion[]>;
+  setTacticalState(patch: SetMechanicsOptions): Promise<SetMechanicsOptions>;
+  pinCustomBoard(input: {
+    name: string;
+    championIds: string[];
+    targetLevel?: number;
+    notes?: string;
+  }): Promise<{ comp: CompTemplate | null }>;
 
   getBridgeStatus(): Promise<BridgeStatus>;
   getLiveSnapshot(): Promise<LiveSnapshotPayload>;

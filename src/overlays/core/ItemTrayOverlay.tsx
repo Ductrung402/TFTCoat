@@ -1,9 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { Home, Minus, Plus, SunDim, X } from 'lucide-react';
+import { Minus, Plus, RotateCcw, SunDim, X } from 'lucide-react';
 import type { Language } from '@core/i18n/i18n';
 import type { OverlayStyle } from '@shared/ipc/contract';
 import type { LiveSnapshotPayload } from '@shared/ipc/window-api';
-import { ChampionCard, ItemBadge, TierBadge } from '@renderer/components/ui';
+import { ChampionCard, ItemBadge } from '@renderer/components/ui';
 import { loc, t } from '@renderer/i18n/ui-i18n';
 import { OverlayShell } from '../OverlayShell';
 
@@ -20,6 +20,8 @@ export function ItemTrayOverlay({
 }) {
   const [zoom, setZoom] = useState(1);
   const [markedDone, setMarkedDone] = useState<Set<string>>(() => new Set());
+  const [manualParts, setManualParts] = useState<Record<string, number>>({});
+  const [pickerOpen, setPickerOpen] = useState(false);
 
   const craft = snapshot?.strategy?.craft;
   const comp = snapshot?.pinnedComp ?? null;
@@ -76,7 +78,71 @@ export function ItemTrayOverlay({
   }, [comp]);
 
   const equippedSet = useMemo(() => new Set(craft?.equippedItems ?? []), [craft]);
-  const ownedComponents = craft?.ownedComponents ?? {};
+  const baseComponents = useMemo(
+    () => items.filter((i) => i.category === 'component').slice(0, 10),
+    [items],
+  );
+  const ownedComponents = useMemo(() => {
+    const merged: Record<string, number> = { ...(craft?.ownedComponents ?? {}) };
+    for (const [id, delta] of Object.entries(manualParts)) {
+      const next = (merged[id] ?? 0) + delta;
+      if (next > 0) merged[id] = next;
+      else delete merged[id];
+    }
+    return merged;
+  }, [craft?.ownedComponents, manualParts]);
+
+  const { activeCraftable, activeOneAway } = useMemo(() => {
+    if (Object.keys(manualParts).length === 0) {
+      return {
+        activeCraftable: craft?.craftableNow ?? [],
+        activeOneAway: craft?.oneAway ?? [],
+      };
+    }
+    const desiredHolders = new Map<string, string[]>();
+    for (const u of comp?.stages.final.units ?? []) {
+      for (const iid of [...u.items, ...u.altItems]) {
+        const cur = desiredHolders.get(iid) ?? [];
+        if (!cur.includes(u.championId)) cur.push(u.championId);
+        desiredHolders.set(iid, cur);
+      }
+    }
+    const craftableNow: NonNullable<typeof craft>['craftableNow'] = [];
+    const oneAway: NonNullable<typeof craft>['oneAway'] = [];
+    for (const it of items) {
+      if (!it.composition || it.composition.length !== 2) continue;
+      const [a, b] = it.composition;
+      const countA = ownedComponents[a] ?? 0;
+      const countB = ownedComponents[b] ?? 0;
+      const canCraft = a === b ? countA >= 2 : countA >= 1 && countB >= 1;
+      const holders = desiredHolders.get(it.id) ?? [];
+      if (canCraft) {
+        craftableNow.push({
+          itemId: it.id,
+          itemName: loc(it.name, lang),
+          components: [a, b],
+          priority: holders.length > 0 ? 'core' : 'general',
+          targetChampions: holders,
+          alreadyOwned: equippedSet.has(it.id),
+        });
+      } else if (countA >= 1 || countB >= 1) {
+        const have = countA >= 1 ? a : b;
+        const missing = countA >= 1 ? b : a;
+        if (holders.length > 0) {
+          oneAway.push({
+            itemId: it.id,
+            itemName: loc(it.name, lang),
+            haveComponent: have,
+            missingComponent: missing,
+            targetChampions: holders,
+          });
+        }
+      }
+    }
+    craftableNow.sort((x, y) => (x.priority === 'core' ? -1 : 1) - (y.priority === 'core' ? -1 : 1));
+    return { activeCraftable: craftableNow, activeOneAway: oneAway };
+  }, [manualParts, craft, ownedComponents, items, comp, equippedSet, lang]);
+
   const totalBenchParts = Object.values(ownedComponents).reduce((a, b) => a + b, 0);
 
   return (
@@ -85,15 +151,26 @@ export function ItemTrayOverlay({
       className="flex flex-col text-xs overflow-hidden select-none"
       inlineStyle={{ fontSize: `${Math.round(12 * zoom)}px` }}
     >
-      {/* Header */}
-      <div className="flex items-center gap-1.5 px-2.5 py-1.5 border-b border-[#2a3442]">
+      {/* Header (drag anywhere on header to move) */}
+      <div className="overlay-drag-handle flex items-center gap-1.5 px-2.5 py-1.5 border-b border-[#2a3442]">
         <span className="text-[#f1be2f] text-[10.5px] font-black tracking-wider shrink-0">
           {t('KHAY ĐỒ', lang)}
         </span>
         <span className="flex-1 min-w-0 truncate text-[11px] font-semibold text-[#e6edf5]">
           {comp ? comp.name : t('Chưa chốt bài', lang)}
         </span>
-        <div className="flex items-center gap-1 shrink-0">
+        <div className="overlay-no-drag flex items-center gap-1 shrink-0">
+          <button
+            onClick={() => setPickerOpen((v) => !v)}
+            title={t('Thêm/bớt mảnh đồ thủ công', lang)}
+            className={`px-1.5 h-[19px] rounded-[5px] border text-[9.5px] font-bold ${
+              pickerOpen || Object.keys(manualParts).length > 0
+                ? 'border-[#f1be2f] text-[#f1be2f]'
+                : 'border-[#2a3442] text-[#8a9bb0] hover:border-[#f1be2f] hover:text-[#f1be2f]'
+            }`}
+          >
+            +Mảnh
+          </button>
           <button
             onClick={() => setZoom((z) => Math.max(0.8, Number((z - 0.1).toFixed(1))))}
             title={t('Thu nhỏ khay', lang)}
@@ -108,11 +185,6 @@ export function ItemTrayOverlay({
           >
             <Plus className="w-3 h-3" />
           </button>
-          <button
-            onClick={() => void window.tftcoatApi?.toggleOverlayWindow('item-tray', true)}
-            title={t('Làm mới', lang)}
-            className="hidden"
-          />
           <button
             onClick={stepBgAlpha}
             title={`${t('Độ đậm', lang)}: ${Math.round(style.bgAlpha * 100)}%`}
@@ -130,15 +202,52 @@ export function ItemTrayOverlay({
         </div>
       </div>
 
+      {/* Optional Manual Component Picker Row */}
+      {pickerOpen && baseComponents.length > 0 && (
+        <div className="px-2.5 py-1.5 border-b border-[#2a3442] bg-[#0e141e]/95 flex flex-wrap items-center gap-1">
+          {baseComponents.map((part) => {
+            const qty = ownedComponents[part.id] ?? 0;
+            return (
+              <button
+                key={part.id}
+                onClick={() => setManualParts((prev) => ({ ...prev, [part.id]: (prev[part.id] ?? 0) + 1 }))}
+                onContextMenu={(e) => {
+                  e.preventDefault();
+                  setManualParts((prev) => ({ ...prev, [part.id]: Math.max(-5, (prev[part.id] ?? 0) - 1) }));
+                }}
+                title={`${loc(part.name, lang)}: bấm +1 · chuột phải -1`}
+                className="relative rounded-[4px] hover:ring-1 hover:ring-[#f1be2f]"
+              >
+                <ItemBadge name={loc(part.name, lang)} iconUrl={part.iconUrl} size="tiny" dimmed={qty === 0} />
+                {qty > 0 && (
+                  <span className="absolute -top-1 -right-1 min-w-[12px] h-[12px] px-0.5 rounded-full bg-[#f1be2f] text-[#11151c] text-[8px] font-black leading-[12px] text-center">
+                    {qty}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+          {Object.keys(manualParts).length > 0 && (
+            <button
+              onClick={() => setManualParts({})}
+              title="Reset mảnh đồ thủ công"
+              className="ml-auto px-1.5 h-[20px] rounded border border-[#2a3442] text-[9px] text-[#8a9bb0] hover:border-[#ef4056] hover:text-[#ef4056] flex items-center gap-0.5"
+            >
+              <RotateCcw className="w-2.5 h-2.5" /> Reset
+            </button>
+          )}
+        </div>
+      )}
+
       {/* Body */}
       <div className="flex-1 min-h-0 overflow-y-auto overlay-scroll px-2.5 py-2 space-y-2">
         {/* Craftable Now (max 4 rows) */}
-        {(craft?.craftableNow.length ?? 0) > 0 && (
+        {activeCraftable.length > 0 && (
           <div className="space-y-1">
             <div className="text-[9.5px] font-extrabold tracking-wider text-[#8a9bb0] uppercase">
               {t('MẢNH ĐANG CÓ GHÉP RA', lang)}
             </div>
-            {(craft?.craftableNow ?? []).slice(0, 4).map((c) => {
+            {activeCraftable.slice(0, 4).map((c) => {
               const outItem = itemById.get(c.itemId);
               const partA = itemById.get(c.components[0]);
               const partB = itemById.get(c.components[1]);
@@ -186,12 +295,12 @@ export function ItemTrayOverlay({
         )}
 
         {/* One Away */}
-        {(craft?.oneAway.length ?? 0) > 0 && (
+        {activeOneAway.length > 0 && (
           <div className="space-y-1">
             <div className="text-[9.5px] font-extrabold tracking-wider text-[#8a9bb0] uppercase">
               {t('THIẾU 1 MẢNH', lang)}
             </div>
-            {craft!.oneAway.slice(0, 3).map((o) => {
+            {activeOneAway.slice(0, 3).map((o) => {
               const haveIt = itemById.get(o.haveComponent);
               const missIt = itemById.get(o.missingComponent);
               return (
@@ -260,7 +369,7 @@ export function ItemTrayOverlay({
                         const isDone =
                           equippedSet.has(itemId) || markedDone.has(`${slot.championId}:${itemId}`);
                         const isCraftable = Boolean(
-                          craft?.craftableNow.some((c) => c.itemId === itemId),
+                          activeCraftable.some((c) => c.itemId === itemId),
                         );
 
                         return (

@@ -20,20 +20,22 @@ const FEATURE_LABELS: Array<{
   key: keyof ReturnType<typeof useAppStore.getState>['config']['features'];
   label: string;
   desc: string;
+  disabled?: boolean;
 }> = [
-  { key: 'pinnedPanel', label: 'Bảng đội hình ghim (Pinned Panel)', desc: 'Hiện dãy tướng, Stage Tabs & bàn cờ Hex 4×7' },
+  { key: 'pinnedPanel', label: 'Bảng đội hình ghim (Pinned Panel)', desc: 'Hiện dãy tướng & bàn cờ Hex 4×7 đầy đủ' },
   { key: 'shopSuggest', label: 'Đánh dấu tướng trong Shop', desc: 'Tô viền vàng rực & huy hiệu trên 5 ô cửa hàng' },
   { key: 'shopSkipTwoStar', label: 'Bỏ qua tướng đã 2★', desc: 'Tự ẩn đánh dấu khi đã đủ 2 sao (trừ bài reroll 3★)' },
   { key: 'augmentSuggest', label: 'Gợi ý Lõi nâng cấp', desc: 'ONNX CPU + WinRT OCR phân loại S/A/B/C' },
-  { key: 'itemTray', label: 'Khay ghép trang bị', desc: 'Đồ ghép ngay từ mảnh đang có + đồ chuẩn carry' },
-  { key: 'carouselSuggest', label: 'Ưu tiên Vòng đi chợ', desc: 'Xếp hạng mảnh trang bị cần lấy tại Carousel' },
+  { key: 'itemTray', label: 'Khay ghép trang bị', desc: 'Tạm đóng để tối ưu lại trải nghiệm trong trận', disabled: true },
+  { key: 'carouselSuggest', label: 'Ưu tiên Vòng đi chợ', desc: 'Tạm đóng để tối ưu lại trải nghiệm trong trận', disabled: true },
   { key: 'itemSelectSuggest', label: 'Gợi ý Rương / Armory', desc: 'Chấm điểm & gợi ý tối đa 3 tướng cầm đồ' },
-  { key: 'balanceBar', label: 'Thanh cân bằng Thủ / Công', desc: 'Theo dõi tỷ lệ Tank/Dame 50% ± 15%' },
+  { key: 'balanceBar', label: 'Thanh cân bằng Thủ / Công', desc: 'Tạm đóng để tối ưu lại trải nghiệm trong trận', disabled: true },
   { key: 'streakAlert', label: 'Cảnh báo chuỗi thắng / thua', desc: 'Nhắc giữ chuỗi tại 2-6 và các mốc lợi tức' },
-  { key: 'setMechanics', label: 'Cơ chế mùa & Mở khóa tướng', desc: 'Nút tròn nổi Unlock, Reward Track, Hyperpop' },
+  { key: 'setMechanics', label: 'Cơ chế mùa & Icon nổi', desc: 'Tạm đóng — Mở Smeech & Flex Hệ đã tích hợp trong Pinned Panel', disabled: true },
   { key: 'autoFlexMode', label: 'Tự động gợi ý xoay bài (Auto-Flex)', desc: 'Công thức 75% Đồ / 25% Lõi (Margin +8)' },
-  { key: 'hotkeyReminder', label: 'Thanh nhắc phím tắt', desc: 'Hiện dải keycap nhắc 5 phím nhanh khi vào trận' },
-  { key: 'aiChat', label: 'Trợ lý AI Chat (SSE)', desc: 'Bong bóng chat nhanh trong trận' },
+  { key: 'hotkeyReminder', label: 'Thanh nhắc phím tắt', desc: 'Hiện dải keycap nhắc phím nhanh khi vào trận' },
+  { key: 'aiChat', label: 'Trợ lý AI Chat (SSE)', desc: 'Tạm đóng để tối ưu lại trải nghiệm trong trận', disabled: true },
+  { key: 'videoRecorder', label: 'Quay & phát Video MP4 (Tùy chọn)', desc: 'Tắt mặc định để tiết kiệm RAM/ổ cứng khi khởi động' },
 ];
 
 export const SettingsPage: React.FC = () => {
@@ -84,28 +86,38 @@ export const SettingsPage: React.FC = () => {
       {tab === 'features' && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
           {FEATURE_LABELS.map((item) => {
-            const checked = config.features[item.key];
+            const isTempClosed = Boolean(item.disabled);
+            const checked = !isTempClosed && config.features[item.key];
             return (
               <label
                 key={item.key}
-                className={`tool-card cursor-pointer ${checked ? 'on' : ''}`}
+                className={`tool-card ${isTempClosed ? 'opacity-55 cursor-not-allowed' : 'cursor-pointer'} ${checked ? 'on' : ''}`}
               >
                 <div className="tool-icon">
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <strong className="block text-[13.5px] text-[#f1f4f9] truncate">{item.label}</strong>
+                  <strong className="flex items-center gap-1.5 text-[13.5px] text-[#f1f4f9] truncate">
+                    <span className="truncate">{item.label}</span>
+                    {isTempClosed && (
+                      <span className="shrink-0 px-1.5 py-0.5 rounded bg-[#2a2313] border border-[#f1be2f]/40 text-[9.5px] font-bold text-[#ffd54f]">
+                        {t('Tạm đóng', lang)}
+                      </span>
+                    )}
+                  </strong>
                   <span className="block text-[11px] text-[#a9b4c3] mt-0.5">{item.desc}</span>
                 </div>
                 <input
                   type="checkbox"
+                  disabled={isTempClosed}
                   checked={checked}
-                  onChange={(e) =>
+                  onChange={(e) => {
+                    if (isTempClosed) return;
                     void updateConfig({
                       features: { ...config.features, [item.key]: e.target.checked },
-                    })
-                  }
-                  className="w-4 h-4 accent-[#f1be2f]"
+                    });
+                  }}
+                  className="w-4 h-4 accent-[#f1be2f] disabled:cursor-not-allowed"
                 />
               </label>
             );
@@ -320,6 +332,63 @@ export const SettingsPage: React.FC = () => {
                   }
                   className="w-full h-[34px] px-2.5 rounded-[8px] bg-[#171c25] border border-[#29313e] text-[#e8edf5]"
                 />
+              </label>
+
+              <label className="block space-y-1">
+                <span className="text-[#8a9bb0]">Ngôn ngữ Client Game</span>
+                <select
+                  value={config.vision.clientLanguage}
+                  onChange={(e) =>
+                    void updateConfig({
+                      vision: {
+                        ...config.vision,
+                        clientLanguage: e.target.value as 'vi' | 'en',
+                      },
+                    })
+                  }
+                  className="w-full h-[34px] px-2.5 rounded-[8px] bg-[#171c25] border border-[#29313e] text-[#e8edf5]"
+                >
+                  <option value="vi">Tiếng Việt (vi)</option>
+                  <option value="en">English (en)</option>
+                </select>
+              </label>
+
+              <label className="block space-y-1">
+                <span className="text-[#8a9bb0]">Chế độ AI Chiến thuật (`aiMode`)</span>
+                <select
+                  value={config.aiMode}
+                  onChange={(e) =>
+                    void updateConfig({
+                      aiMode: e.target.value as
+                        | 'heuristic-only'
+                        | 'shadow-compare'
+                        | 'hybrid-dual-ai'
+                        | 'onnx-primary',
+                    })
+                  }
+                  className="w-full h-[34px] px-2.5 rounded-[8px] bg-[#171c25] border border-[#29313e] text-[#e8edf5]"
+                >
+                  <option value="heuristic-only">Heuristic Offline (Mặc định)</option>
+                  <option value="shadow-compare">Shadow Compare (Ghi log đối chiếu)</option>
+                  <option value="hybrid-dual-ai">Hybrid Dual AI (ONNX + Gemini)</option>
+                  <option value="onnx-primary">ONNX Local Primary</option>
+                </select>
+              </label>
+
+              <label className="flex items-center gap-2 col-span-2 px-2.5 py-2 rounded-[8px] bg-[#12171f] border border-[#252d39] cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={config.vision.enableOcrFallback}
+                  onChange={(e) =>
+                    void updateConfig({
+                      vision: { ...config.vision, enableOcrFallback: e.target.checked },
+                    })
+                  }
+                  className="w-4 h-4 accent-[#f1be2f]"
+                />
+                <span className="text-[#cbd5e1]">
+                  Bật WinRT OCR dự phòng (mặc định tắt — đã thay bằng quét 2D Shop Art + Bitmap Digits)
+                </span>
               </label>
 
               <label className="block space-y-1 col-span-2">

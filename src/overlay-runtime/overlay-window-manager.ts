@@ -1,4 +1,5 @@
 import type { OverlayWindowId } from '@shared/ipc/contract';
+import { isWin10Build19041OrHigher } from './capture-guard';
 import type { ScreenRect } from './game-area-scaler';
 
 export interface OverlayWindowSpec {
@@ -24,7 +25,11 @@ export interface ManagedOverlayWindow {
 }
 
 export interface ElectronOverlayFactory {
-  createWindow(spec: OverlayWindowSpec, urlQuery: string): ManagedOverlayWindow;
+  createWindow(
+    spec: OverlayWindowSpec,
+    urlQuery: string,
+    onMoved?: (id: OverlayWindowId, bounds: ScreenRect) => void,
+  ): ManagedOverlayWindow;
 }
 
 /**
@@ -36,7 +41,10 @@ export class OverlayWindowManager {
   private readonly windows = new Map<OverlayWindowId, ManagedOverlayWindow>();
   private readonly specs = new Map<OverlayWindowId, OverlayWindowSpec>();
 
-  constructor(private readonly factory?: ElectronOverlayFactory) {}
+  constructor(
+    private readonly factory?: ElectronOverlayFactory,
+    private readonly onWindowMoved?: (id: OverlayWindowId, bounds: ScreenRect) => void,
+  ) {}
 
   define(spec: OverlayWindowSpec): void {
     this.specs.set(spec.id, spec);
@@ -48,7 +56,11 @@ export class OverlayWindowManager {
     const spec = this.specs.get(id);
     if (!spec || !this.factory) return null;
 
-    const win = this.factory.createWindow(spec, `?overlay=${encodeURIComponent(id)}`);
+    const win = this.factory.createWindow(
+      spec,
+      `?overlay=${encodeURIComponent(id)}`,
+      this.onWindowMoved,
+    );
     if (!spec.interactive) {
       win.setIgnoreMouseEvents(true);
     }
@@ -76,13 +88,17 @@ export class OverlayWindowManager {
   showWindow(id: OverlayWindowId, focusable = false): boolean {
     const win = this.ensureWindow(id);
     if (!win) return false;
+    if (win.isVisible() && !focusable) {
+      return true;
+    }
     win.show(focusable);
     return true;
   }
 
   hideWindow(id: OverlayWindowId): void {
     const win = this.getWindow(id);
-    win?.hide();
+    if (!win || !win.isVisible()) return;
+    win.hide();
   }
 
   toggleWindow(id: OverlayWindowId, explicit?: boolean): boolean {
@@ -120,7 +136,7 @@ export function createElectronOverlayFactory(
   devServerUrl?: string,
 ): ElectronOverlayFactory {
   return {
-    createWindow(spec, urlQuery) {
+    createWindow(spec, urlQuery, onMoved) {
       // eslint-disable-next-line @typescript-eslint/no-require-imports
       const { BrowserWindow } = require('electron') as typeof import('electron');
       const win = new BrowserWindow({
@@ -130,8 +146,15 @@ export function createElectronOverlayFactory(
         height: spec.bounds.height,
         transparent: true,
         frame: false,
+        backgroundColor: '#00000000',
+        roundedCorners: false,
+        title: '',
         resizable: false,
-        movable: spec.interactive,
+        movable: true,
+        minimizable: false,
+        maximizable: false,
+        fullscreenable: false,
+        autoHideMenuBar: true,
         alwaysOnTop: true,
         skipTaskbar: true,
         focusable: spec.interactive,
@@ -145,8 +168,19 @@ export function createElectronOverlayFactory(
         },
       });
       win.setAlwaysOnTop(true, 'screen-saver');
+      if (isWin10Build19041OrHigher()) {
+        // Hide overlays from DXGI/mss vision capture permanently while staying visible to the player.
+        win.setContentProtection(true);
+      }
       if (!spec.interactive) {
         win.setIgnoreMouseEvents(true, { forward: true });
+      }
+      if (onMoved) {
+        win.on('moved', () => {
+          if (!win.isDestroyed()) {
+            onMoved(spec.id, win.getBounds());
+          }
+        });
       }
       if (devServerUrl) {
         void win.loadURL(`${devServerUrl}/overlays/index.html${urlQuery}`);

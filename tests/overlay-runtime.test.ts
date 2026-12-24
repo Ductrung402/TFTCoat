@@ -177,10 +177,14 @@ describe('Module M5 overlay-runtime (Standard Electron, Zero Overwolf)', () => {
 
     mgr.showWindow('shop', false);
     mgr.showWindow('pinned-panel', false);
+    // Repeated showWindow calls while already visible must be idempotent (prevents flicker)
+    mgr.showWindow('shop', false);
+    mgr.showWindow('pinned-panel', false);
     const shopRec = created.find((c) => c.id === 'shop')!;
     const panelRec = created.find((c) => c.id === 'pinned-panel')!;
     expect(shopRec.ignoreMouse).toBe(true); // click-through enabled for non-interactive overlay
-    expect(shopRec.focusHistory).toEqual([false]); // showInactive (never steals focus)
+    expect(shopRec.focusHistory).toEqual([false]); // showInactive called once (no flicker, never steals focus)
+    expect(panelRec.focusHistory).toEqual([false]);
     expect(panelRec.ignoreMouse).toBe(false);
 
     // CaptureGuard only protects overlays intersecting augment zone

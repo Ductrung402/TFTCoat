@@ -16,7 +16,6 @@ export const Topbar: React.FC = () => {
   const titles: Record<typeof activeTab, { kicker: string; title: string }> = {
     comps: { kicker: 'META COMPOSITIONS', title: t('Đội hình Meta', lang) },
     flex: { kicker: 'ADAPTIVE STRATEGY', title: t('Gợi ý xoay bài (Flex)', lang) },
-    early: { kicker: 'STAGE 2–3 HOLDERS', title: t('Giàn trận đầu game', lang) },
     library: { kicker: 'TIER LIST & DATABASE', title: t('Thư viện & Tier List', lang) },
     history: { kicker: 'MATCH ANALYTICS S–D', title: t('Lịch sử & Replay', lang) },
     settings: { kicker: 'ENGINE & OVERLAYS', title: t('Cài đặt', lang) },

@@ -1,10 +1,8 @@
 import React, { useEffect } from 'react';
 import { X } from 'lucide-react';
 import { Sidebar } from '@renderer/components/Sidebar';
-import { SimulatorBar } from '@renderer/components/SimulatorBar';
 import { Topbar } from '@renderer/components/Topbar';
 import { CompsPage } from '@renderer/pages/CompsPage';
-import { EarlyGuidePage } from '@renderer/pages/EarlyGuidePage';
 import { FlexBuilderPage } from '@renderer/pages/FlexBuilderPage';
 import { HistoryReviewPage } from '@renderer/pages/HistoryReviewPage';
 import { MetaLibraryPage } from '@renderer/pages/MetaLibraryPage';
@@ -34,7 +32,6 @@ export const App: React.FC = () => {
 
       <div className="app-main">
         <Topbar />
-        <SimulatorBar />
 
         {toast && (
           <div
@@ -62,7 +59,6 @@ export const App: React.FC = () => {
             <>
               {activeTab === 'comps' && <CompsPage />}
               {activeTab === 'flex' && <FlexBuilderPage />}
-              {activeTab === 'early' && <EarlyGuidePage />}
               {activeTab === 'library' && <MetaLibraryPage />}
               {activeTab === 'history' && <HistoryReviewPage />}
               {activeTab === 'settings' && <SettingsPage />}

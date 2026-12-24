@@ -65,7 +65,7 @@ export function AiChatOverlay({
 
   if (!expanded) {
     return (
-      <OverlayShell style={style} transparentContainer className="grid place-items-center">
+      <OverlayShell style={style} transparentContainer className="overlay-drag-handle grid place-items-center">
         <button
           onClick={() => setExpanded(true)}
           title="TFTCoat AI (Alt+A)"
@@ -73,7 +73,7 @@ export function AiChatOverlay({
             background: 'radial-gradient(circle at 30% 25%, #ffe08a, #f1be2f 45%, #b8860b)',
             boxShadow: '0 4px 14px rgba(0, 0, 0, 0.55), inset 0 0 0 2px rgba(255, 255, 255, 0.25)',
           }}
-          className="w-[46px] h-[46px] rounded-full text-[#1a1406] text-[13px] font-extrabold cursor-pointer hover:brightness-110"
+          className="overlay-no-drag w-[46px] h-[46px] rounded-full text-[#1a1406] text-[13px] font-extrabold cursor-pointer hover:brightness-110"
         >
           AI
         </button>
@@ -84,7 +84,7 @@ export function AiChatOverlay({
   return (
     <OverlayShell style={style} className="flex flex-col text-xs overflow-hidden">
       {/* Header */}
-      <div className="flex items-center gap-2 px-2.5 py-1.5 border-b border-[#2a3442]">
+      <div className="overlay-drag-handle flex items-center gap-2 px-2.5 py-1.5 border-b border-[#2a3442]">
         <span className="w-[20px] h-[20px] rounded-full bg-[#f1be2f] text-[#1a1406] grid place-items-center text-[9.5px] font-black shrink-0">
           AI
         </span>
@@ -97,21 +97,21 @@ export function AiChatOverlay({
         <button
           onClick={() => void window.tftcoatApi?.clearAiChat().then(() => setMessages([]))}
           title={t('Xoá', lang)}
-          className="h-[20px] px-1.5 rounded-[6px] border border-[#2a3442] text-[10px] text-[#8a9bb0] hover:border-[#f1be2f] hover:text-[#f1be2f] flex items-center gap-1"
+          className="overlay-no-drag h-[20px] px-1.5 rounded-[6px] border border-[#2a3442] text-[10px] text-[#8a9bb0] hover:border-[#f1be2f] hover:text-[#f1be2f] flex items-center gap-1"
         >
           <Trash2 className="w-3 h-3" />
         </button>
         <button
           onClick={stepBgAlpha}
           title={`${t('Độ đậm', lang)}: ${Math.round(style.bgAlpha * 100)}%`}
-          className="h-[20px] px-1.5 rounded-[6px] border border-[#2a3442] text-[#8a9bb0] hover:border-[#f1be2f] hover:text-[#f1be2f]"
+          className="overlay-no-drag h-[20px] px-1.5 rounded-[6px] border border-[#2a3442] text-[#8a9bb0] hover:border-[#f1be2f] hover:text-[#f1be2f]"
         >
           <SunDim className="w-3 h-3" />
         </button>
         <button
           onClick={() => setExpanded(false)}
           title="Thu gọn (Alt+A)"
-          className="h-[20px] px-1.5 rounded-[6px] border border-[#2a3442] text-[#8a9bb0] hover:border-[#f1be2f] hover:text-[#f1be2f]"
+          className="overlay-no-drag h-[20px] px-1.5 rounded-[6px] border border-[#2a3442] text-[#8a9bb0] hover:border-[#f1be2f] hover:text-[#f1be2f]"
         >
           <Minus className="w-3 h-3" />
         </button>

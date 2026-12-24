@@ -17,10 +17,13 @@ export interface FlexEvaluation {
   totalScore: number;
   itemScore: number;
   augmentScore: number;
+  championScore: number;
+  traitEmblemScore: number;
   completedMatchRatio: number;
   craftableMatchRatio: number;
   componentMatchRatio: number;
   matchedAugments: string[];
+  matchedChampions: string[];
 }
 
 export interface FlexPivotRecommendation {
@@ -35,6 +38,7 @@ export interface FlexInputContext {
   equippedItems: string[];
   componentIds: string[];
   championIds: string[];
+  emblems?: string[];
   augmentIds: string[];
   gold?: number;
   stage?: string;
@@ -52,11 +56,42 @@ export function evaluateFlexComps(
     compCounts.set(id, (compCounts.get(id) ?? 0) + 1);
   }
 
+  const heldChamps = Array.from(
+    new Set(ctx.championIds.map((id) => catalog.resolveChampion(id)?.id ?? id).filter(Boolean)),
+  );
+  const heldEmblems = ctx.emblems ?? [];
+  const heldEmblemTraits = new Set(
+    heldEmblems
+      .map((e) => catalog.getTraitForEmblem(e)?.id ?? catalog.resolveTrait(e)?.id ?? '')
+      .filter(Boolean),
+  );
+  const heldTraits = new Set<string>(heldEmblemTraits);
+  for (const cid of heldChamps) {
+    const ch = catalog.resolveChampion(cid);
+    if (!ch) continue;
+    for (const rawT of ch.traits) {
+      const tr = catalog.resolveTrait(rawT);
+      if (tr && tr.type !== 'unique') heldTraits.add(tr.id);
+    }
+  }
+  const hasChampOrEmblem = heldChamps.length > 0 || heldEmblemTraits.size > 0;
+
   const comps = compsOverride ?? catalog.comps;
   return comps
     .map((comp) => {
       const targetItems = new Set<string>(comp.coreItems.map((id) => catalog.resolveItem(id)?.id ?? id));
+      const compChampIds: string[] = [];
+      const compTraitIds = new Set<string>();
       for (const slot of comp.stages.final.units) {
+        const resolvedChamp = catalog.resolveChampion(slot.championId);
+        const cid = resolvedChamp?.id ?? slot.championId;
+        if (!compChampIds.includes(cid)) compChampIds.push(cid);
+        if (resolvedChamp) {
+          for (const rawT of resolvedChamp.traits) {
+            const tr = catalog.resolveTrait(rawT);
+            if (tr && tr.type !== 'unique') compTraitIds.add(tr.id);
+          }
+        }
         for (const id of slot.items) targetItems.add(catalog.resolveItem(id)?.id ?? id);
       }
 
@@ -106,7 +141,59 @@ export function evaluateFlexComps(
       const augmentScore =
         ctx.augmentIds.length > 0 ? 100 * (augTotal / ctx.augmentIds.length) : 50;
 
-      const totalScore = Number((0.75 * itemScore + 0.25 * augmentScore).toFixed(2));
+      // Champion, trait & emblem compatibility
+      const matchedChampions: string[] = [];
+      if (heldChamps.length > 0) {
+        for (const hId of heldChamps) {
+          const matched = compChampIds.some(
+            (cId) => cId === hId || catalog.sameChampionGroup(cId, hId),
+          );
+          if (matched) matchedChampions.push(hId);
+        }
+      }
+      const champDenom = Math.max(1, Math.min(heldChamps.length || 1, Math.min(5, compChampIds.length || 1)));
+      const championScore = heldChamps.length > 0 ? Math.min(100, (matchedChampions.length / champDenom) * 100) : 0;
+
+      let sharedTraits = 0;
+      for (const tid of heldTraits) {
+        if (compTraitIds.has(tid)) sharedTraits += 1;
+      }
+      const traitDenom = Math.max(1, Math.min(4, heldTraits.size || 1));
+      const traitOverlapRatio = heldTraits.size > 0 ? Math.min(1, sharedTraits / traitDenom) : 0;
+
+      let emblemHitBonus = 0;
+      if (heldEmblemTraits.size > 0) {
+        const neededTraitIds = new Set(
+          (comp.neededEmblems ?? [])
+            .map((e) => catalog.getTraitForEmblem(e)?.id ?? catalog.resolveTrait(e)?.id ?? '')
+            .filter(Boolean),
+        );
+        let hits = 0;
+        let neededHits = 0;
+        for (const etid of heldEmblemTraits) {
+          if (neededTraitIds.has(etid)) neededHits += 1;
+          else if (compTraitIds.has(etid)) hits += 1;
+        }
+        emblemHitBonus = Math.min(1, (neededHits * 1.0 + hits * 0.65) / Math.max(1, heldEmblemTraits.size));
+      }
+
+      const traitEmblemScore =
+        heldEmblemTraits.size > 0
+          ? 100 * (0.45 * traitOverlapRatio + 0.55 * emblemHitBonus)
+          : 100 * traitOverlapRatio;
+
+      const champTraitCombined =
+        heldChamps.length > 0 && heldEmblemTraits.size > 0
+          ? 0.55 * championScore + 0.45 * traitEmblemScore
+          : heldChamps.length > 0
+            ? 0.65 * championScore + 0.35 * traitEmblemScore
+            : traitEmblemScore;
+
+      // Preserve 75/25 formula when no champions/emblems supplied; shift to 55/20/25 when supplied
+      const totalScore = hasChampOrEmblem
+        ? Number((0.55 * itemScore + 0.2 * augmentScore + 0.25 * champTraitCombined).toFixed(2))
+        : Number((0.75 * itemScore + 0.25 * augmentScore).toFixed(2));
+
       return {
         compId: comp.id,
         compName: comp.name,
@@ -114,10 +201,13 @@ export function evaluateFlexComps(
         totalScore,
         itemScore: Number(itemScore.toFixed(2)),
         augmentScore: Number(augmentScore.toFixed(2)),
+        championScore: Number(championScore.toFixed(2)),
+        traitEmblemScore: Number(traitEmblemScore.toFixed(2)),
         completedMatchRatio: Number(completedMatchRatio.toFixed(2)),
         craftableMatchRatio: Number(craftableMatchRatio.toFixed(2)),
         componentMatchRatio: Number(componentMatchRatio.toFixed(2)),
         matchedAugments,
+        matchedChampions,
       };
     })
     .sort((a, b) => b.totalScore - a.totalScore);
@@ -164,8 +254,16 @@ export function evaluateFlexPivot(
 ): FlexPivotRecommendation {
   const equippedItems = [...state.board, ...state.bench].flatMap((u) => u.items);
   const componentIds: string[] = [];
+  const emblems: string[] = [];
+  for (const rawItem of equippedItems) {
+    if (catalog.resolveItem(rawItem)?.category === 'emblem') emblems.push(rawItem);
+  }
   for (const entry of state.itemBench) {
-    for (let k = 0; k < entry.count; k += 1) componentIds.push(entry.itemId);
+    const resolved = catalog.resolveItem(entry.itemId);
+    for (let k = 0; k < entry.count; k += 1) {
+      if (resolved?.category === 'emblem') emblems.push(entry.itemId);
+      else componentIds.push(entry.itemId);
+    }
   }
   const championIds = [...state.board, ...state.bench].map((u) => u.championId);
 
@@ -174,6 +272,7 @@ export function evaluateFlexPivot(
       equippedItems,
       componentIds,
       championIds,
+      emblems,
       augmentIds: state.augments.picked,
       gold: state.player.gold,
       stage: state.stage,

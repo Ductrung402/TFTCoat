@@ -1,0 +1,1499 @@
+{
+  "version": 1,
+  "coreSize": 24,
+  "vectorLength": 1728,
+  "generatedAt": 1797534980314,
+  "tiles": [
+    {
+      "key": "DA_19_Ahri",
+      "name": "Ahri",
+      "cost": 4,
+      "variant": "TFT19_Ahri",
+      "offset": 0
+    },
+    {
+      "key": "DA_19_Ahri",
+      "name": "Ahri",
+      "cost": 4,
+      "variant": "TFT19_Ahri__live1",
+      "offset": 1728
+    },
+    {
+      "key": "DA_19_Ahri",
+      "name": "Ahri",
+      "cost": 4,
+      "variant": "TFT19_Ahri__live2",
+      "offset": 3456
+    },
+    {
+      "key": "DA_Akali_TrueDamage19",
+      "name": "Akali",
+      "cost": 5,
+      "variant": "TFT19_Akali_TrueDamage",
+      "offset": 5184
+    },
+    {
+      "key": "DA_AkaliKDA19",
+      "name": "Akali",
+      "cost": 5,
+      "variant": "TFT19_AkaliKDA",
+      "offset": 6912
+    },
+    {
+      "key": "DA_Alistar19",
+      "name": "Alistar",
+      "cost": 4,
+      "variant": "TFT19_Alistar",
+      "offset": 8640
+    },
+    {
+      "key": "DA_Alune19",
+      "name": "Alune",
+      "cost": 4,
+      "variant": "TFT19_Alune",
+      "offset": 10368
+    },
+    {
+      "key": "DA_Alune19",
+      "name": "Alune",
+      "cost": 4,
+      "variant": "TFT19_Alune__live1",
+      "offset": 12096
+    },
+    {
+      "key": "DA_Amumu19",
+      "name": "Amumu",
+      "cost": 3,
+      "variant": "TFT19_Amumu",
+      "offset": 13824
+    },
+    {
+      "key": "DA_Amumu19",
+      "name": "Amumu",
+      "cost": 3,
+      "variant": "TFT19_Amumu__live1",
+      "offset": 15552
+    },
+    {
+      "key": "DA_Amumu19",
+      "name": "Amumu",
+      "cost": 3,
+      "variant": "TFT19_Amumu__live2",
+      "offset": 17280
+    },
+    {
+      "key": "DA_Annie19",
+      "name": "Annie",
+      "cost": 2,
+      "variant": "TFT19_Annie",
+      "offset": 19008
+    },
+    {
+      "key": "DA_Annie19",
+      "name": "Annie",
+      "cost": 2,
+      "variant": "TFT19_Annie__live1",
+      "offset": 20736
+    },
+    {
+      "key": "DA_Annie19",
+      "name": "Annie",
+      "cost": 2,
+      "variant": "TFT19_Annie__live2",
+      "offset": 22464
+    },
+    {
+      "key": "DA_Aphelios19",
+      "name": "Aphelios",
+      "cost": 5,
+      "variant": "TFT19_Aphelios",
+      "offset": 24192
+    },
+    {
+      "key": "DA_Ashe19",
+      "name": "Ashe",
+      "cost": 2,
+      "variant": "TFT19_Ashe",
+      "offset": 25920
+    },
+    {
+      "key": "DA_Aurora19",
+      "name": "Aurora",
+      "cost": 4,
+      "variant": "TFT19_Aurora",
+      "offset": 27648
+    },
+    {
+      "key": "DA_Aurora19",
+      "name": "Aurora",
+      "cost": 4,
+      "variant": "TFT19_Aurora__live1",
+      "offset": 29376
+    },
+    {
+      "key": "DA_Bard19",
+      "name": "Bard",
+      "cost": 3,
+      "variant": "TFT19_Bard",
+      "offset": 31104
+    },
+    {
+      "key": "DA_Bard19",
+      "name": "Bard",
+      "cost": 3,
+      "variant": "TFT19_Bard__live1",
+      "offset": 32832
+    },
+    {
+      "key": "DA_Bard19",
+      "name": "Bard",
+      "cost": 3,
+      "variant": "TFT19_Bard__live2",
+      "offset": 34560
+    },
+    {
+      "key": "DA_Braum19",
+      "name": "Braum",
+      "cost": 3,
+      "variant": "TFT19_Braum",
+      "offset": 36288
+    },
+    {
+      "key": "DA_Braum19",
+      "name": "Braum",
+      "cost": 3,
+      "variant": "TFT19_Braum__live1",
+      "offset": 38016
+    },
+    {
+      "key": "DA_Braum19",
+      "name": "Braum",
+      "cost": 3,
+      "variant": "TFT19_Braum__live2",
+      "offset": 39744
+    },
+    {
+      "key": "DA_Briar19",
+      "name": "Briar",
+      "cost": 3,
+      "variant": "TFT19_Briar",
+      "offset": 41472
+    },
+    {
+      "key": "DA_Briar19",
+      "name": "Briar",
+      "cost": 3,
+      "variant": "TFT19_Briar__live1",
+      "offset": 43200
+    },
+    {
+      "key": "DA_Briar19",
+      "name": "Briar",
+      "cost": 3,
+      "variant": "TFT19_Briar__live2",
+      "offset": 44928
+    },
+    {
+      "key": "DA_Camille19",
+      "name": "Camille",
+      "cost": 2,
+      "variant": "TFT19_Camille",
+      "offset": 46656
+    },
+    {
+      "key": "DA_Camille19",
+      "name": "Camille",
+      "cost": 2,
+      "variant": "TFT19_Camille__live1",
+      "offset": 48384
+    },
+    {
+      "key": "DA_Camille19",
+      "name": "Camille",
+      "cost": 2,
+      "variant": "TFT19_Camille__live2",
+      "offset": 50112
+    },
+    {
+      "key": "DA_Draven19",
+      "name": "Draven",
+      "cost": 3,
+      "variant": "TFT19_Draven",
+      "offset": 51840
+    },
+    {
+      "key": "DA_Draven19",
+      "name": "Draven",
+      "cost": 3,
+      "variant": "TFT19_Draven__live1",
+      "offset": 53568
+    },
+    {
+      "key": "DA_Draven19",
+      "name": "Draven",
+      "cost": 3,
+      "variant": "TFT19_Draven__live2",
+      "offset": 55296
+    },
+    {
+      "key": "DA_DrMundo19",
+      "name": "Dr. Mundo",
+      "cost": 5,
+      "variant": "TFT19_DrMundo",
+      "offset": 57024
+    },
+    {
+      "key": "DA_DrMundo19",
+      "name": "Dr. Mundo",
+      "cost": 5,
+      "variant": "TFT19_DrMundo__live1",
+      "offset": 58752
+    },
+    {
+      "key": "DA_DrMundo19",
+      "name": "Dr. Mundo",
+      "cost": 5,
+      "variant": "TFT19_DrMundo__live2",
+      "offset": 60480
+    },
+    {
+      "key": "DA_Ekko19",
+      "name": "Ekko",
+      "cost": 3,
+      "variant": "TFT19_Ekko",
+      "offset": 62208
+    },
+    {
+      "key": "DA_Ekko19",
+      "name": "Ekko",
+      "cost": 3,
+      "variant": "TFT19_Ekko__live1",
+      "offset": 63936
+    },
+    {
+      "key": "DA_Ekko19",
+      "name": "Ekko",
+      "cost": 3,
+      "variant": "TFT19_Ekko__live2",
+      "offset": 65664
+    },
+    {
+      "key": "DA_Elise19",
+      "name": "Elise",
+      "cost": 1,
+      "variant": "TFT19_Elise",
+      "offset": 67392
+    },
+    {
+      "key": "DA_Elise19",
+      "name": "Elise",
+      "cost": 1,
+      "variant": "TFT19_Elise__live1",
+      "offset": 69120
+    },
+    {
+      "key": "DA_Evelynn19",
+      "name": "Evelynn",
+      "cost": 3,
+      "variant": "TFT19_Evelynn",
+      "offset": 70848
+    },
+    {
+      "key": "DA_Ezreal19",
+      "name": "Ezreal",
+      "cost": 2,
+      "variant": "TFT19_Ezreal",
+      "offset": 72576
+    },
+    {
+      "key": "DA_Ezreal19",
+      "name": "Ezreal",
+      "cost": 2,
+      "variant": "TFT19_Ezreal__live1",
+      "offset": 74304
+    },
+    {
+      "key": "DA_Ezreal19",
+      "name": "Ezreal",
+      "cost": 2,
+      "variant": "TFT19_Ezreal__live2",
+      "offset": 76032
+    },
+    {
+      "key": "DA_Galio19",
+      "name": "Galio",
+      "cost": 3,
+      "variant": "TFT19_Galio",
+      "offset": 77760
+    },
+    {
+      "key": "DA_Galio19",
+      "name": "Galio",
+      "cost": 3,
+      "variant": "TFT19_Galio__live1",
+      "offset": 79488
+    },
+    {
+      "key": "DA_Galio19",
+      "name": "Galio",
+      "cost": 3,
+      "variant": "TFT19_Galio__live2",
+      "offset": 81216
+    },
+    {
+      "key": "DA_Garen19",
+      "name": "Garen",
+      "cost": 4,
+      "variant": "TFT19_Garen",
+      "offset": 82944
+    },
+    {
+      "key": "DA_Garen19",
+      "name": "Garen",
+      "cost": 4,
+      "variant": "TFT19_Garen__live1",
+      "offset": 84672
+    },
+    {
+      "key": "DA_Garen19",
+      "name": "Garen",
+      "cost": 4,
+      "variant": "TFT19_Garen__live2",
+      "offset": 86400
+    },
+    {
+      "key": "DA_Gnar19",
+      "name": "Gnar",
+      "cost": 1,
+      "variant": "TFT19_Gnar",
+      "offset": 88128
+    },
+    {
+      "key": "DA_Gnar19",
+      "name": "Gnar",
+      "cost": 1,
+      "variant": "TFT19_Gnar__live1",
+      "offset": 89856
+    },
+    {
+      "key": "DA_Gnar19",
+      "name": "Gnar",
+      "cost": 1,
+      "variant": "TFT19_Gnar__live2",
+      "offset": 91584
+    },
+    {
+      "key": "DA_Gragas19",
+      "name": "Gragas",
+      "cost": 2,
+      "variant": "TFT19_Gragas",
+      "offset": 93312
+    },
+    {
+      "key": "DA_Gragas19",
+      "name": "Gragas",
+      "cost": 2,
+      "variant": "TFT19_Gragas__live1",
+      "offset": 95040
+    },
+    {
+      "key": "DA_Gragas19",
+      "name": "Gragas",
+      "cost": 2,
+      "variant": "TFT19_Gragas__live2",
+      "offset": 96768
+    },
+    {
+      "key": "DA_Graves19",
+      "name": "Graves",
+      "cost": 4,
+      "variant": "TFT19_Graves",
+      "offset": 98496
+    },
+    {
+      "key": "DA_Graves19",
+      "name": "Graves",
+      "cost": 4,
+      "variant": "TFT19_Graves__live1",
+      "offset": 100224
+    },
+    {
+      "key": "DA_Graves19",
+      "name": "Graves",
+      "cost": 4,
+      "variant": "TFT19_Graves__live2",
+      "offset": 101952
+    },
+    {
+      "key": "DA_Gwen19",
+      "name": "Gwen",
+      "cost": 5,
+      "variant": "TFT19_Gwen",
+      "offset": 103680
+    },
+    {
+      "key": "DA_Illaoi19",
+      "name": "Illaoi",
+      "cost": 2,
+      "variant": "TFT19_Illaoi",
+      "offset": 105408
+    },
+    {
+      "key": "DA_Illaoi19",
+      "name": "Illaoi",
+      "cost": 2,
+      "variant": "TFT19_Illaoi__live1",
+      "offset": 107136
+    },
+    {
+      "key": "DA_Illaoi19",
+      "name": "Illaoi",
+      "cost": 2,
+      "variant": "TFT19_Illaoi__live2",
+      "offset": 108864
+    },
+    {
+      "key": "DA_Janna19",
+      "name": "Janna",
+      "cost": 5,
+      "variant": "TFT19_Janna",
+      "offset": 110592
+    },
+    {
+      "key": "DA_Jax19",
+      "name": "Jax",
+      "cost": 2,
+      "variant": "TFT19_Jax",
+      "offset": 112320
+    },
+    {
+      "key": "DA_Jax19",
+      "name": "Jax",
+      "cost": 2,
+      "variant": "TFT19_Jax__live1",
+      "offset": 114048
+    },
+    {
+      "key": "DA_Jax19",
+      "name": "Jax",
+      "cost": 2,
+      "variant": "TFT19_Jax__live2",
+      "offset": 115776
+    },
+    {
+      "key": "DA_Jhin19",
+      "name": "Jhin",
+      "cost": 4,
+      "variant": "TFT19_Jhin",
+      "offset": 117504
+    },
+    {
+      "key": "DA_Jhin19",
+      "name": "Jhin",
+      "cost": 4,
+      "variant": "TFT19_Jhin__live1",
+      "offset": 119232
+    },
+    {
+      "key": "DA_Jhin19",
+      "name": "Jhin",
+      "cost": 4,
+      "variant": "TFT19_Jhin__live2",
+      "offset": 120960
+    },
+    {
+      "key": "DA_Jinx19",
+      "name": "Jinx",
+      "cost": 4,
+      "variant": "TFT19_Jinx",
+      "offset": 122688
+    },
+    {
+      "key": "DA_Jinx19",
+      "name": "Jinx",
+      "cost": 4,
+      "variant": "TFT19_Jinx__live1",
+      "offset": 124416
+    },
+    {
+      "key": "DA_Jinx19",
+      "name": "Jinx",
+      "cost": 4,
+      "variant": "TFT19_Jinx__live2",
+      "offset": 126144
+    },
+    {
+      "key": "DA_Kaisa19",
+      "name": "Kai'Sa",
+      "cost": 3,
+      "variant": "TFT19_Kaisa",
+      "offset": 127872
+    },
+    {
+      "key": "DA_Kaisa19",
+      "name": "Kai'Sa",
+      "cost": 3,
+      "variant": "TFT19_Kaisa__live1",
+      "offset": 129600
+    },
+    {
+      "key": "DA_Kaisa19",
+      "name": "Kai'Sa",
+      "cost": 3,
+      "variant": "TFT19_Kaisa__live2",
+      "offset": 131328
+    },
+    {
+      "key": "DA_Karthus19",
+      "name": "Karthus",
+      "cost": 2,
+      "variant": "TFT19_Karthus",
+      "offset": 133056
+    },
+    {
+      "key": "DA_Karthus19",
+      "name": "Karthus",
+      "cost": 2,
+      "variant": "TFT19_Karthus__live1",
+      "offset": 134784
+    },
+    {
+      "key": "DA_Karthus19",
+      "name": "Karthus",
+      "cost": 2,
+      "variant": "TFT19_Karthus__live2",
+      "offset": 136512
+    },
+    {
+      "key": "DA_Katarina19",
+      "name": "Katarina",
+      "cost": 1,
+      "variant": "TFT19_Katarina",
+      "offset": 138240
+    },
+    {
+      "key": "DA_Katarina19",
+      "name": "Katarina",
+      "cost": 1,
+      "variant": "TFT19_Katarina__live1",
+      "offset": 139968
+    },
+    {
+      "key": "DA_Katarina19",
+      "name": "Katarina",
+      "cost": 1,
+      "variant": "TFT19_Katarina__live2",
+      "offset": 141696
+    },
+    {
+      "key": "DA_Kayle19",
+      "name": "Kayle",
+      "cost": 4,
+      "variant": "TFT19_Kayle",
+      "offset": 143424
+    },
+    {
+      "key": "DA_Kayn19",
+      "name": "Kayn",
+      "cost": 1,
+      "variant": "TFT19_Kayn",
+      "offset": 145152
+    },
+    {
+      "key": "DA_Kayn19",
+      "name": "Kayn",
+      "cost": 1,
+      "variant": "TFT19_Kayn__live1",
+      "offset": 146880
+    },
+    {
+      "key": "DA_Kennen19",
+      "name": "Kennen",
+      "cost": 1,
+      "variant": "TFT19_Kennen",
+      "offset": 148608
+    },
+    {
+      "key": "DA_Kennen19",
+      "name": "Kennen",
+      "cost": 1,
+      "variant": "TFT19_Kennen__live1",
+      "offset": 150336
+    },
+    {
+      "key": "DA_Kennen19",
+      "name": "Kennen",
+      "cost": 1,
+      "variant": "TFT19_Kennen__live2",
+      "offset": 152064
+    },
+    {
+      "key": "DA_Kobuko19",
+      "name": "Kobuko",
+      "cost": 1,
+      "variant": "TFT19_Kobuko",
+      "offset": 153792
+    },
+    {
+      "key": "DA_KSante19",
+      "name": "K'Sante",
+      "cost": 3,
+      "variant": "TFT19_KSante",
+      "offset": 155520
+    },
+    {
+      "key": "DA_KSante19",
+      "name": "K'Sante",
+      "cost": 3,
+      "variant": "TFT19_KSante__live1",
+      "offset": 157248
+    },
+    {
+      "key": "DA_KSante19",
+      "name": "K'Sante",
+      "cost": 3,
+      "variant": "TFT19_KSante__live2",
+      "offset": 158976
+    },
+    {
+      "key": "DA_LeeSin19",
+      "name": "Lee Sin",
+      "cost": 5,
+      "variant": "TFT19_LeeSin",
+      "offset": 160704
+    },
+    {
+      "key": "DA_Leona19",
+      "name": "Leona",
+      "cost": 4,
+      "variant": "TFT19_Leona",
+      "offset": 162432
+    },
+    {
+      "key": "DA_Leona19",
+      "name": "Leona",
+      "cost": 4,
+      "variant": "TFT19_Leona__live1",
+      "offset": 164160
+    },
+    {
+      "key": "DA_Leona19",
+      "name": "Leona",
+      "cost": 4,
+      "variant": "TFT19_Leona__live2",
+      "offset": 165888
+    },
+    {
+      "key": "DA_Lillia19",
+      "name": "Lillia",
+      "cost": 1,
+      "variant": "TFT19_Lillia",
+      "offset": 167616
+    },
+    {
+      "key": "DA_Lillia19",
+      "name": "Lillia",
+      "cost": 1,
+      "variant": "TFT19_Lillia__live1",
+      "offset": 169344
+    },
+    {
+      "key": "DA_Lillia19",
+      "name": "Lillia",
+      "cost": 1,
+      "variant": "TFT19_Lillia__live2",
+      "offset": 171072
+    },
+    {
+      "key": "DA_Locke19",
+      "name": "Locke",
+      "cost": 4,
+      "variant": "TFT19_Locke",
+      "offset": 172800
+    },
+    {
+      "key": "DA_Locke19",
+      "name": "Locke",
+      "cost": 4,
+      "variant": "TFT19_Locke__live1",
+      "offset": 174528
+    },
+    {
+      "key": "DA_Locke19",
+      "name": "Locke",
+      "cost": 4,
+      "variant": "TFT19_Locke__live2",
+      "offset": 176256
+    },
+    {
+      "key": "DA_Lucian19",
+      "name": "Lucian",
+      "cost": 2,
+      "variant": "TFT19_Lucian",
+      "offset": 177984
+    },
+    {
+      "key": "DA_Lucian19",
+      "name": "Lucian",
+      "cost": 2,
+      "variant": "TFT19_Lucian__live1",
+      "offset": 179712
+    },
+    {
+      "key": "DA_Lucian19",
+      "name": "Lucian",
+      "cost": 2,
+      "variant": "TFT19_Lucian__live2",
+      "offset": 181440
+    },
+    {
+      "key": "DA_Lulu19",
+      "name": "Lulu",
+      "cost": 2,
+      "variant": "TFT19_Lulu",
+      "offset": 183168
+    },
+    {
+      "key": "DA_Lux19",
+      "name": "Lux",
+      "cost": 2,
+      "variant": "TFT19_Lux",
+      "offset": 184896
+    },
+    {
+      "key": "DA_Lux19",
+      "name": "Lux",
+      "cost": 2,
+      "variant": "TFT19_Lux__live1",
+      "offset": 186624
+    },
+    {
+      "key": "DA_Lux19",
+      "name": "Lux",
+      "cost": 2,
+      "variant": "TFT19_Lux__live2",
+      "offset": 188352
+    },
+    {
+      "key": "DA_Malzahar19",
+      "name": "Malzahar",
+      "cost": 3,
+      "variant": "TFT19_Malzahar",
+      "offset": 190080
+    },
+    {
+      "key": "DA_Malzahar19",
+      "name": "Malzahar",
+      "cost": 3,
+      "variant": "TFT19_Malzahar__live1",
+      "offset": 191808
+    },
+    {
+      "key": "DA_Malzahar19",
+      "name": "Malzahar",
+      "cost": 3,
+      "variant": "TFT19_Malzahar__live2",
+      "offset": 193536
+    },
+    {
+      "key": "DA_Mel19",
+      "name": "Mel",
+      "cost": 4,
+      "variant": "TFT19_Mel",
+      "offset": 195264
+    },
+    {
+      "key": "DA_Mel19",
+      "name": "Mel",
+      "cost": 4,
+      "variant": "TFT19_Mel__live1",
+      "offset": 196992
+    },
+    {
+      "key": "DA_MissFortune19",
+      "name": "Miss Fortune",
+      "cost": 5,
+      "variant": "TFT19_MissFortune",
+      "offset": 198720
+    },
+    {
+      "key": "DA_MissFortune19",
+      "name": "Miss Fortune",
+      "cost": 5,
+      "variant": "TFT19_MissFortune__live1",
+      "offset": 200448
+    },
+    {
+      "key": "DA_Mordekaiser19",
+      "name": "Mordekaiser",
+      "cost": 5,
+      "variant": "TFT19_Mordekaiser",
+      "offset": 202176
+    },
+    {
+      "key": "DA_Nasus19",
+      "name": "Nasus",
+      "cost": 2,
+      "variant": "TFT19_Nasus",
+      "offset": 203904
+    },
+    {
+      "key": "DA_Nasus19",
+      "name": "Nasus",
+      "cost": 2,
+      "variant": "TFT19_Nasus__live1",
+      "offset": 205632
+    },
+    {
+      "key": "DA_Neeko19",
+      "name": "Neeko",
+      "cost": 1,
+      "variant": "TFT19_Neeko",
+      "offset": 207360
+    },
+    {
+      "key": "DA_Neeko19",
+      "name": "Neeko",
+      "cost": 1,
+      "variant": "TFT19_Neeko__live1",
+      "offset": 209088
+    },
+    {
+      "key": "DA_Neeko19",
+      "name": "Neeko",
+      "cost": 1,
+      "variant": "TFT19_Neeko__live2",
+      "offset": 210816
+    },
+    {
+      "key": "DA_Nidalee19",
+      "name": "Nidalee",
+      "cost": 5,
+      "variant": "TFT19_Nidalee",
+      "offset": 212544
+    },
+    {
+      "key": "DA_Nidalee19",
+      "name": "Nidalee",
+      "cost": 5,
+      "variant": "TFT19_Nidalee__live1",
+      "offset": 214272
+    },
+    {
+      "key": "DA_Nidalee19",
+      "name": "Nidalee",
+      "cost": 5,
+      "variant": "TFT19_Nidalee__live2",
+      "offset": 216000
+    },
+    {
+      "key": "DA_Nunu19",
+      "name": "Nunu & Willump",
+      "cost": 5,
+      "variant": "TFT19_Nunu",
+      "offset": 217728
+    },
+    {
+      "key": "DA_Nunu19",
+      "name": "Nunu & Willump",
+      "cost": 5,
+      "variant": "TFT19_Nunu__live1",
+      "offset": 219456
+    },
+    {
+      "key": "DA_Olaf19",
+      "name": "Olaf",
+      "cost": 1,
+      "variant": "TFT19_Olaf",
+      "offset": 221184
+    },
+    {
+      "key": "DA_Olaf19",
+      "name": "Olaf",
+      "cost": 1,
+      "variant": "TFT19_Olaf__live1",
+      "offset": 222912
+    },
+    {
+      "key": "DA_Pyke19",
+      "name": "Pyke",
+      "cost": 5,
+      "variant": "TFT19_Pyke",
+      "offset": 224640
+    },
+    {
+      "key": "DA_Qiyana19",
+      "name": "Qiyana",
+      "cost": 2,
+      "variant": "TFT19_Qiyana",
+      "offset": 226368
+    },
+    {
+      "key": "DA_Qiyana19",
+      "name": "Qiyana",
+      "cost": 2,
+      "variant": "TFT19_Qiyana__live1",
+      "offset": 228096
+    },
+    {
+      "key": "DA_Qiyana19",
+      "name": "Qiyana",
+      "cost": 2,
+      "variant": "TFT19_Qiyana__live2",
+      "offset": 229824
+    },
+    {
+      "key": "DA_Rell19",
+      "name": "Rell",
+      "cost": 5,
+      "variant": "TFT19_Rell",
+      "offset": 231552
+    },
+    {
+      "key": "DA_Rell19",
+      "name": "Rell",
+      "cost": 5,
+      "variant": "TFT19_Rell__live1",
+      "offset": 233280
+    },
+    {
+      "key": "DA_Rell19",
+      "name": "Rell",
+      "cost": 5,
+      "variant": "TFT19_Rell__live2",
+      "offset": 235008
+    },
+    {
+      "key": "DA_RenataGlasc19",
+      "name": "Renata Glasc",
+      "cost": 2,
+      "variant": "TFT19_RenataGlasc",
+      "offset": 236736
+    },
+    {
+      "key": "DA_RenataGlasc19",
+      "name": "Renata Glasc",
+      "cost": 2,
+      "variant": "TFT19_RenataGlasc__live1",
+      "offset": 238464
+    },
+    {
+      "key": "DA_RenataGlasc19",
+      "name": "Renata Glasc",
+      "cost": 2,
+      "variant": "TFT19_RenataGlasc__live2",
+      "offset": 240192
+    },
+    {
+      "key": "DA_Renekton19",
+      "name": "Renekton",
+      "cost": 2,
+      "variant": "TFT19_Renekton",
+      "offset": 241920
+    },
+    {
+      "key": "DA_Renekton19",
+      "name": "Renekton",
+      "cost": 2,
+      "variant": "TFT19_Renekton__live1",
+      "offset": 243648
+    },
+    {
+      "key": "DA_Renekton19",
+      "name": "Renekton",
+      "cost": 2,
+      "variant": "TFT19_Renekton__live2",
+      "offset": 245376
+    },
+    {
+      "key": "DA_Samira19",
+      "name": "Samira",
+      "cost": 2,
+      "variant": "TFT19_Samira",
+      "offset": 247104
+    },
+    {
+      "key": "DA_Samira19",
+      "name": "Samira",
+      "cost": 2,
+      "variant": "TFT19_Samira__live1",
+      "offset": 248832
+    },
+    {
+      "key": "DA_Samira19",
+      "name": "Samira",
+      "cost": 2,
+      "variant": "TFT19_Samira__live2",
+      "offset": 250560
+    },
+    {
+      "key": "DA_Senna19",
+      "name": "Senna",
+      "cost": 3,
+      "variant": "TFT19_Senna",
+      "offset": 252288
+    },
+    {
+      "key": "DA_Senna19",
+      "name": "Senna",
+      "cost": 3,
+      "variant": "TFT19_Senna__live1",
+      "offset": 254016
+    },
+    {
+      "key": "DA_Senna19",
+      "name": "Senna",
+      "cost": 3,
+      "variant": "TFT19_Senna__live2",
+      "offset": 255744
+    },
+    {
+      "key": "DA_Seraphine19_Indie",
+      "name": "Seraphine",
+      "cost": 2,
+      "variant": "TFT19_Seraphine_Indie",
+      "offset": 257472
+    },
+    {
+      "key": "DA_Seraphine19_Indie",
+      "name": "Seraphine",
+      "cost": 2,
+      "variant": "TFT19_Seraphine_Indie__live1",
+      "offset": 259200
+    },
+    {
+      "key": "DA_Seraphine19_Indie",
+      "name": "Seraphine",
+      "cost": 2,
+      "variant": "TFT19_Seraphine_Indie__live2",
+      "offset": 260928
+    },
+    {
+      "key": "DA_Sett19",
+      "name": "Sett",
+      "cost": 1,
+      "variant": "TFT19_Sett",
+      "offset": 262656
+    },
+    {
+      "key": "DA_Sett19",
+      "name": "Sett",
+      "cost": 1,
+      "variant": "TFT19_Sett__live1",
+      "offset": 264384
+    },
+    {
+      "key": "DA_Shyvana19",
+      "name": "Shyvana",
+      "cost": 4,
+      "variant": "TFT19_Shyvana",
+      "offset": 266112
+    },
+    {
+      "key": "DA_Shyvana19",
+      "name": "Shyvana",
+      "cost": 4,
+      "variant": "TFT19_Shyvana__live1",
+      "offset": 267840
+    },
+    {
+      "key": "DA_Shyvana19",
+      "name": "Shyvana",
+      "cost": 4,
+      "variant": "TFT19_Shyvana__live2",
+      "offset": 269568
+    },
+    {
+      "key": "DA_Swain19",
+      "name": "Swain",
+      "cost": 3,
+      "variant": "TFT19_Swain",
+      "offset": 271296
+    },
+    {
+      "key": "DA_Swain19",
+      "name": "Swain",
+      "cost": 3,
+      "variant": "TFT19_Swain__live1",
+      "offset": 273024
+    },
+    {
+      "key": "DA_Swain19",
+      "name": "Swain",
+      "cost": 3,
+      "variant": "TFT19_Swain__live2",
+      "offset": 274752
+    },
+    {
+      "key": "DA_Syndra19",
+      "name": "Syndra",
+      "cost": 3,
+      "variant": "TFT19_Syndra",
+      "offset": 276480
+    },
+    {
+      "key": "DA_Syndra19",
+      "name": "Syndra",
+      "cost": 3,
+      "variant": "TFT19_Syndra__live1",
+      "offset": 278208
+    },
+    {
+      "key": "DA_Syndra19",
+      "name": "Syndra",
+      "cost": 3,
+      "variant": "TFT19_Syndra__live2",
+      "offset": 279936
+    },
+    {
+      "key": "DA_Taliyah19",
+      "name": "Taliyah",
+      "cost": 5,
+      "variant": "TFT19_Taliyah",
+      "offset": 281664
+    },
+    {
+      "key": "DA_Taric19",
+      "name": "Taric",
+      "cost": 1,
+      "variant": "TFT19_Taric",
+      "offset": 283392
+    },
+    {
+      "key": "DA_Taric19",
+      "name": "Taric",
+      "cost": 1,
+      "variant": "TFT19_Taric__live1",
+      "offset": 285120
+    },
+    {
+      "key": "DA_Taric19",
+      "name": "Taric",
+      "cost": 1,
+      "variant": "TFT19_Taric__live2",
+      "offset": 286848
+    },
+    {
+      "key": "DA_Teemo19",
+      "name": "Teemo",
+      "cost": 5,
+      "variant": "TFT19_Teemo",
+      "offset": 288576
+    },
+    {
+      "key": "DA_Thresh19",
+      "name": "Thresh",
+      "cost": 4,
+      "variant": "TFT19_Thresh",
+      "offset": 290304
+    },
+    {
+      "key": "DA_Tibbers19",
+      "name": "Tibbers",
+      "cost": 3,
+      "variant": "TFT19_Tibbers",
+      "offset": 292032
+    },
+    {
+      "key": "DA_Tristana19",
+      "name": "Tristana",
+      "cost": 2,
+      "variant": "TFT19_Tristana",
+      "offset": 293760
+    },
+    {
+      "key": "DA_TwistedFate19",
+      "name": "Twisted Fate",
+      "cost": 5,
+      "variant": "TFT19_TwistedFate",
+      "offset": 295488
+    },
+    {
+      "key": "DA_TwistedFate19",
+      "name": "Twisted Fate",
+      "cost": 5,
+      "variant": "TFT19_TwistedFate__live1",
+      "offset": 297216
+    },
+    {
+      "key": "DA_TwistedFate19",
+      "name": "Twisted Fate",
+      "cost": 5,
+      "variant": "TFT19_TwistedFate__live2",
+      "offset": 298944
+    },
+    {
+      "key": "DA_Varus19",
+      "name": "Varus",
+      "cost": 1,
+      "variant": "TFT19_Varus",
+      "offset": 300672
+    },
+    {
+      "key": "DA_Varus19",
+      "name": "Varus",
+      "cost": 1,
+      "variant": "TFT19_Varus__live1",
+      "offset": 302400
+    },
+    {
+      "key": "DA_Varus19",
+      "name": "Varus",
+      "cost": 1,
+      "variant": "TFT19_Varus__live2",
+      "offset": 304128
+    },
+    {
+      "key": "DA_Vayne19",
+      "name": "Vayne",
+      "cost": 4,
+      "variant": "TFT19_Vayne",
+      "offset": 305856
+    },
+    {
+      "key": "DA_Vi19",
+      "name": "Vi",
+      "cost": 5,
+      "variant": "TFT19_Vi",
+      "offset": 307584
+    },
+    {
+      "key": "DA_Vi19",
+      "name": "Vi",
+      "cost": 5,
+      "variant": "TFT19_Vi__live1",
+      "offset": 309312
+    },
+    {
+      "key": "DA_Vi19",
+      "name": "Vi",
+      "cost": 5,
+      "variant": "TFT19_Vi__live2",
+      "offset": 311040
+    },
+    {
+      "key": "DA_Viego19",
+      "name": "Viego",
+      "cost": 3,
+      "variant": "TFT19_Viego",
+      "offset": 312768
+    },
+    {
+      "key": "DA_Viego19",
+      "name": "Viego",
+      "cost": 3,
+      "variant": "TFT19_Viego__live1",
+      "offset": 314496
+    },
+    {
+      "key": "DA_Viego19",
+      "name": "Viego",
+      "cost": 3,
+      "variant": "TFT19_Viego__live2",
+      "offset": 316224
+    },
+    {
+      "key": "DA_Vladimir19",
+      "name": "Vladimir",
+      "cost": 5,
+      "variant": "TFT19_Vladimir",
+      "offset": 317952
+    },
+    {
+      "key": "DA_Wukong19",
+      "name": "Ngộ Không",
+      "cost": 4,
+      "variant": "TFT19_Wukong",
+      "offset": 319680
+    },
+    {
+      "key": "DA_Xayah19",
+      "name": "Xayah",
+      "cost": 4,
+      "variant": "TFT19_Xayah",
+      "offset": 321408
+    },
+    {
+      "key": "DA_Xayah19",
+      "name": "Xayah",
+      "cost": 4,
+      "variant": "TFT19_Xayah__live1",
+      "offset": 323136
+    },
+    {
+      "key": "DA_Xayah19",
+      "name": "Xayah",
+      "cost": 4,
+      "variant": "TFT19_Xayah__live2",
+      "offset": 324864
+    },
+    {
+      "key": "DA_Yasuo19",
+      "name": "Yasuo",
+      "cost": 4,
+      "variant": "TFT19_Yasuo",
+      "offset": 326592
+    },
+    {
+      "key": "DA_Yasuo19",
+      "name": "Yasuo",
+      "cost": 4,
+      "variant": "TFT19_Yasuo__live1",
+      "offset": 328320
+    },
+    {
+      "key": "DA_Yasuo19",
+      "name": "Yasuo",
+      "cost": 4,
+      "variant": "TFT19_Yasuo__live2",
+      "offset": 330048
+    },
+    {
+      "key": "DA_Yone19",
+      "name": "Yone",
+      "cost": 4,
+      "variant": "TFT19_Yone",
+      "offset": 331776
+    },
+    {
+      "key": "DA_Yone19",
+      "name": "Yone",
+      "cost": 4,
+      "variant": "TFT19_Yone__live1",
+      "offset": 333504
+    },
+    {
+      "key": "DA_Yone19",
+      "name": "Yone",
+      "cost": 4,
+      "variant": "TFT19_Yone__live2",
+      "offset": 335232
+    },
+    {
+      "key": "DA_Yorick19",
+      "name": "Yorick",
+      "cost": 4,
+      "variant": "TFT19_Yorick",
+      "offset": 336960
+    },
+    {
+      "key": "DA_Yorick19",
+      "name": "Yorick",
+      "cost": 4,
+      "variant": "TFT19_Yorick__live1",
+      "offset": 338688
+    },
+    {
+      "key": "DA_Yunara19",
+      "name": "Yunara",
+      "cost": 1,
+      "variant": "TFT19_Yunara",
+      "offset": 340416
+    },
+    {
+      "key": "DA_Yunara19",
+      "name": "Yunara",
+      "cost": 1,
+      "variant": "TFT19_Yunara__live1",
+      "offset": 342144
+    },
+    {
+      "key": "DA_Yunara19",
+      "name": "Yunara",
+      "cost": 1,
+      "variant": "TFT19_Yunara__live2",
+      "offset": 343872
+    },
+    {
+      "key": "DA_Yuumi19",
+      "name": "Yuumi",
+      "cost": 4,
+      "variant": "TFT19_Yuumi",
+      "offset": 345600
+    },
+    {
+      "key": "DA_Yuumi19",
+      "name": "Yuumi",
+      "cost": 4,
+      "variant": "TFT19_Yuumi__live1",
+      "offset": 347328
+    },
+    {
+      "key": "DA_Yuumi19",
+      "name": "Yuumi",
+      "cost": 4,
+      "variant": "TFT19_Yuumi__live2",
+      "offset": 349056
+    },
+    {
+      "key": "DA_Zac19",
+      "name": "Zac",
+      "cost": 4,
+      "variant": "TFT19_Zac",
+      "offset": 350784
+    },
+    {
+      "key": "DA_Zeri19",
+      "name": "Zeri",
+      "cost": 5,
+      "variant": "TFT19_Zeri",
+      "offset": 352512
+    },
+    {
+      "key": "DA_Zeri19",
+      "name": "Zeri",
+      "cost": 5,
+      "variant": "TFT19_Zeri__live1",
+      "offset": 354240
+    },
+    {
+      "key": "DA_Zeri19",
+      "name": "Zeri",
+      "cost": 5,
+      "variant": "TFT19_Zeri__live2",
+      "offset": 355968
+    },
+    {
+      "key": "DA_Ziggs19",
+      "name": "Ziggs",
+      "cost": 1,
+      "variant": "TFT19_Ziggs",
+      "offset": 357696
+    },
+    {
+      "key": "DA_Ziggs19",
+      "name": "Ziggs",
+      "cost": 1,
+      "variant": "TFT19_Ziggs__live1",
+      "offset": 359424
+    },
+    {
+      "key": "DA_Ziggs19",
+      "name": "Ziggs",
+      "cost": 1,
+      "variant": "TFT19_Ziggs__live2",
+      "offset": 361152
+    },
+    {
+      "key": "DA_Zoe19",
+      "name": "Zoe",
+      "cost": 1,
+      "variant": "TFT19_Zoe",
+      "offset": 362880
+    },
+    {
+      "key": "DA_Zoe19",
+      "name": "Zoe",
+      "cost": 1,
+      "variant": "TFT19_Zoe__live1",
+      "offset": 364608
+    },
+    {
+      "key": "DA_Zoe19",
+      "name": "Zoe",
+      "cost": 1,
+      "variant": "TFT19_Zoe__live2",
+      "offset": 366336
+    }
+  ]
+}

@@ -67,6 +67,7 @@ export const SidecarConfigUpdatePayloadSchema = z.object({
   modelsDir: z.string(),
   vision: VisionConfigSchema,
   roiProfile: RoiProfileSchema.optional(),
+  gameDetected: z.boolean().optional(),
 });
 
 export const SidecarRoiCalibratePayloadSchema = z.object({

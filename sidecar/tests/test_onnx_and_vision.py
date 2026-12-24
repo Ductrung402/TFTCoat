@@ -1,13 +1,15 @@
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 
 import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
 from digit_glyph import DigitGlyphMatcher, classify_streak_color, render_synthetic_text
 from item_template import ItemTemplateMatcher, detect_green_health_bars, extract_normalized_core_vector
 from onnx_augment import OnnxAugmentClassifier, preprocess_rgb_nchw_unit_range
-from winrt_ocr import fuzzy_match_text
+from winrt_ocr import PersistentWinrtOcrWorker, fuzzy_match_text
 
 
 class _FakeOrtSession:
@@ -139,3 +141,61 @@ def test_real_trained_augment_onnx_loads_on_cpu() -> None:
     dec = clf.classify_icon(sample)
     assert dec.canonical in clf.classes
     assert 0.0 <= dec.confidence <= 1.0
+
+
+def test_real_item_templates_and_winrt_ocr_on_windows() -> None:
+    repo_root = Path(__file__).resolve().parents[2]
+    itm = ItemTemplateMatcher()
+    assert itm.load_from_files(
+        repo_root / "resources" / "meta-cache" / "item-templates.json",
+        repo_root / "resources" / "meta-cache" / "item-templates.bin",
+    )
+    keys = {str(x["key"]) for x in itm.items}
+    assert itm.get_template_count() >= 80
+    assert "TFT_Item_BFSword" in keys
+    assert "TFT_Item_InfinityEdge" in keys
+
+    if sys.platform == "win32":
+        ocr = PersistentWinrtOcrWorker()
+        assert ocr.start() is True
+        try:
+            assert ocr.ready is True
+            assert len(ocr.available_languages) >= 1
+            img = Image.new("RGB", (320, 64), (16, 20, 30))
+            draw = ImageDraw.Draw(img)
+            try:
+                font = ImageFont.truetype("C:/Windows/Fonts/arial.ttf", 28)
+            except Exception:
+                font = ImageFont.load_default()
+            draw.text((14, 14), "Qiyana 3-2", fill=(255, 255, 255), font=font)
+            recognized = ocr.recognize_rgb(np.asarray(img, dtype=np.uint8))
+            assert "qiyana" in recognized.lower()
+            assert "3-2" in recognized
+        finally:
+            ocr.stop()
+
+
+def test_item_margin_filter_and_single_frame_capture_cache() -> None:
+    from capture import DxgiRoiCapture
+
+    repo_root = Path(__file__).resolve().parents[2]
+    itm = ItemTemplateMatcher()
+    assert itm.load_from_files(
+        repo_root / "resources" / "meta-cache" / "item-templates.json",
+        repo_root / "resources" / "meta-cache" / "item-templates.bin",
+    )
+    # Random / terrain noise must be rejected by min_similarity + min_margin
+    rng = np.random.default_rng(42)
+    noise = rng.integers(30, 140, size=(32, 32, 3), dtype=np.uint8)
+    assert itm.match_patch_32x32(noise, min_similarity=0.78, min_margin=0.04) is None
+
+    # Single refresh_frame caches full screen and slices multiple ROIs cleanly
+    cap = DxgiRoiCapture("mock", mock_mode=True)
+    mock = np.full((1080, 1920, 3), 80, dtype=np.uint8)
+    cap.set_mock_frame(mock)
+    assert cap.refresh_frame() is mock
+    roi_a = cap.grab_roi_rgb({"x": 0.012, "y": 0.28, "w": 0.024, "h": 0.04})
+    roi_b = cap.grab_roi_rgb({"x": 0.25, "y": 0.85, "w": 0.1, "h": 0.13})
+    assert roi_a is not None and roi_a.shape[0] > 0
+    assert roi_b is not None and roi_b.shape[0] > 0
+    cap.close()

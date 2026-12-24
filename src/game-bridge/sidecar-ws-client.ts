@@ -184,14 +184,21 @@ export class SidecarWsClient {
           ...p,
           player: { ...this.currentState.player, ...(p.player ?? {}) },
           augments: { ...this.currentState.augments, ...(p.augments ?? {}) },
+          visionMeta: p.visionMeta
+            ? ({ ...(this.currentState.visionMeta ?? {}), ...p.visionMeta } as LiveMatchState['visionMeta'])
+            : this.currentState.visionMeta,
         };
-        const pair = parseStagePair(merged.stage);
-        this.stageMemory.feed({
-          type: 'round',
-          stage: pair,
-          level: merged.player.level,
-        });
-        merged.stage = this.stageMemory.getStageString();
+        if (!merged.inMatch || merged.phase === 'ended') {
+          this.stageMemory.reset();
+        } else {
+          const pair = parseStagePair(merged.stage);
+          this.stageMemory.feed({
+            type: 'round',
+            stage: pair,
+            level: merged.player.level,
+          });
+          merged.stage = this.stageMemory.getStageString();
+        }
         const validated = LiveMatchStateSchema.safeParse(merged);
         if (validated.success) {
           this.currentState = validated.data;

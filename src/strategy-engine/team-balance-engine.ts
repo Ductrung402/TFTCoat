@@ -1,5 +1,6 @@
 import type { StaticCatalog } from '@core/catalog/static-catalog';
-import type { LiveMatchState } from '@core/schemas';
+import type { CompTemplate, LiveMatchState } from '@core/schemas';
+import { selectCompStageTab } from './stage-tabs';
 
 export interface TeamBalanceResult {
   ready: boolean;
@@ -10,19 +11,10 @@ export interface TeamBalanceResult {
   message: string;
 }
 
-export function evaluateTeamBalance(state: LiveMatchState, catalog: StaticCatalog): TeamBalanceResult {
-  const units = state.board;
-  if (units.length < 3) {
-    return {
-      ready: false,
-      unitCount: units.length,
-      tankShare: 0.5,
-      offenseShare: 0.5,
-      status: 'insufficient-units',
-      message: 'Cần tối thiểu 3 tướng trên sân',
-    };
-  }
-
+function scoreUnits(
+  units: Array<{ championId: string; stars: number; items: string[] }>,
+  catalog: StaticCatalog,
+): { tankShare: number; offenseShare: number } {
   let tankScore = 0;
   let offenseScore = 0;
 
@@ -51,35 +43,79 @@ export function evaluateTeamBalance(state: LiveMatchState, catalog: StaticCatalo
   const total = Math.max(0.001, tankScore + offenseScore);
   const tankShare = Number((tankScore / total).toFixed(3));
   const offenseShare = Number((1 - tankShare).toFixed(3));
+  return { tankShare, offenseShare };
+}
+
+export function evaluateTeamBalance(
+  state: LiveMatchState,
+  catalog: StaticCatalog,
+  pinnedComp: CompTemplate | null = null,
+): TeamBalanceResult {
+  let sourceUnits: Array<{ championId: string; stars: number; items: string[] }> = state.board;
+  let modeSuffix = '';
+
+  if (sourceUnits.length < 3) {
+    const ownedEntries = Object.entries(state.ownedUnits);
+    if (ownedEntries.length >= 3) {
+      sourceUnits = ownedEntries
+        .slice(0, Math.max(3, state.player.level))
+        .map(([championId, info]) => ({ championId, stars: info.stars, items: [] }));
+      modeSuffix = ' (tướng đã mua)';
+    } else if (pinnedComp) {
+      const tab = selectCompStageTab(state.stage, state.player.level, pinnedComp);
+      const plan = pinnedComp.stages[tab] ?? pinnedComp.stages.final;
+      if (plan.units.length >= 3) {
+        sourceUnits = plan.units.map((u) => ({
+          championId: u.championId,
+          stars: u.targetStars,
+          items: u.items,
+        }));
+        modeSuffix = ' (theo bài ghim)';
+      }
+    }
+  }
+
+  if (sourceUnits.length < 3) {
+    return {
+      ready: false,
+      unitCount: sourceUnits.length,
+      tankShare: 0.5,
+      offenseShare: 0.5,
+      status: 'insufficient-units',
+      message: 'Cần tối thiểu 3 tướng trên sân',
+    };
+  }
+
+  const { tankShare, offenseShare } = scoreUnits(sourceUnits, catalog);
 
   if (tankShare < 0.35) {
     return {
       ready: true,
-      unitCount: units.length,
+      unitCount: sourceUnits.length,
       tankShare,
       offenseShare,
       status: 'low-tank',
-      message: 'Thiếu chống chịu',
+      message: `Thiếu chống chịu${modeSuffix}`,
     };
   }
 
   if (tankShare > 0.65) {
     return {
       ready: true,
-      unitCount: units.length,
+      unitCount: sourceUnits.length,
       tankShare,
       offenseShare,
       status: 'low-damage',
-      message: 'Thiếu sát thương',
+      message: `Thiếu sát thương${modeSuffix}`,
     };
   }
 
   return {
     ready: true,
-    unitCount: units.length,
+    unitCount: sourceUnits.length,
     tankShare,
     offenseShare,
     status: 'balanced',
-    message: 'Đội hình cân bằng',
+    message: `Đội hình cân bằng${modeSuffix}`,
   };
 }

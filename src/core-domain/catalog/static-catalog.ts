@@ -94,7 +94,8 @@ export class StaticCatalog {
     }
 
     for (const aug of this.augments) {
-      const keys = [aug.id, aug.name.vi, aug.name.en, ...aug.aliases];
+      const strippedId = aug.id.replace(/^(?:tft\d*_augment_|tft_augment_|da_(?:\d+_)?)/i, '');
+      const keys = [aug.id, strippedId, aug.name.vi, aug.name.en, ...aug.aliases];
       for (const k of keys) {
         if (!k) continue;
         this.augmentByKey.set(normKey(k), aug);
@@ -129,7 +130,8 @@ export class StaticCatalog {
   }
 
   resolveChampionByPlannerCode(code: string): Champion | null {
-    return this.championByPlanner.get(code.toLowerCase()) ?? null;
+    const normalized = code.trim().toLowerCase().padStart(3, '0');
+    return this.championByPlanner.get(normalized) ?? null;
   }
 
   sameChampionGroup(aRaw: string, bRaw: string): boolean {
@@ -161,12 +163,48 @@ export class StaticCatalog {
 
   resolveAugment(raw: string): Augment | null {
     if (!raw) return null;
-    return this.augmentByKey.get(normKey(raw)) ?? this.augmentByKey.get(normCompact(raw)) ?? null;
+    const direct = this.augmentByKey.get(normKey(raw)) ?? this.augmentByKey.get(normCompact(raw));
+    if (direct) return direct;
+    const stripped = raw.trim().replace(/^(?:tft\d*_augment_|tft_augment_|da_(?:\d+_)?)/i, '');
+    if (!stripped) return null;
+    return this.augmentByKey.get(normKey(stripped)) ?? this.augmentByKey.get(normCompact(stripped)) ?? null;
   }
 
   resolveTrait(raw: string): Trait | null {
     if (!raw) return null;
     return this.traitByKey.get(normKey(raw)) ?? this.traitByKey.get(normCompact(raw)) ?? null;
+  }
+
+  getTraitForEmblem(itemRaw: string): Trait | null {
+    if (!itemRaw) return null;
+    const item = this.resolveItem(itemRaw);
+    if (item?.traitGranted) {
+      const byGranted = this.resolveTrait(item.traitGranted);
+      if (byGranted) return byGranted;
+      const stripped = item.traitGranted.replace(/^DA_/i, '').replace(/\d+$/, '');
+      const bySlug =
+        this.resolveTrait(`DA_${stripped}19`) ??
+        this.traits.find((t) => normCompact(t.id).includes(normCompact(stripped)));
+      if (bySlug) return bySlug;
+    }
+    if (item) {
+      const byEmblemId = this.traits.find(
+        (t) => t.emblemItemId && normCompact(t.emblemItemId) === normCompact(item.id),
+      );
+      if (byEmblemId) return byEmblemId;
+    }
+    const slug = itemRaw
+      .trim()
+      .replace(/^DA_/i, '')
+      .replace(/^TFT\d*_Item_/i, '')
+      .replace(/_?Emblem.*$/i, '')
+      .replace(/^An\s+/i, '');
+    if (!slug) return null;
+    return (
+      this.resolveTrait(slug) ??
+      this.traits.find((t) => normCompact(t.id).includes(normCompact(slug))) ??
+      null
+    );
   }
 
   getComp(id: string): CompTemplate | null {

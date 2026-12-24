@@ -11,9 +11,11 @@ import { ArmoryOverlay } from './core/ArmoryOverlay';
 import { BalanceOverlay } from './tactical/BalanceOverlay';
 import { StreakAlertOverlay } from './tactical/StreakAlertOverlay';
 import { SetMechanicsOverlay } from './tactical/SetMechanicsOverlay';
+import { SmeechFlexPanelOverlay } from './tactical/SmeechFlexPanelOverlay';
 import { AiChatOverlay } from './tactical/AiChatOverlay';
 import { HotkeyReminderOverlay } from './tactical/HotkeyReminderOverlay';
 import { FlexBannerOverlay } from './tactical/FlexBannerOverlay';
+import { StaticOverlayCanvas } from './StaticOverlayCanvas';
 import '@overlays/index.css';
 
 function OverlayApp() {
@@ -23,6 +25,8 @@ function OverlayApp() {
   const id = (params.get('overlay') ?? 'pinned-panel') as OverlayWindowId;
 
   switch (id) {
+    case 'static-overlay':
+      return <StaticOverlayCanvas snapshot={snapshot} config={config} style={style} notice={notice} lang={lang} />;
     case 'pinned-panel':
       return <PinnedPanelOverlay snapshot={snapshot} style={style} lang={lang} />;
     case 'shop':
@@ -41,6 +45,8 @@ function OverlayApp() {
       return <StreakAlertOverlay snapshot={snapshot} style={style} lang={lang} />;
     case 'set-mechanics':
       return <SetMechanicsOverlay snapshot={snapshot} style={style} lang={lang} />;
+    case 'smeech-flex-panel':
+      return <SmeechFlexPanelOverlay snapshot={snapshot} style={style} lang={lang} />;
     case 'ai-chat':
       return <AiChatOverlay snapshot={snapshot} style={style} lang={lang} />;
     case 'hotkey-reminder':

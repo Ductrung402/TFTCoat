@@ -31,7 +31,7 @@ export function FlexBannerOverlay({
         style={{
           backgroundColor: `rgba(18, 16, 10, ${Math.min(0.94, style.bgAlpha + 0.2)})`,
         }}
-        className="w-full px-3 py-2 rounded-[10px] border border-dashed border-[#f1be2f]/75 flex items-center justify-between gap-2.5 shadow-[0_6px_18px_rgba(0,0,0,0.5)]"
+        className="overlay-drag-handle w-full px-3 py-2 rounded-[10px] border border-dashed border-[#f1be2f]/75 flex items-center justify-between gap-2.5 shadow-[0_6px_18px_rgba(0,0,0,0.5)]"
       >
         <TierBadge
           tier={rec.tier}
@@ -51,7 +51,7 @@ export function FlexBannerOverlay({
         </div>
         <button
           onClick={() => void window.tftcoatApi?.acceptFlexPivot(rec.compId)}
-          className="px-2.5 py-1 rounded-[6px] border border-[#f1be2f]/80 bg-[#2a2313] hover:bg-[#f1be2f] hover:text-[#11151c] text-[#ffd35a] text-[11px] font-extrabold shrink-0 transition"
+          className="overlay-no-drag px-2.5 py-1 rounded-[6px] border border-[#f1be2f]/80 bg-[#2a2313] hover:bg-[#f1be2f] hover:text-[#11151c] text-[#ffd35a] text-[11px] font-extrabold shrink-0 transition"
         >
           {t('Chốt', lang)}
         </button>

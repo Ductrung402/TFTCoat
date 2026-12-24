@@ -1,0 +1,1384 @@
+{
+  "setCode": "TFTSet19",
+  "traits": {
+    "DA_Akali_TrueDamage19_UniqueTrait": {
+      "nameEn": "Freestyle",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Alistar19_UniqueTrait": {
+      "nameEn": "Country",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Amumu19_UniqueTrait": {
+      "nameEn": "Emo",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Arcanist19": {
+      "nameEn": "Arcanist",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_BaronNashor19_UniqueTrait": {
+      "nameEn": "One Monster Band",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Bodyguard19": {
+      "nameEn": "Bodyguard",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Choreographer19": {
+      "nameEn": "Choreographer",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "style": "silver"
+        },
+        {
+          "min": 5,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Collab19": {
+      "nameEn": "Collab",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 4,
+          "style": "bronze"
+        },
+        {
+          "min": 5,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_DemonVision19": {
+      "nameEn": "Rock",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "style": "silver"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "style": "silver"
+        },
+        {
+          "min": 7,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_DrMundo19_UniqueTrait": {
+      "nameEn": "Record Mogul",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_EDM19": {
+      "nameEn": "EDM",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Encore19": {
+      "nameEn": "Encore",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Frontman19": {
+      "nameEn": "Frontman",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Garen19_UniqueTrait": {
+      "nameEn": "Synthwave",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_GlitterBomb19": {
+      "nameEn": "Hyperpop",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "style": "silver"
+        },
+        {
+          "min": 5,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Gwen19_UniqueTrait": {
+      "nameEn": "Melodic Heart",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Heartsteel19": {
+      "nameEn": "Heartsteel",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "style": "silver"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "style": "silver"
+        },
+        {
+          "min": 7,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Heavenscale19": {
+      "nameEn": "Gu Feng",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Hitmaker19": {
+      "nameEn": "Hitmaker",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Illbeats19": {
+      "nameEn": "Illbeats",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_IonicSpark19": {
+      "nameEn": "Ionic Spark",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 4,
+          "style": "bronze"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "style": "silver"
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "style": "gold"
+        },
+        {
+          "min": 10,
+          "max": null,
+          "style": "chromatic"
+        }
+      ]
+    },
+    "DA_Janna19_UniqueTrait": {
+      "nameEn": "Windblessed",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Jazz19": {
+      "nameEn": "Jazz",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Juggernaut19": {
+      "nameEn": "Juggernaut",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_KDA19": {
+      "nameEn": "K/DA",
+      "type": "origin",
+      "countMode": "stars",
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 4,
+          "style": "bronze"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "style": "silver"
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "style": "silver"
+        },
+        {
+          "min": 10,
+          "max": 12,
+          "style": "chromatic"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "style": "chromatic"
+        },
+        {
+          "min": 15,
+          "max": 20,
+          "style": "chromatic"
+        },
+        {
+          "min": 21,
+          "max": null,
+          "style": "chromatic"
+        }
+      ]
+    },
+    "DA_Malzahar19_UniqueTrait": {
+      "nameEn": "Composer",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Manager19": {
+      "nameEn": "Manager",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "gold"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_MissFortune19_UniqueTrait": {
+      "nameEn": "8-Bit",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Mosher19": {
+      "nameEn": "Slayer",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_MysticInstrument19": {
+      "nameEn": "Mystical Instrument",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": []
+    },
+    "DA_Nidalee19_UniqueTrait": {
+      "nameEn": "Mariachi",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Nunu19_UniqueTrait": {
+      "nameEn": "Disco",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_OceanSong19": {
+      "nameEn": "Beach Pop",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 4,
+          "style": "bronze"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "style": "silver"
+        },
+        {
+          "min": 7,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Pentakill19": {
+      "nameEn": "Pentakill",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 4,
+          "style": "bronze"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "style": "silver"
+        },
+        {
+          "min": 7,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Prodigy19": {
+      "nameEn": "Prodigy",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "style": "silver"
+        },
+        {
+          "min": 5,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Rakan19_UniqueTrait": {
+      "nameEn": "Boy Band",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Rell19_UniqueTrait": {
+      "nameEn": "Beat Master",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Renegade19": {
+      "nameEn": "Renegade",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "style": "silver"
+        },
+        {
+          "min": 5,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_RnB19": {
+      "nameEn": "R&B",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "bronze"
+        },
+        {
+          "min": 2,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Seraphine19_IndieTrait": {
+      "nameEn": "Indie",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Seraphine19_RisingStarTrait": {
+      "nameEn": "Rising Star",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Seraphine19_SuperstarTrait": {
+      "nameEn": "Superstar",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Sona19_UniqueTrait": {
+      "nameEn": "Producer",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Swiftstriker19": {
+      "nameEn": "Swiftstriker",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "style": "silver"
+        },
+        {
+          "min": 5,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Teemo19_UniqueTrait": {
+      "nameEn": "Hype Man",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Trickshot19": {
+      "nameEn": "Trickshot",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 2,
+          "style": "bronze"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "style": "silver"
+        },
+        {
+          "min": 4,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_TrueDamage19": {
+      "nameEn": "True Damage",
+      "type": "origin",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 3,
+          "max": 4,
+          "style": "bronze"
+        },
+        {
+          "min": 5,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_TwistedFate19_UniqueTrait": {
+      "nameEn": "Tango",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    },
+    "DA_Virtuosos19": {
+      "nameEn": "Classical",
+      "type": "class",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 2,
+          "max": 3,
+          "style": "bronze"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "style": "silver"
+        },
+        {
+          "min": 6,
+          "max": null,
+          "style": "gold"
+        }
+      ]
+    },
+    "DA_Zeri19_UniqueTrait": {
+      "nameEn": "Goth",
+      "type": "unique",
+      "countMode": "units",
+      "breakpoints": [
+        {
+          "min": 1,
+          "max": 1,
+          "style": "unique"
+        }
+      ]
+    }
+  },
+  "champions": {
+    "DA_19_Ahri": [
+      "DA_KDA19",
+      "DA_Choreographer19"
+    ],
+    "DA_Akali_TrueDamage19": [
+      "DA_TrueDamage19",
+      "DA_Akali_TrueDamage19_UniqueTrait"
+    ],
+    "DA_AkaliKDA19": [
+      "DA_KDA19",
+      "DA_Bodyguard19"
+    ],
+    "DA_Alistar19": [
+      "DA_Alistar19_UniqueTrait"
+    ],
+    "DA_Alune19": [
+      "DA_Heartsteel19",
+      "DA_Manager19",
+      "DA_Prodigy19"
+    ],
+    "DA_Amumu19": [
+      "DA_Amumu19_UniqueTrait"
+    ],
+    "DA_Annie19": [
+      "DA_IonicSpark19",
+      "DA_Arcanist19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Aphelios19": [
+      "DA_Heartsteel19"
+    ],
+    "DA_Ashe19": [
+      "DA_OceanSong19",
+      "DA_Swiftstriker19"
+    ],
+    "DA_Aurora19": [
+      "DA_IonicSpark19",
+      "DA_Renegade19"
+    ],
+    "DA_Bard19": [
+      "DA_Jazz19",
+      "DA_Swiftstriker19"
+    ],
+    "DA_BaronNashor19": [
+      "DA_BaronNashor19_UniqueTrait"
+    ],
+    "DA_Braum19": [
+      "DA_Illbeats19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Briar19": [
+      "DA_IonicSpark19",
+      "DA_Mosher19"
+    ],
+    "DA_Camille19": [
+      "DA_DemonVision19",
+      "DA_Mosher19"
+    ],
+    "DA_Draven19": [
+      "DA_Illbeats19",
+      "DA_Trickshot19"
+    ],
+    "DA_DrMundo19": [
+      "DA_DrMundo19_UniqueTrait",
+      "DA_Manager19"
+    ],
+    "DA_Ekko19": [
+      "DA_TrueDamage19",
+      "DA_Juggernaut19",
+      "DA_Prodigy19"
+    ],
+    "DA_Elise19": [
+      "DA_IonicSpark19",
+      "DA_Frontman19"
+    ],
+    "DA_Evelynn19": [
+      "DA_KDA19",
+      "DA_Renegade19"
+    ],
+    "DA_Ezreal19": [
+      "DA_Heartsteel19",
+      "DA_Encore19"
+    ],
+    "DA_Galio19": [
+      "DA_Jazz19",
+      "DA_Frontman19"
+    ],
+    "DA_Garen19": [
+      "DA_Garen19_UniqueTrait",
+      "DA_Choreographer19"
+    ],
+    "DA_Gnar19": [
+      "DA_Pentakill19",
+      "DA_Trickshot19"
+    ],
+    "DA_Gragas19": [
+      "DA_KDA19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Graves19": [
+      "DA_OceanSong19",
+      "DA_Renegade19"
+    ],
+    "DA_Gwen19": [
+      "DA_IonicSpark19",
+      "DA_Gwen19_UniqueTrait"
+    ],
+    "DA_Illaoi19": [
+      "DA_Illbeats19",
+      "DA_Frontman19"
+    ],
+    "DA_Janna19": [
+      "DA_Janna19_UniqueTrait",
+      "DA_Heavenscale19",
+      "DA_Prodigy19"
+    ],
+    "DA_Jax19": [
+      "DA_EDM19",
+      "DA_Bodyguard19",
+      "DA_Swiftstriker19"
+    ],
+    "DA_Jhin19": [
+      "DA_Virtuosos19",
+      "DA_Encore19"
+    ],
+    "DA_Jinx19": [
+      "DA_IonicSpark19",
+      "DA_Hitmaker19"
+    ],
+    "DA_Kaisa19": [
+      "DA_KDA19",
+      "DA_Trickshot19"
+    ],
+    "DA_Karthus19": [
+      "DA_Pentakill19",
+      "DA_Arcanist19"
+    ],
+    "DA_Katarina19": [
+      "DA_Virtuosos19",
+      "DA_Mosher19"
+    ],
+    "DA_Kayle19": [
+      "DA_Pentakill19",
+      "DA_Swiftstriker19"
+    ],
+    "DA_Kayn19": [
+      "DA_Heartsteel19",
+      "DA_Mosher19"
+    ],
+    "DA_Kennen19": [
+      "DA_TrueDamage19",
+      "DA_Bodyguard19"
+    ],
+    "DA_Kobuko19": [
+      "DA_GlitterBomb19",
+      "DA_Frontman19"
+    ],
+    "DA_KSante19": [
+      "DA_Heartsteel19",
+      "DA_Bodyguard19"
+    ],
+    "DA_LeeSin19": [
+      "DA_Heavenscale19"
+    ],
+    "DA_Leona19": [
+      "DA_KDA19",
+      "DA_Bodyguard19",
+      "DA_Manager19"
+    ],
+    "DA_Lillia19": [
+      "DA_KDA19",
+      "DA_Bodyguard19"
+    ],
+    "DA_Locke19": [
+      "DA_DemonVision19",
+      "DA_Swiftstriker19"
+    ],
+    "DA_Lucian19": [
+      "DA_Jazz19",
+      "DA_Hitmaker19",
+      "DA_Encore19"
+    ],
+    "DA_Lulu19": [
+      "DA_GlitterBomb19",
+      "DA_Choreographer19"
+    ],
+    "DA_Lux19": [
+      "DA_IonicSpark19",
+      "DA_Prodigy19"
+    ],
+    "DA_Malzahar19": [
+      "DA_Malzahar19_UniqueTrait",
+      "DA_Prodigy19"
+    ],
+    "DA_Mel19": [
+      "DA_RnB19",
+      "DA_Arcanist19"
+    ],
+    "DA_MissFortune19": [
+      "DA_MissFortune19_UniqueTrait",
+      "DA_Hitmaker19"
+    ],
+    "DA_Mordekaiser19": [
+      "DA_Pentakill19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Nasus19": [
+      "DA_Virtuosos19",
+      "DA_Bodyguard19"
+    ],
+    "DA_Neeko19": [
+      "DA_KDA19",
+      "DA_Encore19",
+      "DA_Prodigy19"
+    ],
+    "DA_Nidalee19": [
+      "DA_Nidalee19_UniqueTrait",
+      "DA_Choreographer19"
+    ],
+    "DA_Nunu19": [
+      "DA_Nunu19_UniqueTrait",
+      "DA_Frontman19"
+    ],
+    "DA_Olaf19": [
+      "DA_Pentakill19",
+      "DA_DemonVision19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Pyke19": [
+      "DA_DemonVision19",
+      "DA_Renegade19"
+    ],
+    "DA_Qiyana19": [
+      "DA_TrueDamage19",
+      "DA_Renegade19"
+    ],
+    "DA_Rakan19": [
+      "DA_Rakan19_UniqueTrait",
+      "DA_Choreographer19"
+    ],
+    "DA_Rell19": [
+      "DA_RnB19",
+      "DA_Rell19_UniqueTrait"
+    ],
+    "DA_RenataGlasc19": [
+      "DA_Virtuosos19",
+      "DA_Choreographer19"
+    ],
+    "DA_Renekton19": [
+      "DA_OceanSong19",
+      "DA_Frontman19"
+    ],
+    "DA_Samira19": [
+      "DA_Virtuosos19",
+      "DA_Renegade19",
+      "DA_Trickshot19"
+    ],
+    "DA_Senna19": [
+      "DA_TrueDamage19",
+      "DA_Hitmaker19"
+    ],
+    "DA_Seraphine19_Indie": [
+      "DA_Seraphine19_IndieTrait"
+    ],
+    "DA_Sett19": [
+      "DA_Heartsteel19",
+      "DA_Frontman19"
+    ],
+    "DA_Shyvana19": [
+      "DA_IonicSpark19",
+      "DA_Frontman19"
+    ],
+    "DA_Smeech19": [
+      "DA_Jazz19",
+      "DA_Mosher19"
+    ],
+    "DA_Sona19": [
+      "DA_Sona19_UniqueTrait",
+      "DA_Collab19"
+    ],
+    "DA_Swain19": [
+      "DA_DemonVision19",
+      "DA_Arcanist19",
+      "DA_Frontman19"
+    ],
+    "DA_Syndra19": [
+      "DA_OceanSong19",
+      "DA_Choreographer19"
+    ],
+    "DA_Taliyah19": [
+      "DA_OceanSong19",
+      "DA_Encore19"
+    ],
+    "DA_Taric19": [
+      "DA_OceanSong19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Teemo19": [
+      "DA_GlitterBomb19",
+      "DA_Teemo19_UniqueTrait"
+    ],
+    "DA_Thresh19": [
+      "DA_Virtuosos19",
+      "DA_Frontman19"
+    ],
+    "DA_Tibbers19": [
+      "DA_IonicSpark19",
+      "DA_Bodyguard19"
+    ],
+    "DA_Tristana19": [
+      "DA_GlitterBomb19",
+      "DA_Hitmaker19"
+    ],
+    "DA_TwistedFate19": [
+      "DA_TwistedFate19_UniqueTrait",
+      "DA_Trickshot19"
+    ],
+    "DA_Varus19": [
+      "DA_DemonVision19",
+      "DA_Encore19"
+    ],
+    "DA_Vayne19": [
+      "DA_DemonVision19",
+      "DA_Trickshot19"
+    ],
+    "DA_Vi19": [
+      "DA_EDM19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Viego19": [
+      "DA_Pentakill19",
+      "DA_Choreographer19",
+      "DA_Mosher19"
+    ],
+    "DA_Vladimir19": [
+      "DA_Virtuosos19",
+      "DA_Arcanist19"
+    ],
+    "DA_Wukong19": [
+      "DA_Heavenscale19"
+    ],
+    "DA_Xayah19": [
+      "DA_Heavenscale19",
+      "DA_Hitmaker19"
+    ],
+    "DA_Yasuo19": [
+      "DA_TrueDamage19",
+      "DA_Mosher19"
+    ],
+    "DA_Yone19": [
+      "DA_Heartsteel19",
+      "DA_Mosher19"
+    ],
+    "DA_Yorick19": [
+      "DA_Pentakill19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Yunara19": [
+      "DA_IonicSpark19",
+      "DA_Swiftstriker19"
+    ],
+    "DA_Yuumi19": [
+      "DA_Illbeats19",
+      "DA_Encore19"
+    ],
+    "DA_Zac19": [
+      "DA_OceanSong19",
+      "DA_Juggernaut19"
+    ],
+    "DA_Zeri19": [
+      "DA_Zeri19_UniqueTrait",
+      "DA_Swiftstriker19"
+    ],
+    "DA_Ziggs19": [
+      "DA_GlitterBomb19",
+      "DA_Arcanist19",
+      "DA_Swiftstriker19"
+    ],
+    "DA_Zoe19": [
+      "DA_OceanSong19",
+      "DA_Arcanist19"
+    ]
+  },
+  "plannerCodes": {
+    "DA_19_Ahri": "3e9",
+    "DA_AkaliKDA19": "3ec",
+    "DA_Akali_TrueDamage19": "3ea",
+    "DA_Alistar19": "3ed",
+    "DA_Alune19": "3ee",
+    "DA_Amumu19": "3ef",
+    "DA_Annie19": "3f0",
+    "DA_Aphelios19": "3f1",
+    "DA_Ashe19": "3f2",
+    "DA_Aurora19": "3f3",
+    "DA_Bard19": "3f4",
+    "DA_BaronNashor19": "3f5",
+    "DA_Braum19": "3f6",
+    "DA_Briar19": "3f7",
+    "DA_Camille19": "3f8",
+    "DA_DrMundo19": "3fb",
+    "DA_Draven19": "3fa",
+    "DA_Ekko19": "3fc",
+    "DA_Elise19": "3fd",
+    "DA_Evelynn19": "3fe",
+    "DA_Ezreal19": "3ff",
+    "DA_Galio19": "400",
+    "DA_Garen19": "401",
+    "DA_Gnar19": "402",
+    "DA_Gragas19": "403",
+    "DA_Graves19": "449",
+    "DA_Gwen19": "404",
+    "DA_Illaoi19": "405",
+    "DA_Janna19": "406",
+    "DA_Jax19": "407",
+    "DA_Jhin19": "408",
+    "DA_Jinx19": "409",
+    "DA_KSante19": "411",
+    "DA_Kaisa19": "40a",
+    "DA_Karthus19": "40b",
+    "DA_Katarina19": "40c",
+    "DA_Kayle19": "40d",
+    "DA_Kayn19": "40e",
+    "DA_Kennen19": "40f",
+    "DA_Kobuko19": "410",
+    "DA_LeeSin19": "44f",
+    "DA_Leona19": "412",
+    "DA_Lillia19": "413",
+    "DA_Locke19": "414",
+    "DA_Lucian19": "415",
+    "DA_Lulu19": "416",
+    "DA_Lux19": "417",
+    "DA_Malzahar19": "418",
+    "DA_Mel19": "419",
+    "DA_MissFortune19": "41a",
+    "DA_Mordekaiser19": "44b",
+    "DA_Nasus19": "44a",
+    "DA_Neeko19": "41c",
+    "DA_Nidalee19": "41d",
+    "DA_Nunu19": "41e",
+    "DA_Olaf19": "447",
+    "DA_Pyke19": "420",
+    "DA_Qiyana19": "421",
+    "DA_Rakan19": "448",
+    "DA_Rell19": "422",
+    "DA_RenataGlasc19": "423",
+    "DA_Renekton19": "424",
+    "DA_Samira19": "425",
+    "DA_Senna19": "426",
+    "DA_Seraphine19_Indie": "427",
+    "DA_Sett19": "428",
+    "DA_Shyvana19": "429",
+    "DA_Smeech19": "42a",
+    "DA_Sona19": "42c",
+    "DA_Swain19": "42d",
+    "DA_Syndra19": "42e",
+    "DA_Taliyah19": "42f",
+    "DA_Taric19": "430",
+    "DA_Teemo19": "431",
+    "DA_Thresh19": "432",
+    "DA_Tibbers19": "433",
+    "DA_Tristana19": "434",
+    "DA_TwistedFate19": "435",
+    "DA_Varus19": "436",
+    "DA_Vayne19": "437",
+    "DA_Vi19": "438",
+    "DA_Viego19": "439",
+    "DA_Vladimir19": "43a",
+    "DA_Wukong19": "43b",
+    "DA_Xayah19": "43c",
+    "DA_Yasuo19": "43d",
+    "DA_Yone19": "43e",
+    "DA_Yorick19": "43f",
+    "DA_Yunara19": "440",
+    "DA_Yuumi19": "441",
+    "DA_Zac19": "442",
+    "DA_Zeri19": "443",
+    "DA_Ziggs19": "444",
+    "DA_Zoe19": "445"
+  }
+}

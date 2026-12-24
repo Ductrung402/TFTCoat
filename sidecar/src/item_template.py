@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
+from PIL import Image
 
 TEMPLATE_SOURCE_SIZE = 32
 TEMPLATE_INSET = 4
@@ -18,6 +19,38 @@ class ItemMatchResult:
     name: str
     category: str
     similarity: float
+
+
+def crop_with_inset_ratio(rgb: np.ndarray, inset_ratio: float = 0.12) -> np.ndarray:
+    """Crop outer border (e.g. 12% gold item frame) before template matching."""
+    if rgb.size == 0 or rgb.ndim != 3:
+        return rgb
+    h, w = rgb.shape[:2]
+    if h < 12 or w < 12 or inset_ratio <= 0.0:
+        return rgb
+    dy = max(1, int(round(h * inset_ratio)))
+    dx = max(1, int(round(w * inset_ratio)))
+    if h - 2 * dy < 8 or w - 2 * dx < 8:
+        return rgb
+    return rgb[dy : h - dy, dx : w - dx, :3]
+
+
+def extract_core_vector_from_cropped(rgb_inner: np.ndarray, core: int = TEMPLATE_CORE_SIZE) -> np.ndarray:
+    """Resize an already-inset item crop directly to 24x24 RGB, mean-center and L2-normalize."""
+    if rgb_inner.size == 0 or rgb_inner.ndim != 3 or rgb_inner.shape[2] < 3:
+        return np.zeros((core * core * 3,), dtype=np.float32)
+    pil = Image.fromarray(rgb_inner[:, :, :3].astype(np.uint8))
+    if pil.size != (core, core):
+        pil = pil.resize((core, core), Image.Resampling.BILINEAR)
+    patch = np.asarray(pil, dtype=np.float32) / 255.0
+    vec = patch.reshape(-1)
+    vec = vec - float(np.mean(vec))
+    norm = float(np.linalg.norm(vec))
+    if norm > 1e-8:
+        vec = vec / norm
+    else:
+        vec = np.zeros_like(vec)
+    return vec.astype(np.float32)
 
 
 def extract_normalized_core_vector(
@@ -70,10 +103,37 @@ class ItemTemplateMatcher:
         except Exception:
             return False
 
-    def match_patch_32x32(self, rgb32x32: np.ndarray, min_similarity: float = 0.78) -> ItemMatchResult | None:
+    def match_patch_32x32(
+        self,
+        rgb32x32: np.ndarray,
+        min_similarity: float = 0.78,
+        min_margin: float = 0.0,
+    ) -> ItemMatchResult | None:
         if self.vectors.shape[0] == 0:
             return None
         q = extract_normalized_core_vector(rgb32x32)
+        return self._match_vector(q, min_similarity=min_similarity, min_margin=min_margin)
+
+    def match_slot_roi(
+        self,
+        rgb: np.ndarray,
+        inset_ratio: float = 0.12,
+        min_similarity: float = 0.78,
+        min_margin: float = 0.04,
+    ) -> ItemMatchResult | None:
+        """Apply 12% border inset on the raw item bench ROI to skip yellow border frames."""
+        if self.vectors.shape[0] == 0:
+            return None
+        inner = crop_with_inset_ratio(rgb, inset_ratio=inset_ratio)
+        q = extract_core_vector_from_cropped(inner, core=TEMPLATE_CORE_SIZE)
+        return self._match_vector(q, min_similarity=min_similarity, min_margin=min_margin)
+
+    def _match_vector(
+        self,
+        q: np.ndarray,
+        min_similarity: float = 0.78,
+        min_margin: float = 0.0,
+    ) -> ItemMatchResult | None:
         if float(np.linalg.norm(q)) < 1e-6:
             return None
         sims = self.vectors @ q
@@ -81,6 +141,11 @@ class ItemTemplateMatcher:
         best_sim = float(sims[best_idx])
         if best_sim < min_similarity:
             return None
+        if min_margin > 0.0 and sims.size > 1:
+            part = np.partition(sims, -2)
+            second_best = float(part[-2])
+            if (best_sim - second_best) < min_margin:
+                return None
         meta = self.items[best_idx]
         return ItemMatchResult(
             key=str(meta.get("key", "")),

@@ -140,4 +140,93 @@ describe('Module M3 game-bridge', () => {
     expect(agg.getStatus().activeSource).toBe('simulator');
     agg.stop();
   });
+
+  it('tracks visionMeta.gameForeground + anchorState and resets stageMemory across match end', () => {
+    const received: Array<{ inMatch: boolean; stage: string; fg?: boolean; anchor?: string }> = [];
+    const client = new SidecarWsClient({
+      onState: (s) =>
+        received.push({
+          inMatch: s.inMatch,
+          stage: s.stage,
+          fg: s.visionMeta?.gameForeground,
+          anchor: s.visionMeta?.anchorState,
+        }),
+    });
+
+    client.handleRawMessage(
+      JSON.stringify({
+        type: 'state_patch',
+        ts: 2000,
+        payload: {
+          trigger: 'heartbeat',
+          patch: {
+            inMatch: true,
+            phase: 'planning',
+            stage: '4-2',
+            player: { level: 8, gold: 30, hp: 60 },
+            visionMeta: {
+              connected: true,
+              captureBackend: 'dxcam',
+              lastScanMs: 4.1,
+              lastTrigger: 'heartbeat:bars=5',
+              gameForeground: false,
+              anchorState: 'in_match',
+            },
+          },
+        },
+      }),
+    );
+
+    client.handleRawMessage(
+      JSON.stringify({
+        type: 'state_patch',
+        ts: 2001,
+        payload: {
+          trigger: 'ended',
+          patch: {
+            inMatch: false,
+            phase: 'ended',
+            stage: '4-2',
+            visionMeta: {
+              connected: true,
+              captureBackend: 'dxcam',
+              lastScanMs: 1.0,
+              lastTrigger: 'game_exited',
+              gameForeground: false,
+              anchorState: 'ended',
+            },
+          },
+        },
+      }),
+    );
+
+    client.handleRawMessage(
+      JSON.stringify({
+        type: 'state_patch',
+        ts: 2002,
+        payload: {
+          trigger: 'heartbeat',
+          patch: {
+            inMatch: true,
+            phase: 'planning',
+            stage: '1-2',
+            player: { level: 3, gold: 6, hp: 100 },
+            visionMeta: {
+              connected: true,
+              captureBackend: 'dxcam',
+              lastScanMs: 3.5,
+              lastTrigger: 'heartbeat:bars=0',
+              gameForeground: true,
+              anchorState: 'in_match',
+            },
+          },
+        },
+      }),
+    );
+
+    expect(received[0]).toEqual({ inMatch: true, stage: '4-2', fg: false, anchor: 'in_match' });
+    expect(received[1]).toEqual({ inMatch: false, stage: '4-2', fg: false, anchor: 'ended' });
+    // After stageMemory reset, new match starts cleanly at stage 1-2 (not inflated to 4-2)
+    expect(received[2]).toEqual({ inMatch: true, stage: '1-2', fg: true, anchor: 'in_match' });
+  });
 });

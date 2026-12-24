@@ -1,13 +1,14 @@
 import type { CompTemplate, CompUnitSlot } from '../schemas';
 import type { StaticCatalog } from '../catalog/static-catalog';
 
-export const TEAM_PLANNER_REGEX = /02((?:[0-9a-f]{3}){10})(TFTSet\d+)/i;
+export const TEAM_PLANNER_REGEX = /02((?:[0-9a-f]{3}){1,12})(TFTSet\d+[A-Za-z0-9_]*)/i;
 
 export interface DecodedTeamPlanner {
   rawCode: string;
   setTag: string;
   slotCodes: string[];
   championIds: string[];
+  unknownCodes: string[];
 }
 
 export function isValidTeamPlannerCode(code: string): boolean {
@@ -19,16 +20,22 @@ export function decodeTeamPlannerCode(code: string, catalog: StaticCatalog): Dec
   if (!match) return null;
   const payload = match[1];
   const setTag = match[2];
+  const slotCount = Math.floor(payload.length / 3);
   const slotCodes: string[] = [];
   const championIds: string[] = [];
+  const unknownCodes: string[] = [];
 
-  for (let i = 0; i < 10; i += 1) {
+  for (let i = 0; i < slotCount; i += 1) {
     const token = payload.slice(i * 3, i * 3 + 3).toLowerCase();
     slotCodes.push(token);
     if (token === '000') continue;
     const champ = catalog.resolveChampionByPlannerCode(token);
-    if (champ && !championIds.includes(champ.id)) {
-      championIds.push(champ.id);
+    if (champ) {
+      if (!championIds.includes(champ.id)) {
+        championIds.push(champ.id);
+      }
+    } else if (!unknownCodes.includes(token)) {
+      unknownCodes.push(token);
     }
   }
 
@@ -37,6 +44,7 @@ export function decodeTeamPlannerCode(code: string, catalog: StaticCatalog): Dec
     setTag,
     slotCodes,
     championIds,
+    unknownCodes,
   };
 }
 

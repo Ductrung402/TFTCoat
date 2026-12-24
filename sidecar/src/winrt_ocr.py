@@ -4,6 +4,7 @@ import base64
 import subprocess
 import sys
 import threading
+import time
 import unicodedata
 from dataclasses import dataclass
 
@@ -22,9 +23,6 @@ $null = [Windows.Storage.Streams.DataWriter, Windows.Storage.Streams, ContentTyp
 
 $asTaskOp = ([System.WindowsRuntimeSystemExtensions].GetMethods() | Where-Object {
   $_.Name -eq "AsTask" -and $_.GetParameters().Count -eq 1 -and $_.GetParameters()[0].ParameterType.Name -eq "IAsyncOperation``1"
-})[0]
-$asTaskBuf = ([System.WindowsRuntimeSystemExtensions].GetMethods() | Where-Object {
-  $_.Name -eq "AsTask" -and $_.GetParameters().Count -eq 1 -and $_.GetParameters()[0].ParameterType.Name -eq "IAsyncOperation`1"
 })[0]
 
 function AwaitOp($op, [Type]$type) {
@@ -56,6 +54,8 @@ while ($true) {
   if ($null -eq $b64) { break }
   $b64 = $b64.Trim()
   if (-not $b64) { continue }
+  $mem = $null
+  $bmp = $null
   try {
     $bytes = [System.Convert]::FromBase64String($b64)
     $mem = [Windows.Storage.Streams.InMemoryRandomAccessStream]::new()
@@ -68,10 +68,12 @@ while ($true) {
     $decoder = AwaitOp ([Windows.Graphics.Imaging.BitmapDecoder]::CreateAsync($mem)) ([Windows.Graphics.Imaging.BitmapDecoder])
     $bmp = AwaitOp ($decoder.GetSoftwareBitmapAsync()) ([Windows.Graphics.Imaging.SoftwareBitmap])
     $res = AwaitOp ($engine.RecognizeAsync($bmp)) ([Windows.Media.Ocr.OcrResult])
-    $mem.Dispose()
     [Console]::Out.WriteLine("OK " + ($res.Text -replace "\s+", " "))
   } catch {
     [Console]::Out.WriteLine("ERR " + ($_.Exception.Message -replace "\s+", " "))
+  } finally {
+    if ($null -ne $bmp) { try { $bmp.Dispose() } catch {} }
+    if ($null -ne $mem) { try { $mem.Dispose() } catch {} }
   }
 }
 """
@@ -150,10 +152,12 @@ def _encode_gray_png_bytes(rgb: np.ndarray) -> bytes:
         gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
     else:
         gray = rgb
-    # Upscale 2x slightly for sharper WinRT OCR on small TFT title strips
+    # Upscale 2x + 8px border so Windows.Media.Ocr cleanly reads small TFT stage, level & shop names.
     h, w = gray.shape[:2]
-    if w > 0 and h > 0 and w < 400:
-        gray = cv2.resize(gray, (w * 2, h * 2), interpolation=cv2.INTER_CUBIC)
+    if w > 0 and h > 0:
+        if w < 400:
+            gray = cv2.resize(gray, (w * 2, h * 2), interpolation=cv2.INTER_CUBIC)
+        gray = cv2.copyMakeBorder(gray, 8, 8, 8, 8, cv2.BORDER_CONSTANT, value=0)
     ok, enc = cv2.imencode(".png", gray)
     return enc.tobytes() if ok else b""
 
@@ -169,6 +173,7 @@ class PersistentWinrtOcrWorker:
         self.ready = False
         self.available_languages: list[str] = []
         self._lock = threading.Lock()
+        self._last_restart_at: float = 0.0
 
     def start(self, timeout_sec: float = 6.0) -> bool:
         if self.ready and self._proc is not None:
@@ -215,7 +220,17 @@ class PersistentWinrtOcrWorker:
             return False
 
     def recognize_rgb(self, rgb: np.ndarray) -> str:
-        if not self.ready or self._proc is None or self._proc.stdin is None or self._proc.stdout is None:
+        if not self.ready:
+            return ""
+        if self._proc is None or self._proc.poll() is not None:
+            now = time.monotonic()
+            if now - self._last_restart_at >= 3.0:
+                self._last_restart_at = now
+                self.stop()
+                self.start()
+            if not self.ready or self._proc is None:
+                return ""
+        if self._proc.stdin is None or self._proc.stdout is None:
             return ""
         png_bytes = _encode_gray_png_bytes(rgb)
         if not png_bytes:
@@ -228,8 +243,12 @@ class PersistentWinrtOcrWorker:
                 line = self._proc.stdout.readline().strip()
                 if line.startswith("OK "):
                     return line[3:].strip()
+                if not line and self._proc.poll() is not None:
+                    self._proc = None
                 return ""
             except Exception:
+                if self._proc is not None and self._proc.poll() is not None:
+                    self._proc = None
                 return ""
 
     def stop(self) -> None:

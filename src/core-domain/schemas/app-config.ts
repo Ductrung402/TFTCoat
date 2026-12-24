@@ -14,12 +14,22 @@ export const DEFAULT_HOTKEYS = {
 export const VisionConfigSchema = z.object({
   enabled: z.boolean().default(true),
   captureBackend: z.enum(['dxcam', 'wgc', 'mss']).default('dxcam'),
+  clientLanguage: z.enum(['vi', 'en']).default('vi'),
+  enableOcrFallback: z.boolean().default(false),
   heartbeatMs: z.number().int().min(250).max(2000).default(500),
   postClickDelayMs: z.number().int().min(50).max(300).default(100),
   augmentConfThreshold: z.number().min(0.5).max(0.99).default(0.78),
   onnxThreads: z.number().int().min(1).max(4).default(2),
 });
 export type VisionConfig = z.infer<typeof VisionConfigSchema>;
+
+export const AiInferenceModeSchema = z.enum([
+  'heuristic-only',
+  'shadow-compare',
+  'hybrid-dual-ai',
+  'onnx-primary',
+]);
+export type AiInferenceMode = z.infer<typeof AiInferenceModeSchema>;
 
 export const AiProviderConfigSchema = z.object({
   endpointUrl: z.string().default(''),
@@ -46,9 +56,12 @@ export const AppConfigSchema = z.object({
     model: 'gpt-4o-mini',
     apiKey: '',
   }),
+  aiMode: AiInferenceModeSchema.default('heuristic-only'),
   vision: VisionConfigSchema.default({
     enabled: true,
     captureBackend: 'dxcam',
+    clientLanguage: 'vi',
+    enableOcrFallback: false,
     heartbeatMs: 500,
     postClickDelayMs: 100,
     augmentConfThreshold: 0.78,
@@ -82,30 +95,32 @@ export const AppConfigSchema = z.object({
       shopSuggest: z.boolean().default(true),
       shopSkipTwoStar: z.boolean().default(true),
       augmentSuggest: z.boolean().default(true),
-      itemTray: z.boolean().default(true),
-      carouselSuggest: z.boolean().default(true),
+      itemTray: z.boolean().default(false),
+      carouselSuggest: z.boolean().default(false),
       itemSelectSuggest: z.boolean().default(true),
-      balanceBar: z.boolean().default(true),
+      balanceBar: z.boolean().default(false),
       streakAlert: z.boolean().default(true),
-      setMechanics: z.boolean().default(true),
+      setMechanics: z.boolean().default(false),
       autoFlexMode: z.boolean().default(false),
       hotkeyReminder: z.boolean().default(true),
       aiChat: z.boolean().default(false),
+      videoRecorder: z.boolean().default(false),
     })
     .default({
       pinnedPanel: true,
       shopSuggest: true,
       shopSkipTwoStar: true,
       augmentSuggest: true,
-      itemTray: true,
-      carouselSuggest: true,
+      itemTray: false,
+      carouselSuggest: false,
       itemSelectSuggest: true,
-      balanceBar: true,
+      balanceBar: false,
       streakAlert: true,
-      setMechanics: true,
+      setMechanics: false,
       autoFlexMode: false,
       hotkeyReminder: true,
       aiChat: false,
+      videoRecorder: false,
     }),
   recorder: z
     .object({

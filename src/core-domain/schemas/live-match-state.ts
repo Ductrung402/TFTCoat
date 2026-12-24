@@ -36,6 +36,7 @@ export const LiveShopSlotSchema = z.object({
   championId: z.string().nullable(),
   sold: z.boolean().default(false),
   confidence: z.number().min(0).max(1).default(1),
+  cost: z.number().int().min(1).max(5).nullable().optional(),
 });
 export type LiveShopSlot = z.infer<typeof LiveShopSlotSchema>;
 
@@ -57,6 +58,10 @@ export const VisionMetaSchema = z.object({
   captureBackend: z.enum(['dxcam', 'wgc', 'mss', 'mock', 'simulator']),
   lastScanMs: z.number().nonnegative(),
   lastTrigger: z.string(),
+  gameForeground: z.boolean().optional(),
+  anchorState: z.enum(['lobby', 'loading', 'in_match', 'ended']).optional(),
+  ocrEnabled: z.boolean().optional(),
+  gutterGatePassed: z.boolean().optional(),
 });
 export type VisionMeta = z.infer<typeof VisionMetaSchema>;
 
@@ -70,6 +75,13 @@ export const LiveMatchStateSchema = z.object({
     level: z.number().int().min(1).max(10),
     gold: z.number().int().min(0),
     hp: z.number().int().min(0).max(100),
+    xp: z
+      .object({
+        current: z.number().int().min(0),
+        max: z.number().int().min(1),
+      })
+      .nullable()
+      .optional(),
     winStreak: z.number().int().min(0).default(0),
     lossStreak: z.number().int().min(0).default(0),
     finalRank: z.number().int().min(1).max(8).nullable().optional(),
@@ -96,6 +108,8 @@ export const LiveMatchStateSchema = z.object({
   setMechanicCounters: z.record(z.string(), z.number()).default({}),
   unlockedChampionIds: z.array(z.string()).default([]),
   recentOutcomes: z.array(z.enum(['win', 'loss'])).default([]),
+  boardConfidence: z.number().min(0).max(1).optional(),
+  needsSync: z.boolean().optional(),
   visionMeta: VisionMetaSchema.optional(),
   updatedAt: z.number().optional(),
 });

@@ -5,6 +5,10 @@ dist/
 # Python virtualenvs & caches
 .venv/
 sidecar/.venv/
+trainer/.venv/
+trainer/data/
+trainer/debug_crops/
+*.onnx
 **/__pycache__/
 *.py[cod]
 .pytest_cache/

@@ -35,13 +35,20 @@ export function CarouselOverlay({
         }}
         className="rounded-[12px] p-2.5 text-[#e5ebf3]"
       >
-        <div className="flex items-baseline gap-2 mb-2">
+        <div className="overlay-drag-handle flex items-baseline gap-2 mb-2">
           <span className="text-[#ffda65] font-black tracking-wide text-[12.5px]">
             TFTCoat · {t('ĐI CHỢ', lang)}
           </span>
           {compName && (
             <span className="text-[#cbd5e1] text-[11px] truncate flex-1">{compName}</span>
           )}
+          <button
+            onClick={() => void window.tftcoatApi?.toggleOverlayWindow('carousel', false)}
+            title={t('Ẩn', lang)}
+            className="overlay-no-drag px-1.5 py-0.5 rounded border border-[#2a3442] text-[10px] text-[#8a9bb0] hover:border-[#ef4056] hover:text-[#ef4056]"
+          >
+            ✕
+          </button>
         </div>
 
         <div className="space-y-1">

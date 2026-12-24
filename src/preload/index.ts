@@ -30,8 +30,13 @@ const api: TftCoatBridgeApi = {
   saveCustomComp: (comp) => ipcRenderer.invoke(IPC_CHANNELS.COMPS_SAVE_CUSTOM, comp),
   deleteCustomComp: (id) => ipcRenderer.invoke(IPC_CHANNELS.COMPS_DELETE_CUSTOM, { id }),
   importTeamPlannerCode: (code) => ipcRenderer.invoke(IPC_CHANNELS.COMPS_IMPORT_CODE, { code }),
+  decodeTeamPlannerCode: (code) => ipcRenderer.invoke(IPC_CHANNELS.COMPS_DECODE_CODE, { code }),
   exportTeamPlannerCode: (compId) => ipcRenderer.invoke(IPC_CHANNELS.COMPS_EXPORT_CODE, { compId }),
   evaluateFlex: (input) => ipcRenderer.invoke(IPC_CHANNELS.FLEX_EVALUATE, input),
+  solveSmeech: (input) => ipcRenderer.invoke(IPC_CHANNELS.SMEECH_SOLVE, input),
+  solveTraitFlex: (input) => ipcRenderer.invoke(IPC_CHANNELS.TRAIT_FLEX_SOLVE, input),
+  setTacticalState: (patch) => ipcRenderer.invoke(IPC_CHANNELS.TACTICAL_STATE_SET, patch),
+  pinCustomBoard: (input) => ipcRenderer.invoke(IPC_CHANNELS.COMPS_PIN_CUSTOM_BOARD, input),
 
   getBridgeStatus: () => ipcRenderer.invoke(IPC_CHANNELS.BRIDGE_STATUS),
   getLiveSnapshot: () => ipcRenderer.invoke(IPC_CHANNELS.LIVE_GET),

@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import {
   BookOpen,
   ChevronDown,
-  Compass,
   History,
   Layers,
   Settings,
@@ -65,14 +64,6 @@ export const Sidebar: React.FC = () => {
           <span>{t('Gợi ý xoay bài (Flex)', lang)}</span>
         </button>
 
-        <button
-          onClick={() => setActiveTab('early')}
-          className={`nav-item ${activeTab === 'early' ? 'active' : ''}`}
-        >
-          <Compass className="w-[18px] h-[18px] shrink-0" />
-          <span>{t('Giàn trận đầu game', lang)}</span>
-        </button>
-
         <div>
           <button
             onClick={() => {
@@ -130,9 +121,7 @@ export const Sidebar: React.FC = () => {
         <div className="text-[#7f8b9d] truncate">
           {bridgeStatus?.sidecarConnected
             ? `Sidecar (${bridgeStatus.captureBackend}) · ${bridgeStatus.avgCaptureMs.toFixed(1)}ms`
-            : isSim
-              ? 'Replay Simulator Active'
-              : 'Offline Seed & Cache Ready'}
+            : 'Offline Seed & Cache Ready'}
         </div>
       </div>
 

@@ -38,7 +38,6 @@ export const CompsPage: React.FC = () => {
   const [playstyleFilter, setPlaystyleFilter] = useState<string>('ALL');
   const [searchText, setSearchText] = useState('');
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [detailStage, setDetailStage] = useState<'early' | 'mid' | 'final'>('final');
   const [plannerInput, setPlannerInput] = useState('');
   const [showBuilder, setShowBuilder] = useState(false);
 
@@ -90,9 +89,7 @@ export const CompsPage: React.FC = () => {
     filteredComps[0] ??
     null;
 
-  const activeBoardUnits: CompUnitSlot[] = activeComp
-    ? activeComp.stages[detailStage]?.units ?? activeComp.stages.final.units
-    : [];
+  const activeBoardUnits: CompUnitSlot[] = activeComp ? activeComp.stages.final.units : [];
 
   const activeTraits = useMemo(() => {
     const counts = new Map<string, number>();
@@ -224,7 +221,7 @@ export const CompsPage: React.FC = () => {
           <input
             value={plannerInput}
             onChange={(e) => setPlannerInput(e.target.value)}
-            placeholder="02...TFTSet..."
+            placeholder="02...TFTSet19"
             className="h-[38px] px-3 rounded-[10px] bg-[#171c25] border border-[#29313e] text-xs text-[#e8edf5] w-48 outline-none focus:border-[#f1be2f]"
           />
           <button
@@ -239,6 +236,22 @@ export const CompsPage: React.FC = () => {
             className="h-[38px] px-3 rounded-[10px] bg-[#14371f] border border-[#1f6b35] hover:bg-[#184427] text-[#3ddc72] text-xs font-bold flex items-center gap-1.5"
           >
             <Download className="w-3.5 h-3.5" /> {t('Nhập mã', lang)}
+          </button>
+          <button
+            onClick={async () => {
+              const clip = await window.tftcoatApi?.readClipboard();
+              const text = clip?.text?.trim() ?? '';
+              if (!text) return;
+              setPlannerInput(text);
+              const res = await importTeamPlannerCode(text);
+              if (res.ok && res.comp) {
+                setSelectedId(res.comp.id);
+                setPlannerInput('');
+              }
+            }}
+            className="h-[38px] px-3 rounded-[10px] bg-[#171c25] border border-[#29313e] hover:border-[#3ddc72] text-[#86efac] text-xs font-bold flex items-center gap-1.5"
+          >
+            <Copy className="w-3.5 h-3.5" /> {t('Dán từ bảng tạm', lang)}
           </button>
 
           <button
@@ -326,10 +339,7 @@ export const CompsPage: React.FC = () => {
             return (
               <div
                 key={comp.id}
-                onClick={() => {
-                  setSelectedId(comp.id);
-                  setDetailStage('final');
-                }}
+                onClick={() => setSelectedId(comp.id)}
                 className={`comp-card cursor-pointer ${isSelected ? 'active' : ''}`}
               >
                 <span className={`comp-tier-rail ${railCls}`} />
@@ -478,35 +488,9 @@ export const CompsPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Stage Selector */}
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex gap-1.5">
-                  {(['early', 'mid', 'final'] as const).map((st) => {
-                    const available = st === 'final' || Boolean(activeComp.stages[st]);
-                    return (
-                      <button
-                        key={st}
-                        disabled={!available}
-                        onClick={() => setDetailStage(st)}
-                        className={`px-3 py-1 rounded-full text-xs font-extrabold border transition ${
-                          detailStage === st
-                            ? 'bg-[#f1be2f] border-[#f1be2f] text-[#11151c]'
-                            : !available
-                              ? 'border-[#202632] text-[#4b5563] cursor-not-allowed'
-                              : 'border-[#2a3442] text-[#9da8b9] hover:text-white'
-                        }`}
-                      >
-                        {st === 'early'
-                          ? t('Đầu trận', lang)
-                          : st === 'mid'
-                            ? t('Giữa trận', lang)
-                            : t('Đủ bộ', lang)}
-                      </button>
-                    );
-                  })}
-                </div>
+              <div className="flex items-center justify-end">
                 <span className="text-xs font-bold text-[#9da8b9]">
-                  Lv.{activeComp.stages[detailStage]?.targetLevel ?? activeComp.stages.final.targetLevel}
+                  Lv.{activeComp.stages.final.targetLevel}
                 </span>
               </div>
 

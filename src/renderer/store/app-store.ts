@@ -21,11 +21,13 @@ import type {
 } from '@shared/ipc/contract';
 import type { LiveSnapshotPayload } from '@shared/ipc/window-api';
 import type { FlexEvaluation } from '@strategy/flex-engine';
+import type { SetMechanicsOptions } from '@strategy/set-mechanics-engine';
+import type { SmeechUnlockInput, SmeechUnlockResult } from '@strategy/smeech-unlock-solver';
+import type { TraitFlexBoardSuggestion, TraitFlexInput } from '@strategy/trait-flex-engine';
 
 export type DesktopTabId =
   | 'comps'
   | 'flex'
-  | 'early'
   | 'library'
   | 'history'
   | 'settings';
@@ -80,14 +82,31 @@ export interface AppStoreState {
   saveCustomComp: (comp: CompTemplate) => Promise<void>;
   deleteCustomComp: (id: string) => Promise<void>;
   importTeamPlannerCode: (code: string) => Promise<{ ok: boolean; comp?: CompTemplate; error?: string }>;
+  decodeTeamPlannerCode: (code: string) => Promise<{
+    ok: boolean;
+    championIds: string[];
+    setTag?: string;
+    unknownCodes: string[];
+    error?: string;
+  }>;
   exportTeamPlannerCode: (compId: string) => Promise<string | null>;
   evaluateFlex: (input: {
     items: string[];
     championIds: string[];
+    emblems?: string[];
     augmentIds: string[];
     gold?: number;
     stage?: string;
   }) => Promise<FlexEvaluation[]>;
+  solveSmeech: (input: SmeechUnlockInput) => Promise<SmeechUnlockResult | null>;
+  solveTraitFlex: (input: TraitFlexInput) => Promise<TraitFlexBoardSuggestion[]>;
+  setTacticalState: (patch: SetMechanicsOptions) => Promise<void>;
+  pinCustomBoard: (input: {
+    name: string;
+    championIds: string[];
+    targetLevel?: number;
+    notes?: string;
+  }) => Promise<void>;
 
   controlSimulator: (action: SimulatorAction) => Promise<void>;
   triggerSidecarScan: (target?: 'all' | 'augment_cards' | 'shop' | 'item_bench' | 'armory') => Promise<void>;
@@ -401,6 +420,14 @@ export const useAppStore = create<AppStoreState>((set, get) => ({
     return res;
   },
 
+  decodeTeamPlannerCode: async (code) => {
+    const api = window.tftcoatApi;
+    if (!api) {
+      return { ok: false, championIds: [], unknownCodes: [], error: 'Bridge unavailable' };
+    }
+    return api.decodeTeamPlannerCode(code);
+  },
+
   exportTeamPlannerCode: async (compId) => {
     const api = window.tftcoatApi;
     if (!api) return null;
@@ -418,6 +445,37 @@ export const useAppStore = create<AppStoreState>((set, get) => ({
     const api = window.tftcoatApi;
     if (!api) return [];
     return api.evaluateFlex(input);
+  },
+
+  solveSmeech: async (input) => {
+    const api = window.tftcoatApi;
+    if (!api) return null;
+    return api.solveSmeech(input);
+  },
+
+  solveTraitFlex: async (input) => {
+    const api = window.tftcoatApi;
+    if (!api) return [];
+    return api.solveTraitFlex(input);
+  },
+
+  setTacticalState: async (patch) => {
+    const api = window.tftcoatApi;
+    if (!api) return;
+    await api.setTacticalState(patch);
+    const snap = await api.getLiveSnapshot();
+    set({ snapshot: snap });
+  },
+
+  pinCustomBoard: async (input) => {
+    const api = window.tftcoatApi;
+    if (!api) return;
+    const res = await api.pinCustomBoard(input);
+    const [comps, snap] = await Promise.all([api.listComps(), api.getLiveSnapshot()]);
+    set({ comps, snapshot: snap });
+    if (res.comp) {
+      get().showToast(`Đã ghim đội hình: ${res.comp.name}`, 'success');
+    }
   },
 
   controlSimulator: async (action) => {

@@ -1,11 +1,10 @@
 {
   "version": 1,
-  "template": {
-    "size": 32,
-    "inset": 4,
-    "core": 24,
-    "channels": "rgb"
-  },
+  "sourceSize": 32,
+  "inset": 4,
+  "coreSize": 24,
+  "vectorLength": 1728,
+  "generatedAt": 1797490056863,
   "items": [
     {
       "key": "TFT_Item_BFSword",
@@ -57,7 +56,7 @@
     },
     {
       "key": "TFT_Item_Spatula",
-      "name": "Siêu Xẻng",
+      "name": "Xẻng Vàng",
       "category": "component",
       "offset": 13824
     },
@@ -68,544 +67,538 @@
       "offset": 15552
     },
     {
-      "key": "TFT6_Merc_X_Fish",
-      "name": "Quà Nhỏ",
+      "key": "TFT_Item_Deathblade",
+      "name": "Kiếm Tử Thần",
       "category": "completed",
       "offset": 17280
     },
     {
-      "key": "TFT6_Merc_Bag_Spatula",
-      "name": "Quà To",
+      "key": "TFT_Item_MadredsBloodrazor",
+      "name": "Diệt Khổng Lồ",
       "category": "completed",
       "offset": 19008
     },
     {
-      "key": "TFT6_5MercChest",
-      "name": "Rương Vàng",
+      "key": "TFT_Item_HextechGunblade",
+      "name": "Kiếm Súng Hextech",
       "category": "completed",
       "offset": 20736
     },
     {
-      "key": "TFT6_Merc_Coin_Bag",
-      "name": "Quà Nhỏ",
+      "key": "TFT_Item_SpearOfShojin",
+      "name": "Ngọn Giáo Shojin",
       "category": "completed",
       "offset": 22464
     },
     {
-      "key": "TFT6_5MercBook",
-      "name": "Sách Vàng",
+      "key": "TFT_Item_GuardianAngel",
+      "name": "Áo Choàng Bóng Tối",
       "category": "completed",
       "offset": 24192
     },
     {
-      "key": "TFT6_Merc_Soldier_Ship",
-      "name": "Quà To",
+      "key": "TFT_Item_Bloodthirster",
+      "name": "Huyết Kiếm",
       "category": "completed",
       "offset": 25920
     },
     {
-      "key": "TFT6_5MercSword",
-      "name": "Kiếm Vàng",
+      "key": "TFT_Item_SteraksGage",
+      "name": "Móng Vuốt Sterak",
       "category": "completed",
       "offset": 27648
-    },
-    {
-      "key": "TFT6_Merc_Fish_Bag",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 29376
-    },
-    {
-      "key": "TFT6_Merc_Book_Spatula",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 31104
-    },
-    {
-      "key": "TFT6_Merc_X_Spatula",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 32832
-    },
-    {
-      "key": "TFT6_Merc_X_Book",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 34560
-    },
-    {
-      "key": "TFT6_Merc_Soldier_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 36288
-    },
-    {
-      "key": "TFT6_Merc_X_Soldier",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 38016
-    },
-    {
-      "key": "TFT6_Merc_Chest_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 39744
-    },
-    {
-      "key": "TFT6_Merc_Coin_Shell",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 41472
-    },
-    {
-      "key": "TFT6_5MercBag",
-      "name": "Túi Vàng",
-      "category": "completed",
-      "offset": 43200
-    },
-    {
-      "key": "TFT6_5MercSoldier",
-      "name": "Lính Vàng",
-      "category": "completed",
-      "offset": 44928
-    },
-    {
-      "key": "TFT6_Merc_Sword_Sword",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 46656
-    },
-    {
-      "key": "TFT6_Merc_Ship_Ship",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 48384
-    },
-    {
-      "key": "TFT6_Merc_Book_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 50112
-    },
-    {
-      "key": "TFT6_Merc_Shell_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 51840
-    },
-    {
-      "key": "TFT6_Merc_Coin_Coin",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 53568
-    },
-    {
-      "key": "TFT6_Merc_Fish_Ship",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 55296
-    },
-    {
-      "key": "TFT6_Merc_Chest_Soldier",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 57024
-    },
-    {
-      "key": "TFT6_Merc_Coin_Ship",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 58752
-    },
-    {
-      "key": "TFT6_Merc_Shell_Spatula",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 60480
-    },
-    {
-      "key": "TFT6_Merc_Ship_Spatula",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 62208
-    },
-    {
-      "key": "TFT6_Merc_Fish_Fish",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 63936
-    },
-    {
-      "key": "TFT6_5MercShip",
-      "name": "Tàu Vàng",
-      "category": "completed",
-      "offset": 65664
-    },
-    {
-      "key": "TFT6_Merc_Fish_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 67392
-    },
-    {
-      "key": "TFT6_Merc_Sword_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 69120
-    },
-    {
-      "key": "TFT6_Merc_X_Ship",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 70848
-    },
-    {
-      "key": "TFT6_Merc_Soldier_Spatula",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 72576
-    },
-    {
-      "key": "TFT6_Merc_X_Shell",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 74304
-    },
-    {
-      "key": "TFT6_Merc_X_X",
-      "name": "Hơi Đen",
-      "category": "completed",
-      "offset": 76032
-    },
-    {
-      "key": "TFT6_Merc_Coin_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 77760
-    },
-    {
-      "key": "TFT6_Merc_Fish_Soldier",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 79488
-    },
-    {
-      "key": "TFT6_Merc_Coin_Spatula",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 81216
-    },
-    {
-      "key": "TFT6_Merc_X_Kraken",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 82944
-    },
-    {
-      "key": "TFT6_Merc_Kraken_Kraken",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 84672
-    },
-    {
-      "key": "TFT6_Merc_Bag_Ship",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 86400
-    },
-    {
-      "key": "TFT6_5MercMonster",
-      "name": "Xu Vàng",
-      "category": "completed",
-      "offset": 88128
-    },
-    {
-      "key": "TFT6_Merc_Coin_Chest",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 89856
-    },
-    {
-      "key": "TFT6_Merc_Fish_Sword",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 91584
-    },
-    {
-      "key": "TFT6_Merc_Fish_Coin",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 93312
-    },
-    {
-      "key": "TFT6_Merc_Book_Book",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 95040
-    },
-    {
-      "key": "TFT6_Merc_Fish_Book",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 96768
-    },
-    {
-      "key": "TFT6_Merc_Bag_Kraken",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 98496
-    },
-    {
-      "key": "TFT6_Merc_X_Chest",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 100224
-    },
-    {
-      "key": "TFT6_Merc_Sword_Ship",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 101952
-    },
-    {
-      "key": "TFT6_Merc_X_Coin",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 103680
-    },
-    {
-      "key": "TFT6_Merc_Chest_Sword",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 105408
-    },
-    {
-      "key": "TFT6_Merc_Bag_Bag",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 107136
-    },
-    {
-      "key": "TFT6_Merc_Sword_Spatula",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 108864
-    },
-    {
-      "key": "TFT6_Merc_Chest_Spatula",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 110592
-    },
-    {
-      "key": "TFT6_Merc_Spatula_Spatula",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 112320
-    },
-    {
-      "key": "TFT6_Merc_Fish_Spatula",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 114048
-    },
-    {
-      "key": "TFT6_Merc_Coin_Sword",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 115776
-    },
-    {
-      "key": "TFT6_Merc_Fish_Shell",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 117504
-    },
-    {
-      "key": "TFT6_Merc_X_Sword",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 119232
-    },
-    {
-      "key": "TFT6_Merc_Fish_Chest",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 120960
-    },
-    {
-      "key": "TFT6_Merc_X_Bag",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 122688
-    },
-    {
-      "key": "TFT6_Merc_Soldier_Soldier",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 124416
-    },
-    {
-      "key": "TFT6_Merc_Chest_Chest",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 126144
-    },
-    {
-      "key": "TFT6_Merc_Kraken_Spatula",
-      "name": "ĐỘC ĐẮC!",
-      "category": "completed",
-      "offset": 127872
-    },
-    {
-      "key": "TFT6_Merc_Sword_Soldier",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 129600
-    },
-    {
-      "key": "TFT6_Merc_Chest_Ship",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 131328
-    },
-    {
-      "key": "TFT6_Merc_Coin_Book",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 133056
-    },
-    {
-      "key": "TFT6_Merc_Bag_Soldier",
-      "name": "Quà To",
-      "category": "completed",
-      "offset": 134784
-    },
-    {
-      "key": "TFT6_5MercSpatula",
-      "name": "Xẻng Vàng",
-      "category": "completed",
-      "offset": 136512
-    },
-    {
-      "key": "TFT6_Merc_Coin_Soldier",
-      "name": "Quà Nhỏ",
-      "category": "completed",
-      "offset": 138240
-    },
-    {
-      "key": "TFT6_5MercShield",
-      "name": "Sò Vàng",
-      "category": "completed",
-      "offset": 139968
-    },
-    {
-      "key": "TFT_Item_RabadonsDeathcap",
-      "name": "Mũ Phù Thủy Rabadon",
-      "category": "completed",
-      "offset": 141696
-    },
-    {
-      "key": "TFT15_Item_EdgelordEmblemItem",
-      "name": "Ấn Thánh Ra Vẻ",
-      "category": "completed",
-      "offset": 143424
-    },
-    {
-      "key": "TFT15_Item_SpellslingerEmblemItem",
-      "name": "Ấn Phù Thủy",
-      "category": "completed",
-      "offset": 145152
-    },
-    {
-      "key": "TFT15_Item_BastionEmblemItem",
-      "name": "Ấn Can Trường",
-      "category": "completed",
-      "offset": 146880
-    },
-    {
-      "key": "TFT15_Item_ProdigyEmblemItem",
-      "name": "Ấn Phi Thường",
-      "category": "completed",
-      "offset": 148608
-    },
-    {
-      "key": "TFT15_Item_BattleAcademiaEmblemItem",
-      "name": "Ấn Học Viện",
-      "category": "completed",
-      "offset": 150336
-    },
-    {
-      "key": "TFT15_Item_HeavyweightEmblemItem",
-      "name": "Ấn Hạng Nặng",
-      "category": "completed",
-      "offset": 152064
-    },
-    {
-      "key": "TFT15_Item_JuggernautEmblemItem",
-      "name": "Ấn Dũng Sĩ",
-      "category": "completed",
-      "offset": 153792
-    },
-    {
-      "key": "TFT15_Item_CrystalRoseEmblemItem",
-      "name": "Ấn Pha Lê",
-      "category": "completed",
-      "offset": 155520
-    },
-    {
-      "key": "TFT15_Item_ChallengerEmblemItem",
-      "name": "Ấn Song Đấu",
-      "category": "completed",
-      "offset": 157248
-    },
-    {
-      "key": "TFT15_Item_DestroyerEmblemItem",
-      "name": "Ấn Đao Phủ",
-      "category": "completed",
-      "offset": 158976
-    },
-    {
-      "key": "TFT15_Item_SoulFighterEmblemItem",
-      "name": "Ấn Tinh Võ Sư",
-      "category": "completed",
-      "offset": 160704
-    },
-    {
-      "key": "TFT15_Item_SupremeCellsEmblemItem",
-      "name": "Ấn Hội Tối Thượng",
-      "category": "completed",
-      "offset": 162432
-    },
-    {
-      "key": "TFT15_Item_EmpyreanEmblemItem",
-      "name": "Ấn Bóng Ma",
-      "category": "completed",
-      "offset": 164160
-    },
-    {
-      "key": "TFT15_Item_ShotcallerEmblemItem",
-      "name": "Ấn Quân Sư",
-      "category": "completed",
-      "offset": 165888
-    },
-    {
-      "key": "TFT15_Item_RingKingsEmblemItem",
-      "name": "Ấn Đô Vật",
-      "category": "completed",
-      "offset": 167616
-    },
-    {
-      "key": "TFT15_Item_StarGuardianEmblemItem",
-      "name": "Ấn Vệ Binh Tinh Tú",
-      "category": "completed",
-      "offset": 169344
     },
     {
       "key": "TFT_Item_InfinityEdge",
       "name": "Vô Cực Kiếm",
       "category": "completed",
-      "offset": 171072
+      "offset": 29376
+    },
+    {
+      "key": "TFT_Item_RapidFireCannon",
+      "name": "Bùa Đỏ",
+      "category": "completed",
+      "offset": 31104
+    },
+    {
+      "key": "TFT_Item_GuinsoosRageblade",
+      "name": "Cuồng Đao Guinsoo",
+      "category": "completed",
+      "offset": 32832
+    },
+    {
+      "key": "TFT_Item_StatikkShiv",
+      "name": "Trượng Hư Vô",
+      "category": "completed",
+      "offset": 34560
+    },
+    {
+      "key": "TFT_Item_TitansResolve",
+      "name": "Quyền Năng Khổng Lồ",
+      "category": "completed",
+      "offset": 36288
+    },
+    {
+      "key": "TFT_Item_RunaansHurricane",
+      "name": "Thịnh Nộ Thủy Quái",
+      "category": "completed",
+      "offset": 38016
+    },
+    {
+      "key": "TFT_Item_Leviathan",
+      "name": "Nanh Nashor",
+      "category": "completed",
+      "offset": 39744
+    },
+    {
+      "key": "TFT_Item_LastWhisper",
+      "name": "Cung Xanh",
+      "category": "completed",
+      "offset": 41472
+    },
+    {
+      "key": "TFT_Item_RabadonsDeathcap",
+      "name": "Mũ Phù Thủy Rabadon",
+      "category": "completed",
+      "offset": 43200
+    },
+    {
+      "key": "TFT_Item_ArchangelsStaff",
+      "name": "Quyền Trượng Thiên Thần",
+      "category": "completed",
+      "offset": 44928
+    },
+    {
+      "key": "TFT_Item_Crownguard",
+      "name": "Vương Miện Hoàng Gia",
+      "category": "completed",
+      "offset": 46656
+    },
+    {
+      "key": "TFT_Item_IonicSpark",
+      "name": "Nỏ Sét",
+      "category": "completed",
+      "offset": 48384
+    },
+    {
+      "key": "TFT_Item_Morellonomicon",
+      "name": "Quỷ Thư Morello",
+      "category": "completed",
+      "offset": 50112
+    },
+    {
+      "key": "TFT_Item_JeweledGauntlet",
+      "name": "Găng Bảo Thạch",
+      "category": "completed",
+      "offset": 51840
+    },
+    {
+      "key": "TFT_Item_BlueBuff",
+      "name": "Bùa Xanh",
+      "category": "completed",
+      "offset": 53568
+    },
+    {
+      "key": "TFT_Item_FrozenHeart",
+      "name": "Lời Thề Hộ Vệ",
+      "category": "completed",
+      "offset": 55296
+    },
+    {
+      "key": "TFT_Item_AdaptiveHelm",
+      "name": "Mũ Thích Nghi",
+      "category": "completed",
+      "offset": 57024
+    },
+    {
+      "key": "TFT_Item_Redemption",
+      "name": "Giáp Tâm Linh",
+      "category": "completed",
+      "offset": 58752
+    },
+    {
+      "key": "TFT_Item_UnstableConcoction",
+      "name": "Bàn Tay Công Lý",
+      "category": "completed",
+      "offset": 60480
+    },
+    {
+      "key": "TFT_Item_BrambleVest",
+      "name": "Áo Choàng Gai",
+      "category": "completed",
+      "offset": 62208
+    },
+    {
+      "key": "TFT_Item_GargoyleStoneplate",
+      "name": "Thú Tượng Thạch Giáp",
+      "category": "completed",
+      "offset": 63936
+    },
+    {
+      "key": "TFT_Item_RedBuff",
+      "name": "Bùa Đỏ",
+      "category": "completed",
+      "offset": 65664
+    },
+    {
+      "key": "TFT_Item_NightHarvester",
+      "name": "Trái Tim Kiên Định",
+      "category": "completed",
+      "offset": 67392
+    },
+    {
+      "key": "TFT_Item_DragonsClaw",
+      "name": "Vuốt Rồng",
+      "category": "completed",
+      "offset": 69120
+    },
+    {
+      "key": "TFT_Item_SpectralGauntlet",
+      "name": "Giáp Vai Nguyệt Thần",
+      "category": "completed",
+      "offset": 70848
+    },
+    {
+      "key": "TFT_Item_Quicksilver",
+      "name": "Áo Choàng Thủy Ngân",
+      "category": "completed",
+      "offset": 72576
+    },
+    {
+      "key": "TFT_Item_WarmogsArmor",
+      "name": "Giáp Máu Warmog",
+      "category": "completed",
+      "offset": 74304
+    },
+    {
+      "key": "TFT_Item_PowerGauntlet",
+      "name": "Chùy Đoản Côn",
+      "category": "completed",
+      "offset": 76032
+    },
+    {
+      "key": "TFT_Item_ThiefsGloves",
+      "name": "Găng Đạo Tặc",
+      "category": "completed",
+      "offset": 77760
+    },
+    {
+      "key": "DA_Arcanist19_Emblem",
+      "name": "Ấn Pháp Sư",
+      "category": "emblem",
+      "offset": 79488
+    },
+    {
+      "key": "DA_Artifact_AegisOfDawn",
+      "name": "Khiên Hừng Đông",
+      "category": "artifact",
+      "offset": 81216
+    },
+    {
+      "key": "DA_Artifact_AegisOfDusk",
+      "name": "Khiên Hoàng Hôn",
+      "category": "artifact",
+      "offset": 82944
+    },
+    {
+      "key": "DA_Artifact_BlightingJewel",
+      "name": "Đá Hắc Hóa",
+      "category": "artifact",
+      "offset": 84672
+    },
+    {
+      "key": "DA_Artifact_CappaJuice",
+      "name": "Nước Cappa",
+      "category": "artifact",
+      "offset": 86400
+    },
+    {
+      "key": "DA_Artifact_Dawncore",
+      "name": "Lõi Bình Minh",
+      "category": "artifact",
+      "offset": 88128
+    },
+    {
+      "key": "DA_Artifact_DeathsDefiance",
+      "name": "Vũ Khúc Tử Thần",
+      "category": "artifact",
+      "offset": 89856
+    },
+    {
+      "key": "DA_Artifact_EternalPact",
+      "name": "Khế Ước Vĩnh Hằng",
+      "category": "artifact",
+      "offset": 91584
+    },
+    {
+      "key": "DA_Artifact_Fishbones",
+      "name": "Pháo Xương Cá",
+      "category": "artifact",
+      "offset": 93312
+    },
+    {
+      "key": "DA_Artifact_ForbiddenIdol",
+      "name": "Dị Vật Tai Ương",
+      "category": "artifact",
+      "offset": 95040
+    },
+    {
+      "key": "DA_Artifact_GamblersBlade",
+      "name": "Kiếm Của Tay Bạc",
+      "category": "artifact",
+      "offset": 96768
+    },
+    {
+      "key": "DA_Artifact_GoldCollector",
+      "name": "Đại Bác Hải Tặc",
+      "category": "artifact",
+      "offset": 98496
+    },
+    {
+      "key": "DA_Artifact_HellfireHatchet",
+      "name": "Rìu Hỏa Ngục",
+      "category": "artifact",
+      "offset": 100224
+    },
+    {
+      "key": "DA_Artifact_HorizonFocus",
+      "name": "Kính Nhắm Ma Pháp",
+      "category": "artifact",
+      "offset": 101952
+    },
+    {
+      "key": "DA_Artifact_Hullcrusher",
+      "name": "Thần Búa Tiến Công",
+      "category": "artifact",
+      "offset": 103680
+    },
+    {
+      "key": "DA_Artifact_InfinityForce",
+      "name": "Tam Luyện Kiếm",
+      "category": "artifact",
+      "offset": 105408
+    },
+    {
+      "key": "DA_Artifact_LichBane",
+      "name": "Kiếm Tai Ương",
+      "category": "artifact",
+      "offset": 107136
+    },
+    {
+      "key": "DA_Artifact_LightshieldCrest",
+      "name": "Huy Hiệu Thánh Khiên",
+      "category": "artifact",
+      "offset": 108864
+    },
+    {
+      "key": "DA_Artifact_LudensTempest",
+      "name": "Bão Tố Luden",
+      "category": "artifact",
+      "offset": 110592
+    },
+    {
+      "key": "DA_Artifact_Manazane",
+      "name": "Thánh Kiếm Manazane",
+      "category": "artifact",
+      "offset": 112320
+    },
+    {
+      "key": "DA_Artifact_Mittens",
+      "name": "Găng Đấu Sĩ",
+      "category": "artifact",
+      "offset": 114048
+    },
+    {
+      "key": "DA_Artifact_MogulsMail",
+      "name": "Giáp Đại Hãn",
+      "category": "artifact",
+      "offset": 115776
+    },
+    {
+      "key": "DA_Artifact_NavoriFlickerblade",
+      "name": "Đao Chớp",
+      "category": "artifact",
+      "offset": 117504
+    },
+    {
+      "key": "DA_Artifact_RapidFireCannon",
+      "name": "Đại Bác Liên Thanh",
+      "category": "artifact",
+      "offset": 119232
+    },
+    {
+      "key": "DA_Artifact_SeekersArmguard",
+      "name": "Giáp Tay Seeker",
+      "category": "artifact",
+      "offset": 120960
+    },
+    {
+      "key": "DA_Artifact_SilvermereDawn",
+      "name": "Chùy Bạch Ngân",
+      "category": "artifact",
+      "offset": 122688
+    },
+    {
+      "key": "DA_Artifact_StatikkShiv",
+      "name": "Dao Điện Statikk",
+      "category": "artifact",
+      "offset": 124416
+    },
+    {
+      "key": "DA_Artifact_TheIndomitable",
+      "name": "Bất Khuất",
+      "category": "artifact",
+      "offset": 126144
+    },
+    {
+      "key": "DA_Artifact_TitanicHydra",
+      "name": "Rìu Đại Mãng Xà",
+      "category": "artifact",
+      "offset": 127872
+    },
+    {
+      "key": "DA_Artifact_VoidGauntlet",
+      "name": "Găng Hư Không",
+      "category": "artifact",
+      "offset": 129600
+    },
+    {
+      "key": "DA_Artifact_WitsEnd",
+      "name": "Đao Tím",
+      "category": "artifact",
+      "offset": 131328
+    },
+    {
+      "key": "DA_Artifact_ZhonyasParadox",
+      "name": "Lưỡng Cực Zhonya",
+      "category": "artifact",
+      "offset": 133056
+    },
+    {
+      "key": "DA_Bodyguard19_Emblem",
+      "name": "Ấn Vệ Sĩ",
+      "category": "emblem",
+      "offset": 134784
+    },
+    {
+      "key": "DA_Choreographer19_Emblem",
+      "name": "Ấn Biên Đạo",
+      "category": "emblem",
+      "offset": 136512
+    },
+    {
+      "key": "DA_DemonVision19_Emblem",
+      "name": "Ấn Rock",
+      "category": "emblem",
+      "offset": 138240
+    },
+    {
+      "key": "DA_Frontman19_Emblem",
+      "name": "Ấn Hát Chính",
+      "category": "emblem",
+      "offset": 139968
+    },
+    {
+      "key": "DA_Heartsteel19_Emblem",
+      "name": "Ấn Heartsteel",
+      "category": "emblem",
+      "offset": 141696
+    },
+    {
+      "key": "DA_Hitmaker19_Emblem",
+      "name": "Ấn Hitmaker",
+      "category": "emblem",
+      "offset": 143424
+    },
+    {
+      "key": "DA_IllBeats19_Emblem",
+      "name": "Ấn IllBeats",
+      "category": "emblem",
+      "offset": 145152
+    },
+    {
+      "key": "DA_IonicSpark19_Emblem",
+      "name": "Ấn Ionic Spark",
+      "category": "emblem",
+      "offset": 146880
+    },
+    {
+      "key": "DA_Jazz19_Emblem",
+      "name": "Ấn Jazz",
+      "category": "emblem",
+      "offset": 148608
+    },
+    {
+      "key": "DA_Juggernaut19_Emblem",
+      "name": "Ấn Dũng Sĩ",
+      "category": "emblem",
+      "offset": 150336
+    },
+    {
+      "key": "DA_KDA19_Emblem",
+      "name": "Ấn K/DA",
+      "category": "emblem",
+      "offset": 152064
+    },
+    {
+      "key": "DA_Mosher19_Emblem",
+      "name": "Ấn Đồ Tể",
+      "category": "emblem",
+      "offset": 153792
+    },
+    {
+      "key": "DA_Oceansong19_Emblem",
+      "name": "Ấn Beach Pop",
+      "category": "emblem",
+      "offset": 155520
+    },
+    {
+      "key": "DA_Pentakill19_Emblem",
+      "name": "Ấn Pentakill",
+      "category": "emblem",
+      "offset": 157248
+    },
+    {
+      "key": "DA_Renegade19_Emblem",
+      "name": "Ấn Ngoại Đạo",
+      "category": "emblem",
+      "offset": 158976
+    },
+    {
+      "key": "DA_Swiftstriker19_Emblem",
+      "name": "Ấn Tốc Kích",
+      "category": "emblem",
+      "offset": 160704
+    },
+    {
+      "key": "DA_TacticiansCape",
+      "name": "Áo Choàng Chiến Thuật",
+      "category": "emblem",
+      "offset": 162432
+    },
+    {
+      "key": "DA_TacticiansShield",
+      "name": "Lá Chắn Chiến Thuật",
+      "category": "emblem",
+      "offset": 164160
+    },
+    {
+      "key": "DA_TrueDamage19_Emblem",
+      "name": "Ấn True Damage",
+      "category": "emblem",
+      "offset": 165888
+    },
+    {
+      "key": "DA_Virtuosos19_Emblem",
+      "name": "Ấn Cổ Điển",
+      "category": "emblem",
+      "offset": 167616
+    },
+    {
+      "key": "TFT_Emblem_CHANGEME",
+      "name": "Ấn Phi Thường",
+      "category": "emblem",
+      "offset": 169344
     }
   ]
 }

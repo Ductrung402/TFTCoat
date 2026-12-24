@@ -101,6 +101,29 @@ describe('Module M4 strategy-engine (Pure TS)', () => {
     expect(selectCompStageTab('2-1', 4, catalog.comps[0])).toBe('early');
     expect(strat.setMechanics.collabBoard.length).toBeGreaterThanOrEqual(4);
     expect(evaluateFlexPivot(SAMPLE_MATCH_TIMELINE_FRAMES[4].state, catalog.comps[0], catalog).eligibleByStage).toBe(true);
+
+    // Augment offer includes rarity & fallback/real stats
+    const augStrat = evaluateAllStrategies(SAMPLE_MATCH_TIMELINE_FRAMES[1].state, catalog.comps[0], catalog, cfg);
+    expect(augStrat.augmentOffers.length).toBe(3);
+    expect(augStrat.augmentOffers[0].stats.avgPlacement).toBeGreaterThan(0);
+    expect(augStrat.augmentOffers[0].stats.top4Rate).toBeGreaterThan(0);
+
+    // Team balance falls back cleanly to ownedUnits and pinnedComp when board has < 3 units
+    const emptyBoard = structuredClone(frame26);
+    emptyBoard.board = [];
+    emptyBoard.ownedUnits = {};
+    const byPinned = evaluateTeamBalance(emptyBoard, catalog, catalog.comps[0]);
+    expect(byPinned.ready).toBe(true);
+    expect(byPinned.message).toContain('theo bài ghim');
+
+    emptyBoard.ownedUnits = {
+      TFT_Unit_Lillia: { count: 3, stars: 2, source: 'shop_tracker' },
+      TFT_Unit_Kennen: { count: 1, stars: 1, source: 'shop_tracker' },
+      TFT_Unit_Ahri: { count: 1, stars: 1, source: 'shop_tracker' },
+    };
+    const byOwned = evaluateTeamBalance(emptyBoard, catalog, catalog.comps[0]);
+    expect(byOwned.ready).toBe(true);
+    expect(byOwned.unitCount).toBe(3);
   });
 
   it('keeps strategy-engine 100% pure TypeScript with no Electron/React/DOM imports', () => {

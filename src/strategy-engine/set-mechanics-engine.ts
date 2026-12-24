@@ -1,5 +1,21 @@
 import type { StaticCatalog } from '@core/catalog/static-catalog';
-import type { Champion, LiveMatchState } from '@core/schemas';
+import type { Champion, CompTemplate, LiveMatchState } from '@core/schemas';
+import {
+  solveSmeechUnlock,
+  type SmeechSolveMode,
+  type SmeechUnlockResult,
+} from './smeech-unlock-solver';
+import {
+  solveTraitFlexBoard,
+  type TraitFlexBoardSuggestion,
+} from './trait-flex-engine';
+
+export interface SetMechanicsOptions {
+  smeechMode?: SmeechSolveMode;
+  smeechTargetActive?: boolean;
+  collabRoster?: string[];
+  collabTargetLevel?: 7 | 8 | 9;
+}
 
 export interface SetMechanicsStatus {
   unlockProgress: Array<{
@@ -8,6 +24,12 @@ export interface SetMechanicsStatus {
     unlocked: boolean;
     ruleText: string;
   }>;
+  smeechUnlock: SmeechUnlockResult;
+  smeechTargetActive: boolean;
+  smeechMode: SmeechSolveMode;
+  collabRoster: string[];
+  collabTargetLevel: 7 | 8 | 9;
+  collabSuggestions: TraitFlexBoardSuggestion[];
   rewardTrack: {
     name: string;
     points: number;
@@ -29,34 +51,99 @@ export interface SetMechanicsStatus {
 }
 
 export function buildCollabCompForLevel(level: number, catalog: StaticCatalog): Champion[] {
-  const cap = Math.max(4, Math.min(9, level));
-  const pool = [...catalog.champions].sort((a, b) => b.cost - a.cost);
-  const picked: Champion[] = [];
-  const activeTraits = new Set<string>();
-
-  for (const cand of pool) {
-    if (picked.length >= cap) break;
-    if (picked.some((p) => p.id === cand.id)) continue;
-    const isCollab = cand.traits.some((t) => /collab/i.test(t));
-    const newTraitCount = cand.traits.filter((t) => !activeTraits.has(t)).length;
-    if (isCollab || newTraitCount > 0 || picked.length < 3) {
-      picked.push(cand);
-      for (const t of cand.traits) activeTraits.add(t);
-    }
+  const targetLvl: 7 | 8 | 9 = level >= 9 ? 9 : level >= 8 ? 8 : 7;
+  const suggestions = solveTraitFlexBoard({ targetLevel: targetLvl, coreUnits: [] }, catalog);
+  if (suggestions[0]?.championIds.length) {
+    return suggestions[0].championIds
+      .map((id) => catalog.resolveChampion(id))
+      .filter((c): c is Champion => c !== null);
   }
-  return picked;
+  const cap = Math.max(4, Math.min(9, level));
+  return [...catalog.champions].sort((a, b) => b.cost - a.cost).slice(0, cap);
 }
 
-export function evaluateSetMechanics(state: LiveMatchState, catalog: StaticCatalog): SetMechanicsStatus {
+export function evaluateSetMechanics(
+  state: LiveMatchState,
+  catalog: StaticCatalog,
+  pinnedComp: CompTemplate | null = null,
+  opts: SetMechanicsOptions = {},
+): SetMechanicsStatus {
   const unlockedSet = new Set(state.unlockedChampionIds);
+  const ownedIds = Array.from(
+    new Set([
+      ...state.board.map((u) => u.championId),
+      ...state.bench.map((u) => u.championId),
+      ...Object.keys(state.ownedUnits ?? {}),
+    ]),
+  );
+  const emblemIds: string[] = [];
+  for (const entry of state.itemBench) {
+    if (catalog.resolveItem(entry.itemId)?.category === 'emblem') {
+      for (let k = 0; k < entry.count; k += 1) emblemIds.push(entry.itemId);
+    }
+  }
+  for (const unit of [...state.board, ...state.bench]) {
+    for (const itemId of unit.items) {
+      if (catalog.resolveItem(itemId)?.category === 'emblem') emblemIds.push(itemId);
+    }
+  }
+
+  const smeechMode: SmeechSolveMode = opts.smeechMode ?? 'optimal_swap';
+  const smeechTargetActive = Boolean(opts.smeechTargetActive);
+  const collabRoster = opts.collabRoster ?? [];
+  const defaultLevel: 7 | 8 | 9 =
+    state.player.level >= 9 ? 9 : state.player.level >= 8 ? 8 : 7;
+  const collabTargetLevel: 7 | 8 | 9 = opts.collabTargetLevel ?? defaultLevel;
+
+  const coreSeedIds =
+    state.board.length > 0
+      ? state.board.map((u) => u.championId)
+      : ownedIds.length > 0
+        ? ownedIds
+        : (pinnedComp?.stages.final.units.map((u) => u.championId) ?? []);
+
+  const smeechUnlock = solveSmeechUnlock(
+    {
+      boardUnits: coreSeedIds,
+      emblems: emblemIds,
+      ownedUnits: ownedIds,
+      unlockedChampionIds: state.unlockedChampionIds,
+      collabRoster,
+      maxSlots: state.player.level >= 10 ? 10 : 9,
+      targetTraits: 9,
+      mode: smeechMode,
+    },
+    catalog,
+  );
+
+  const collabSuggestions = solveTraitFlexBoard(
+    {
+      targetLevel: collabTargetLevel,
+      coreUnits:
+        collabRoster.length > 0
+          ? collabRoster.slice(0, Math.min(3, collabRoster.length))
+          : coreSeedIds.slice(0, 3),
+      emblems: emblemIds,
+      collabRoster,
+      unlockedChampionIds: state.unlockedChampionIds,
+    },
+    catalog,
+  );
+
   const unlockProgress = catalog.champions
     .filter((c) => c.unlockRule !== null)
-    .map((c) => ({
-      championId: c.id,
-      championName: c.name.vi,
-      unlocked: unlockedSet.has(c.id),
-      ruleText: c.unlockRule?.description.vi ?? '',
-    }));
+    .map((c) => {
+      const baseText = c.unlockRule?.description.vi ?? '';
+      const isSmeech = /smeech/i.test(`${c.id} ${c.name.en}`);
+      return {
+        championId: c.id,
+        championName: c.name.vi,
+        unlocked: unlockedSet.has(c.id),
+        ruleText: isSmeech
+          ? `${baseText} (${smeechUnlock.currentActiveNonUnique}/${smeechUnlock.targetTraits} hệ)`
+          : baseText,
+      };
+    });
 
   const blingPoints = state.setMechanicCounters.bling ?? 0;
   const tiers = catalog.setMechanics.rewardTiers;
@@ -81,8 +168,11 @@ export function evaluateSetMechanics(state: LiveMatchState, catalog: StaticCatal
     else if (nextHype === null) nextHype = th;
   }
 
-  const targetCollabLevel = state.player.level >= 9 ? 9 : state.player.level >= 8 ? 8 : 7;
-  const collabBoard = buildCollabCompForLevel(targetCollabLevel, catalog).map((c) => ({
+  const primaryCollabUnits =
+    collabSuggestions[0]?.championIds
+      .map((id) => catalog.resolveChampion(id))
+      .filter((c): c is Champion => c !== null) ?? [];
+  const collabBoard = primaryCollabUnits.map((c) => ({
     championId: c.id,
     name: c.name.vi,
     cost: c.cost,
@@ -91,6 +181,12 @@ export function evaluateSetMechanics(state: LiveMatchState, catalog: StaticCatal
 
   return {
     unlockProgress,
+    smeechUnlock,
+    smeechTargetActive,
+    smeechMode,
+    collabRoster,
+    collabTargetLevel,
+    collabSuggestions,
     rewardTrack: {
       name: catalog.setMechanics.rewardTrackName,
       points: blingPoints,

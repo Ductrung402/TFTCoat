@@ -7,7 +7,12 @@ export interface SidecarSpawnOptions {
   pythonPath?: string;
   scriptPath?: string;
   modelsDir: string;
+  catalogPath?: string;
+  metaSnapshotPath?: string;
+  templatesDir?: string;
   configPath?: string;
+  clientLanguage?: 'vi' | 'en';
+  enableOcrFallback?: boolean;
   mockMode?: boolean;
   onListening?: (port: number, token: string) => void;
   onExit?: (code: number | null) => void;
@@ -69,8 +74,23 @@ export class SidecarProcessManager {
       '--parent-pid',
       String(process.pid),
     ];
+    if (opts.catalogPath) {
+      args.push('--catalog-path', opts.catalogPath);
+    }
+    if (opts.metaSnapshotPath) {
+      args.push('--meta-snapshot-path', opts.metaSnapshotPath);
+    }
+    if (opts.templatesDir) {
+      args.push('--templates-dir', opts.templatesDir);
+    }
     if (opts.configPath) {
       args.push('--config', opts.configPath);
+    }
+    if (opts.clientLanguage) {
+      args.push('--client-lang', opts.clientLanguage);
+    }
+    if (opts.enableOcrFallback) {
+      args.push('--enable-ocr-fallback');
     }
     if (opts.mockMode) {
       args.push('--mock');

@@ -16,7 +16,8 @@
       },
       "cost": 4,
       "traits": [
-        "Pháp Sư"
+        "K/DA",
+        "Biên Đạo"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -38,7 +39,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "3e9"
     },
     {
       "id": "DA_Akali_TrueDamage19",
@@ -55,9 +57,8 @@
       },
       "cost": 5,
       "traits": [
-        "Freestyle",
         "True Damage",
-        "K/DA"
+        "Freestyle"
       ],
       "role": "Assassin",
       "damageType": "physical",
@@ -86,7 +87,8 @@
         "requiredTrait": "TrueDamage",
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "3ea"
     },
     {
       "id": "DA_AkaliKDA19",
@@ -104,7 +106,7 @@
       "cost": 5,
       "traits": [
         "K/DA",
-        "True Damage"
+        "Vệ Sĩ"
       ],
       "role": "Assassin",
       "damageType": "physical",
@@ -133,7 +135,8 @@
         "requiredTrait": "KDA",
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "3ec"
     },
     {
       "id": "DA_Alistar19",
@@ -149,8 +152,7 @@
       },
       "cost": 4,
       "traits": [
-        "Đồng Quê",
-        "Vệ Sĩ"
+        "Đồng Quê"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -179,7 +181,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "3ed"
     },
     {
       "id": "DA_Alune19",
@@ -196,6 +199,7 @@
       "cost": 4,
       "traits": [
         "Heartsteel",
+        "Quản Lý",
         "Phi Thường"
       ],
       "role": "Caster",
@@ -226,7 +230,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "3ee"
     },
     {
       "id": "DA_Amumu19",
@@ -242,8 +247,7 @@
       },
       "cost": 3,
       "traits": [
-        "Emo",
-        "Vệ Sĩ"
+        "Emo"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -265,7 +269,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3ef"
     },
     {
       "id": "DA_Annie19",
@@ -281,7 +286,9 @@
       },
       "cost": 2,
       "traits": [
-        "Pháp Sư"
+        "Ionic Spark",
+        "Pháp Sư",
+        "Dũng Sĩ"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -303,7 +310,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3f0"
     },
     {
       "id": "DA_Aphelios19",
@@ -319,7 +327,7 @@
       },
       "cost": 5,
       "traits": [
-        "Xạ Thuật Sư"
+        "Heartsteel"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -347,7 +355,8 @@
         },
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "3f1"
     },
     {
       "id": "DA_Ashe19",
@@ -364,7 +373,7 @@
       "cost": 2,
       "traits": [
         "Beach Pop",
-        "Xạ Thuật Sư"
+        "Tốc Kích"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -393,7 +402,8 @@
         "requiredTrait": "OceanSong",
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3f2"
     },
     {
       "id": "DA_Aurora19",
@@ -409,7 +419,8 @@
       },
       "cost": 4,
       "traits": [
-        "Pháp Sư"
+        "Ionic Spark",
+        "Ngoại Đạo"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -431,7 +442,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "3f3"
     },
     {
       "id": "DA_Bard19",
@@ -447,7 +459,8 @@
       },
       "cost": 3,
       "traits": [
-        "Pháp Sư"
+        "Jazz",
+        "Tốc Kích"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -469,7 +482,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3f4"
     },
     {
       "id": "DA_BaronNashor19",
@@ -486,8 +500,7 @@
       },
       "cost": 7,
       "traits": [
-        "Quái Vật Solo",
-        "Vệ Sĩ"
+        "Quái Vật Solo"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -515,7 +528,8 @@
         },
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "3f5"
     },
     {
       "id": "DA_Braum19",
@@ -531,7 +545,8 @@
       },
       "cost": 3,
       "traits": [
-        "Vệ Sĩ"
+        "Illbeats",
+        "Dũng Sĩ"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -553,7 +568,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3f6"
     },
     {
       "id": "DA_Briar19",
@@ -569,6 +585,7 @@
       },
       "cost": 3,
       "traits": [
+        "Ionic Spark",
         "Đồ Tể"
       ],
       "role": "Fighter",
@@ -591,7 +608,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3f7"
     },
     {
       "id": "DA_Camille19",
@@ -607,6 +625,7 @@
       },
       "cost": 2,
       "traits": [
+        "Rock",
         "Đồ Tể"
       ],
       "role": "Fighter",
@@ -629,7 +648,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3f8"
     },
     {
       "id": "DA_Draven19",
@@ -645,6 +665,7 @@
       },
       "cost": 3,
       "traits": [
+        "Illbeats",
         "Xạ Thuật Sư"
       ],
       "role": "Marksman",
@@ -667,7 +688,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3fa"
     },
     {
       "id": "DA_DrMundo19",
@@ -685,7 +707,7 @@
       "cost": 5,
       "traits": [
         "Hãng Đĩa",
-        "Vệ Sĩ"
+        "Quản Lý"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -707,7 +729,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "3fb"
     },
     {
       "id": "DA_Ekko19",
@@ -723,7 +746,9 @@
       },
       "cost": 3,
       "traits": [
-        "Đồ Tể"
+        "True Damage",
+        "Dũng Sĩ",
+        "Phi Thường"
       ],
       "role": "Fighter",
       "damageType": "physical",
@@ -745,7 +770,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3fc"
     },
     {
       "id": "DA_Elise19",
@@ -761,7 +787,8 @@
       },
       "cost": 1,
       "traits": [
-        "Pháp Sư"
+        "Ionic Spark",
+        "Hát Chính"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -783,7 +810,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3fd"
     },
     {
       "id": "DA_Evelynn19",
@@ -829,7 +857,8 @@
         "requiredTrait": "KDA",
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3fe"
     },
     {
       "id": "DA_Ezreal19",
@@ -845,7 +874,8 @@
       },
       "cost": 2,
       "traits": [
-        "Xạ Thuật Sư"
+        "Heartsteel",
+        "Encore"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -867,7 +897,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "3ff"
     },
     {
       "id": "DA_Galio19",
@@ -883,7 +914,8 @@
       },
       "cost": 3,
       "traits": [
-        "Vệ Sĩ"
+        "Jazz",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -905,7 +937,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "400"
     },
     {
       "id": "DA_Garen19",
@@ -922,7 +955,7 @@
       "cost": 4,
       "traits": [
         "Synthwave",
-        "Vệ Sĩ"
+        "Biên Đạo"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -944,7 +977,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "401"
     },
     {
       "id": "DA_Gnar19",
@@ -960,7 +994,8 @@
       },
       "cost": 1,
       "traits": [
-        "Vệ Sĩ"
+        "Pentakill",
+        "Xạ Thuật Sư"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -982,7 +1017,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "402"
     },
     {
       "id": "DA_Gragas19",
@@ -998,7 +1034,8 @@
       },
       "cost": 2,
       "traits": [
-        "Vệ Sĩ"
+        "K/DA",
+        "Dũng Sĩ"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -1020,7 +1057,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "403"
     },
     {
       "id": "DA_Graves19",
@@ -1036,7 +1074,8 @@
       },
       "cost": 4,
       "traits": [
-        "Xạ Thuật Sư"
+        "Beach Pop",
+        "Ngoại Đạo"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -1058,7 +1097,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "449"
     },
     {
       "id": "DA_Gwen19",
@@ -1074,8 +1114,8 @@
       },
       "cost": 5,
       "traits": [
-        "Du Dương",
-        "Ionic Spark"
+        "Ionic Spark",
+        "Du Dương"
       ],
       "role": "Fighter",
       "damageType": "physical",
@@ -1104,7 +1144,8 @@
         "requiredTrait": "IonicSpark",
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "404"
     },
     {
       "id": "DA_Illaoi19",
@@ -1120,7 +1161,8 @@
       },
       "cost": 2,
       "traits": [
-        "Vệ Sĩ"
+        "Illbeats",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -1142,7 +1184,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "405"
     },
     {
       "id": "DA_Janna19",
@@ -1159,7 +1202,8 @@
       "cost": 5,
       "traits": [
         "Ân Phong",
-        "Pháp Sư"
+        "Cổ Phong",
+        "Phi Thường"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -1187,7 +1231,8 @@
         },
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "406"
     },
     {
       "id": "DA_Jax19",
@@ -1203,7 +1248,9 @@
       },
       "cost": 2,
       "traits": [
-        "Đồ Tể"
+        "EDM",
+        "Vệ Sĩ",
+        "Tốc Kích"
       ],
       "role": "Fighter",
       "damageType": "physical",
@@ -1225,7 +1272,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "407"
     },
     {
       "id": "DA_Jhin19",
@@ -1241,7 +1289,8 @@
       },
       "cost": 4,
       "traits": [
-        "Xạ Thuật Sư"
+        "Cổ Điển",
+        "Encore"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -1263,7 +1312,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "408"
     },
     {
       "id": "DA_Jinx19",
@@ -1310,7 +1360,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "409"
     },
     {
       "id": "DA_Kaisa19",
@@ -1327,6 +1378,7 @@
       },
       "cost": 3,
       "traits": [
+        "K/DA",
         "Xạ Thuật Sư"
       ],
       "role": "Marksman",
@@ -1349,7 +1401,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "40a"
     },
     {
       "id": "DA_Karthus19",
@@ -1365,6 +1418,7 @@
       },
       "cost": 2,
       "traits": [
+        "Pentakill",
         "Pháp Sư"
       ],
       "role": "Caster",
@@ -1387,7 +1441,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "40b"
     },
     {
       "id": "DA_Katarina19",
@@ -1403,7 +1458,8 @@
       },
       "cost": 1,
       "traits": [
-        "Tốc Kích"
+        "Cổ Điển",
+        "Đồ Tể"
       ],
       "role": "Assassin",
       "damageType": "physical",
@@ -1425,7 +1481,8 @@
         "TFT_Item_GuardianAngel"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "40c"
     },
     {
       "id": "DA_Kayle19",
@@ -1472,7 +1529,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "40d"
     },
     {
       "id": "DA_Kayn19",
@@ -1488,7 +1546,8 @@
       },
       "cost": 1,
       "traits": [
-        "Tốc Kích"
+        "Heartsteel",
+        "Đồ Tể"
       ],
       "role": "Assassin",
       "damageType": "physical",
@@ -1510,7 +1569,8 @@
         "TFT_Item_GuardianAngel"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "40e"
     },
     {
       "id": "DA_Kennen19",
@@ -1526,6 +1586,7 @@
       },
       "cost": 1,
       "traits": [
+        "True Damage",
         "Vệ Sĩ"
       ],
       "role": "Tank",
@@ -1548,7 +1609,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "40f"
     },
     {
       "id": "DA_Kobuko19",
@@ -1564,7 +1626,8 @@
       },
       "cost": 1,
       "traits": [
-        "Vệ Sĩ"
+        "Hyperpop",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -1592,7 +1655,8 @@
         },
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "410"
     },
     {
       "id": "DA_KSante19",
@@ -1609,6 +1673,7 @@
       },
       "cost": 3,
       "traits": [
+        "Heartsteel",
         "Vệ Sĩ"
       ],
       "role": "Tank",
@@ -1631,7 +1696,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "411"
     },
     {
       "id": "DA_LeeSin19",
@@ -1648,7 +1714,7 @@
       },
       "cost": 5,
       "traits": [
-        "Đồ Tể"
+        "Cổ Phong"
       ],
       "role": "Fighter",
       "damageType": "physical",
@@ -1676,7 +1742,8 @@
         },
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "44f"
     },
     {
       "id": "DA_Leona19",
@@ -1692,7 +1759,9 @@
       },
       "cost": 4,
       "traits": [
-        "Vệ Sĩ"
+        "K/DA",
+        "Vệ Sĩ",
+        "Quản Lý"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -1714,7 +1783,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "412"
     },
     {
       "id": "DA_Lillia19",
@@ -1730,6 +1800,7 @@
       },
       "cost": 1,
       "traits": [
+        "K/DA",
         "Vệ Sĩ"
       ],
       "role": "Tank",
@@ -1752,7 +1823,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "413"
     },
     {
       "id": "DA_Locke19",
@@ -1768,7 +1840,8 @@
       },
       "cost": 4,
       "traits": [
-        "Đồ Tể"
+        "Rock",
+        "Tốc Kích"
       ],
       "role": "Fighter",
       "damageType": "physical",
@@ -1790,7 +1863,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "414"
     },
     {
       "id": "DA_Lucian19",
@@ -1806,7 +1880,9 @@
       },
       "cost": 2,
       "traits": [
-        "Xạ Thuật Sư"
+        "Jazz",
+        "Hitmaker",
+        "Encore"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -1828,7 +1904,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "415"
     },
     {
       "id": "DA_Lulu19",
@@ -1845,7 +1922,7 @@
       "cost": 2,
       "traits": [
         "Hyperpop",
-        "Pháp Sư"
+        "Biên Đạo"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -1874,7 +1951,8 @@
         "requiredTrait": "Glitterbomb",
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "416"
     },
     {
       "id": "DA_Lux19",
@@ -1890,7 +1968,8 @@
       },
       "cost": 2,
       "traits": [
-        "Pháp Sư"
+        "Ionic Spark",
+        "Phi Thường"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -1912,7 +1991,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "417"
     },
     {
       "id": "DA_Malzahar19",
@@ -1929,7 +2009,7 @@
       "cost": 3,
       "traits": [
         "Nhạc Sĩ",
-        "Pháp Sư"
+        "Phi Thường"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -1951,7 +2031,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "418"
     },
     {
       "id": "DA_Mel19",
@@ -1967,6 +2048,7 @@
       },
       "cost": 4,
       "traits": [
+        "R&B",
         "Pháp Sư"
       ],
       "role": "Caster",
@@ -1989,7 +2071,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "419"
     },
     {
       "id": "DA_MissFortune19",
@@ -2007,7 +2090,7 @@
       "cost": 5,
       "traits": [
         "8-Bit",
-        "Xạ Thuật Sư"
+        "Hitmaker"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -2029,7 +2112,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "41a"
     },
     {
       "id": "DA_Mordekaiser19",
@@ -2046,7 +2130,7 @@
       "cost": 5,
       "traits": [
         "Pentakill",
-        "Vệ Sĩ"
+        "Dũng Sĩ"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2075,7 +2159,8 @@
         "requiredTrait": "Pentakill",
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "44b"
     },
     {
       "id": "DA_Nasus19",
@@ -2091,6 +2176,7 @@
       },
       "cost": 2,
       "traits": [
+        "Cổ Điển",
         "Vệ Sĩ"
       ],
       "role": "Tank",
@@ -2113,7 +2199,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "44a"
     },
     {
       "id": "DA_Neeko19",
@@ -2129,7 +2216,9 @@
       },
       "cost": 1,
       "traits": [
-        "Vệ Sĩ"
+        "K/DA",
+        "Encore",
+        "Phi Thường"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2151,7 +2240,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "41c"
     },
     {
       "id": "DA_Nidalee19",
@@ -2168,7 +2258,7 @@
       "cost": 5,
       "traits": [
         "Mariachi",
-        "Đồ Tể"
+        "Biên Đạo"
       ],
       "role": "Fighter",
       "damageType": "physical",
@@ -2190,7 +2280,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "41d"
     },
     {
       "id": "DA_Nunu19",
@@ -2208,7 +2299,7 @@
       "cost": 5,
       "traits": [
         "Disco",
-        "Vệ Sĩ"
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2230,7 +2321,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "41e"
     },
     {
       "id": "DA_Olaf19",
@@ -2246,7 +2338,9 @@
       },
       "cost": 1,
       "traits": [
-        "Vệ Sĩ"
+        "Pentakill",
+        "Rock",
+        "Dũng Sĩ"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2268,7 +2362,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "447"
     },
     {
       "id": "DA_Pyke19",
@@ -2284,7 +2379,8 @@
       },
       "cost": 5,
       "traits": [
-        "Tốc Kích"
+        "Rock",
+        "Ngoại Đạo"
       ],
       "role": "Assassin",
       "damageType": "physical",
@@ -2313,7 +2409,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "420"
     },
     {
       "id": "DA_Qiyana19",
@@ -2329,7 +2426,8 @@
       },
       "cost": 2,
       "traits": [
-        "Tốc Kích"
+        "True Damage",
+        "Ngoại Đạo"
       ],
       "role": "Assassin",
       "damageType": "physical",
@@ -2351,7 +2449,8 @@
         "TFT_Item_GuardianAngel"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "421"
     },
     {
       "id": "DA_Rakan19",
@@ -2368,7 +2467,7 @@
       "cost": 7,
       "traits": [
         "Boy Band",
-        "Vệ Sĩ"
+        "Biên Đạo"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2396,7 +2495,8 @@
         },
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "448"
     },
     {
       "id": "DA_Rell19",
@@ -2412,8 +2512,8 @@
       },
       "cost": 5,
       "traits": [
-        "Phối Nhịp",
-        "Vệ Sĩ"
+        "R&B",
+        "Phối Nhịp"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2435,7 +2535,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "422"
     },
     {
       "id": "DA_RenataGlasc19",
@@ -2452,7 +2553,8 @@
       },
       "cost": 2,
       "traits": [
-        "Pháp Sư"
+        "Cổ Điển",
+        "Biên Đạo"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -2474,7 +2576,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "423"
     },
     {
       "id": "DA_Renekton19",
@@ -2490,7 +2593,8 @@
       },
       "cost": 2,
       "traits": [
-        "Vệ Sĩ"
+        "Beach Pop",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2512,7 +2616,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "424"
     },
     {
       "id": "DA_Samira19",
@@ -2528,6 +2633,7 @@
       },
       "cost": 2,
       "traits": [
+        "Cổ Điển",
         "Ngoại Đạo",
         "Xạ Thuật Sư"
       ],
@@ -2558,7 +2664,8 @@
         "requiredTrait": "Virtuoso",
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "425"
     },
     {
       "id": "DA_Senna19",
@@ -2574,7 +2681,8 @@
       },
       "cost": 3,
       "traits": [
-        "Xạ Thuật Sư"
+        "True Damage",
+        "Hitmaker"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -2596,7 +2704,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "426"
     },
     {
       "id": "DA_Seraphine19_Indie",
@@ -2612,9 +2721,7 @@
       },
       "cost": 2,
       "traits": [
-        "Indie",
-        "Tân Binh",
-        "Siêu Sao"
+        "Indie"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -2642,7 +2749,8 @@
         },
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "427"
     },
     {
       "id": "DA_Sett19",
@@ -2658,7 +2766,8 @@
       },
       "cost": 1,
       "traits": [
-        "Vệ Sĩ"
+        "Heartsteel",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2680,7 +2789,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "428"
     },
     {
       "id": "DA_Shyvana19",
@@ -2696,7 +2806,8 @@
       },
       "cost": 4,
       "traits": [
-        "Vệ Sĩ"
+        "Ionic Spark",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2718,7 +2829,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "429"
     },
     {
       "id": "DA_Smeech19",
@@ -2734,7 +2846,8 @@
       },
       "cost": 7,
       "traits": [
-        "Tốc Kích"
+        "Jazz",
+        "Đồ Tể"
       ],
       "role": "Assassin",
       "damageType": "physical",
@@ -2763,7 +2876,8 @@
         "requiredLevel": 9,
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "42a"
     },
     {
       "id": "DA_Sona19",
@@ -2810,7 +2924,8 @@
         "requiredLevel": 10,
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "42c"
     },
     {
       "id": "DA_Swain19",
@@ -2826,7 +2941,9 @@
       },
       "cost": 3,
       "traits": [
-        "Vệ Sĩ"
+        "Rock",
+        "Pháp Sư",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2848,7 +2965,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "42d"
     },
     {
       "id": "DA_Syndra19",
@@ -2864,7 +2982,8 @@
       },
       "cost": 3,
       "traits": [
-        "Pháp Sư"
+        "Beach Pop",
+        "Biên Đạo"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -2886,7 +3005,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "42e"
     },
     {
       "id": "DA_Taliyah19",
@@ -2903,7 +3023,7 @@
       "cost": 5,
       "traits": [
         "Beach Pop",
-        "Pháp Sư"
+        "Encore"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -2932,7 +3052,8 @@
         "requiredTrait": "OceanSong",
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "42f"
     },
     {
       "id": "DA_Taric19",
@@ -2948,7 +3069,8 @@
       },
       "cost": 1,
       "traits": [
-        "Vệ Sĩ"
+        "Beach Pop",
+        "Dũng Sĩ"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -2970,7 +3092,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "430"
     },
     {
       "id": "DA_Teemo19",
@@ -2986,8 +3109,8 @@
       },
       "cost": 5,
       "traits": [
-        "Khuấy Động",
-        "Hyperpop"
+        "Hyperpop",
+        "Khuấy Động"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -3016,7 +3139,8 @@
         "requiredTrait": "Glitterbomb",
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "431"
     },
     {
       "id": "DA_Thresh19",
@@ -3032,7 +3156,8 @@
       },
       "cost": 4,
       "traits": [
-        "Vệ Sĩ"
+        "Cổ Điển",
+        "Hát Chính"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -3061,7 +3186,8 @@
         "requiredTrait": "Virtuoso",
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "432"
     },
     {
       "id": "DA_Tibbers19",
@@ -3077,6 +3203,7 @@
       },
       "cost": 3,
       "traits": [
+        "Ionic Spark",
         "Vệ Sĩ"
       ],
       "role": "Tank",
@@ -3105,7 +3232,8 @@
         },
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "433"
     },
     {
       "id": "DA_Tristana19",
@@ -3122,7 +3250,7 @@
       "cost": 2,
       "traits": [
         "Hyperpop",
-        "Xạ Thuật Sư"
+        "Hitmaker"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -3151,7 +3279,8 @@
         "requiredTrait": "Glitterbomb",
         "tokens": []
       },
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "434"
     },
     {
       "id": "DA_TwistedFate19",
@@ -3169,7 +3298,7 @@
       "cost": 5,
       "traits": [
         "Tango",
-        "Pháp Sư"
+        "Xạ Thuật Sư"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -3191,7 +3320,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "435"
     },
     {
       "id": "DA_Varus19",
@@ -3207,7 +3337,8 @@
       },
       "cost": 1,
       "traits": [
-        "Xạ Thuật Sư"
+        "Rock",
+        "Encore"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -3229,7 +3360,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "436"
     },
     {
       "id": "DA_Vayne19",
@@ -3276,7 +3408,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "437"
     },
     {
       "id": "DA_Vi19",
@@ -3292,7 +3425,8 @@
       },
       "cost": 5,
       "traits": [
-        "Vệ Sĩ"
+        "EDM",
+        "Dũng Sĩ"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -3314,7 +3448,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "438"
     },
     {
       "id": "DA_Viego19",
@@ -3330,6 +3465,8 @@
       },
       "cost": 3,
       "traits": [
+        "Pentakill",
+        "Biên Đạo",
         "Đồ Tể"
       ],
       "role": "Fighter",
@@ -3352,7 +3489,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "439"
     },
     {
       "id": "DA_Vladimir19",
@@ -3368,6 +3506,7 @@
       },
       "cost": 5,
       "traits": [
+        "Cổ Điển",
         "Pháp Sư"
       ],
       "role": "Caster",
@@ -3397,7 +3536,8 @@
         "requiredLevel": 8,
         "tokens": []
       },
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "43a"
     },
     {
       "id": "DA_Wukong19",
@@ -3414,7 +3554,7 @@
       },
       "cost": 4,
       "traits": [
-        "Vệ Sĩ"
+        "Cổ Phong"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -3442,7 +3582,8 @@
         },
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "43b"
     },
     {
       "id": "DA_Xayah19",
@@ -3458,7 +3599,8 @@
       },
       "cost": 4,
       "traits": [
-        "Xạ Thuật Sư"
+        "Cổ Phong",
+        "Hitmaker"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -3480,7 +3622,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "43c"
     },
     {
       "id": "DA_Yasuo19",
@@ -3527,7 +3670,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "43d"
     },
     {
       "id": "DA_Yone19",
@@ -3543,6 +3687,7 @@
       },
       "cost": 4,
       "traits": [
+        "Heartsteel",
         "Đồ Tể"
       ],
       "role": "Fighter",
@@ -3565,7 +3710,8 @@
         "TFT_Item_SteraksGage"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "43e"
     },
     {
       "id": "DA_Yorick19",
@@ -3581,7 +3727,8 @@
       },
       "cost": 4,
       "traits": [
-        "Vệ Sĩ"
+        "Pentakill",
+        "Dũng Sĩ"
       ],
       "role": "Tank",
       "damageType": "magic",
@@ -3603,7 +3750,8 @@
         "TFT_Item_IonicSpark"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "43f"
     },
     {
       "id": "DA_Yunara19",
@@ -3619,7 +3767,8 @@
       },
       "cost": 1,
       "traits": [
-        "Xạ Thuật Sư"
+        "Ionic Spark",
+        "Tốc Kích"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -3641,7 +3790,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "440"
     },
     {
       "id": "DA_Yuumi19",
@@ -3657,7 +3807,8 @@
       },
       "cost": 4,
       "traits": [
-        "Pháp Sư"
+        "Illbeats",
+        "Encore"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -3679,7 +3830,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "441"
     },
     {
       "id": "DA_Zac19",
@@ -3726,7 +3878,8 @@
         "requiredLevel": 7,
         "tokens": []
       },
-      "tier": "A"
+      "tier": "A",
+      "plannerCode": "442"
     },
     {
       "id": "DA_Zeri19",
@@ -3743,7 +3896,7 @@
       "cost": 5,
       "traits": [
         "Goth",
-        "Xạ Thuật Sư"
+        "Tốc Kích"
       ],
       "role": "Marksman",
       "damageType": "physical",
@@ -3765,7 +3918,8 @@
         "TFT_Item_LastWhisper"
       ],
       "unlockRule": null,
-      "tier": "S"
+      "tier": "S",
+      "plannerCode": "443"
     },
     {
       "id": "DA_Ziggs19",
@@ -3781,7 +3935,9 @@
       },
       "cost": 1,
       "traits": [
-        "Pháp Sư"
+        "Hyperpop",
+        "Pháp Sư",
+        "Tốc Kích"
       ],
       "role": "Caster",
       "damageType": "magic",
@@ -3803,7 +3959,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "444"
     },
     {
       "id": "DA_Zoe19",
@@ -3819,6 +3976,7 @@
       },
       "cost": 1,
       "traits": [
+        "Beach Pop",
         "Pháp Sư"
       ],
       "role": "Caster",
@@ -3841,7 +3999,8 @@
         "TFT_Item_HextechGunblade"
       ],
       "unlockRule": null,
-      "tier": "B"
+      "tier": "B",
+      "plannerCode": "445"
     }
   ],
   "traits": [
@@ -3871,7 +4030,7 @@
       "id": "DA_Alistar19_UniqueTrait",
       "name": {
         "vi": "Đồng Quê",
-        "en": "Đồng Quê"
+        "en": "Country"
       },
       "type": "unique",
       "countMode": "units",
@@ -3915,7 +4074,7 @@
       "id": "DA_Arcanist19",
       "name": {
         "vi": "Pháp Sư",
-        "en": "Pháp Sư"
+        "en": "Arcanist"
       },
       "type": "class",
       "countMode": "units",
@@ -3949,7 +4108,7 @@
       "id": "DA_BaronNashor19_UniqueTrait",
       "name": {
         "vi": "Quái Vật Solo",
-        "en": "Quái Vật Solo"
+        "en": "One Monster Band"
       },
       "type": "unique",
       "countMode": "units",
@@ -3971,7 +4130,7 @@
       "id": "DA_Bodyguard19",
       "name": {
         "vi": "Vệ Sĩ",
-        "en": "Vệ Sĩ"
+        "en": "Bodyguard"
       },
       "type": "class",
       "countMode": "units",
@@ -4005,7 +4164,7 @@
       "id": "DA_Choreographer19",
       "name": {
         "vi": "Biên Đạo",
-        "en": "Biên Đạo"
+        "en": "Choreographer"
       },
       "type": "class",
       "countMode": "units",
@@ -4016,18 +4175,24 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
+          "max": 4,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 5,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4049,19 +4214,13 @@
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 3,
+          "max": 4,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
-          "style": "silver",
-          "effectSummary": ""
-        },
-        {
-          "min": 6,
+          "min": 5,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4083,19 +4242,25 @@
       },
       "breakpoints": [
         {
-          "min": 2,
+          "min": 3,
           "max": 3,
           "style": "bronze",
           "effectSummary": ""
         },
         {
           "min": 4,
-          "max": 5,
+          "max": 4,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 5,
+          "max": 6,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 7,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4107,7 +4272,7 @@
       "id": "DA_DrMundo19_UniqueTrait",
       "name": {
         "vi": "Hãng Đĩa",
-        "en": "Hãng Đĩa"
+        "en": "Record Mogul"
       },
       "type": "unique",
       "countMode": "units",
@@ -4140,18 +4305,6 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
-          "style": "bronze",
-          "effectSummary": ""
-        },
-        {
-          "min": 4,
-          "max": 5,
-          "style": "silver",
-          "effectSummary": ""
-        },
-        {
-          "min": 6,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4180,12 +4333,6 @@
         },
         {
           "min": 4,
-          "max": 5,
-          "style": "silver",
-          "effectSummary": ""
-        },
-        {
-          "min": 6,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4197,7 +4344,7 @@
       "id": "DA_Frontman19",
       "name": {
         "vi": "Hát Chính",
-        "en": "Hát Chính"
+        "en": "Frontman"
       },
       "type": "class",
       "countMode": "units",
@@ -4264,18 +4411,24 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
+          "max": 4,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 5,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4287,7 +4440,7 @@
       "id": "DA_Gwen19_UniqueTrait",
       "name": {
         "vi": "Du Dương",
-        "en": "Du Dương"
+        "en": "Melodic Heart"
       },
       "type": "unique",
       "countMode": "units",
@@ -4319,19 +4472,25 @@
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 1,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 4,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 5,
+          "max": 6,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 7,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4343,7 +4502,7 @@
       "id": "DA_Heavenscale19",
       "name": {
         "vi": "Cổ Phong",
-        "en": "Cổ Phong"
+        "en": "Gu Feng"
       },
       "type": "origin",
       "countMode": "units",
@@ -4354,18 +4513,18 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4394,12 +4553,6 @@
         },
         {
           "min": 4,
-          "max": 5,
-          "style": "silver",
-          "effectSummary": ""
-        },
-        {
-          "min": 6,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4422,18 +4575,18 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4455,21 +4608,27 @@
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 3,
+          "max": 4,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 5,
+          "max": 6,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
-          "max": null,
+          "min": 7,
+          "max": 9,
           "style": "gold",
+          "effectSummary": ""
+        },
+        {
+          "min": 10,
+          "max": null,
+          "style": "chromatic",
           "effectSummary": ""
         }
       ],
@@ -4479,7 +4638,7 @@
       "id": "DA_Janna19_UniqueTrait",
       "name": {
         "vi": "Ân Phong",
-        "en": "Ân Phong"
+        "en": "Windblessed"
       },
       "type": "unique",
       "countMode": "units",
@@ -4512,18 +4671,18 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4535,7 +4694,7 @@
       "id": "DA_Juggernaut19",
       "name": {
         "vi": "Dũng Sĩ",
-        "en": "Dũng Sĩ"
+        "en": "Juggernaut"
       },
       "type": "class",
       "countMode": "units",
@@ -4572,28 +4731,52 @@
         "en": "K/DA"
       },
       "type": "origin",
-      "countMode": "units",
+      "countMode": "stars",
       "description": {
         "vi": "K/DA",
         "en": "K/DA"
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 3,
+          "max": 4,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 5,
+          "max": 6,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 7,
+          "max": 9,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 10,
+          "max": 12,
+          "style": "chromatic",
+          "effectSummary": ""
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "style": "chromatic",
+          "effectSummary": ""
+        },
+        {
+          "min": 15,
+          "max": 20,
+          "style": "chromatic",
+          "effectSummary": ""
+        },
+        {
+          "min": 21,
           "max": null,
-          "style": "gold",
+          "style": "chromatic",
           "effectSummary": ""
         }
       ],
@@ -4603,7 +4786,7 @@
       "id": "DA_Malzahar19_UniqueTrait",
       "name": {
         "vi": "Nhạc Sĩ",
-        "en": "Nhạc Sĩ"
+        "en": "Composer"
       },
       "type": "unique",
       "countMode": "units",
@@ -4625,7 +4808,7 @@
       "id": "DA_Manager19",
       "name": {
         "vi": "Quản Lý",
-        "en": "Quản Lý"
+        "en": "Manager"
       },
       "type": "class",
       "countMode": "units",
@@ -4636,18 +4819,18 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
-          "style": "silver",
+          "min": 3,
+          "max": 3,
+          "style": "gold",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4681,7 +4864,7 @@
       "id": "DA_Mosher19",
       "name": {
         "vi": "Đồ Tể",
-        "en": "Đồ Tể"
+        "en": "Slayer"
       },
       "type": "class",
       "countMode": "units",
@@ -4715,34 +4898,15 @@
       "id": "DA_MysticInstrument19",
       "name": {
         "vi": "Nhạc Cụ",
-        "en": "Nhạc Cụ"
+        "en": "Mystical Instrument"
       },
-      "type": "origin",
+      "type": "unique",
       "countMode": "units",
       "description": {
         "vi": "Nhạc Cụ",
         "en": "Nhạc Cụ"
       },
-      "breakpoints": [
-        {
-          "min": 2,
-          "max": 3,
-          "style": "bronze",
-          "effectSummary": ""
-        },
-        {
-          "min": 4,
-          "max": 5,
-          "style": "silver",
-          "effectSummary": ""
-        },
-        {
-          "min": 6,
-          "max": null,
-          "style": "gold",
-          "effectSummary": ""
-        }
-      ],
+      "breakpoints": [],
       "emblemItemId": null
     },
     {
@@ -4803,19 +4967,19 @@
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 3,
+          "max": 4,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 5,
+          "max": 6,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 7,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4837,19 +5001,19 @@
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 3,
+          "max": 4,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 5,
+          "max": 6,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 7,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4861,7 +5025,7 @@
       "id": "DA_Prodigy19",
       "name": {
         "vi": "Phi Thường",
-        "en": "Phi Thường"
+        "en": "Prodigy"
       },
       "type": "class",
       "countMode": "units",
@@ -4872,18 +5036,24 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
+          "max": 4,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 5,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4917,7 +5087,7 @@
       "id": "DA_Rell19_UniqueTrait",
       "name": {
         "vi": "Phối Nhịp",
-        "en": "Phối Nhịp"
+        "en": "Beat Master"
       },
       "type": "unique",
       "countMode": "units",
@@ -4939,7 +5109,7 @@
       "id": "DA_Renegade19",
       "name": {
         "vi": "Ngoại Đạo",
-        "en": "Ngoại Đạo"
+        "en": "Renegade"
       },
       "type": "class",
       "countMode": "units",
@@ -4950,18 +5120,24 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
+          "max": 4,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 5,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -4983,19 +5159,13 @@
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 1,
+          "max": 1,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
-          "style": "silver",
-          "effectSummary": ""
-        },
-        {
-          "min": 6,
+          "min": 2,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -5029,7 +5199,7 @@
       "id": "DA_Seraphine19_RisingStarTrait",
       "name": {
         "vi": "Tân Binh",
-        "en": "Tân Binh"
+        "en": "Rising Star"
       },
       "type": "unique",
       "countMode": "units",
@@ -5051,7 +5221,7 @@
       "id": "DA_Seraphine19_SuperstarTrait",
       "name": {
         "vi": "Siêu Sao",
-        "en": "Siêu Sao"
+        "en": "Superstar"
       },
       "type": "unique",
       "countMode": "units",
@@ -5073,7 +5243,7 @@
       "id": "DA_Sona19_UniqueTrait",
       "name": {
         "vi": "Nhà Sản Xuất",
-        "en": "Nhà Sản Xuất"
+        "en": "Producer"
       },
       "type": "unique",
       "countMode": "units",
@@ -5095,7 +5265,7 @@
       "id": "DA_Swiftstriker19",
       "name": {
         "vi": "Tốc Kích",
-        "en": "Tốc Kích"
+        "en": "Swiftstriker"
       },
       "type": "class",
       "countMode": "units",
@@ -5106,18 +5276,24 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
+          "max": 4,
+          "style": "silver",
+          "effectSummary": ""
+        },
+        {
+          "min": 5,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -5129,7 +5305,7 @@
       "id": "DA_Teemo19_UniqueTrait",
       "name": {
         "vi": "Khuấy Động",
-        "en": "Khuấy Động"
+        "en": "Hype Man"
       },
       "type": "unique",
       "countMode": "units",
@@ -5151,7 +5327,7 @@
       "id": "DA_Trickshot19",
       "name": {
         "vi": "Xạ Thuật Sư",
-        "en": "Xạ Thuật Sư"
+        "en": "Trickshot"
       },
       "type": "class",
       "countMode": "units",
@@ -5162,18 +5338,18 @@
       "breakpoints": [
         {
           "min": 2,
-          "max": 3,
+          "max": 2,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
+          "min": 3,
+          "max": 3,
           "style": "silver",
           "effectSummary": ""
         },
         {
-          "min": 6,
+          "min": 4,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -5195,19 +5371,13 @@
       },
       "breakpoints": [
         {
-          "min": 2,
-          "max": 3,
+          "min": 3,
+          "max": 4,
           "style": "bronze",
           "effectSummary": ""
         },
         {
-          "min": 4,
-          "max": 5,
-          "style": "silver",
-          "effectSummary": ""
-        },
-        {
-          "min": 6,
+          "min": 5,
           "max": null,
           "style": "gold",
           "effectSummary": ""
@@ -5241,7 +5411,7 @@
       "id": "DA_Virtuosos19",
       "name": {
         "vi": "Cổ Điển",
-        "en": "Cổ Điển"
+        "en": "Classical"
       },
       "type": "class",
       "countMode": "units",

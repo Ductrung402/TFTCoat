@@ -3,7 +3,20 @@ import { dirname, join } from 'path';
 import type { StaticCatalog } from '@core/catalog/static-catalog';
 import type { CompTemplate, LiveMatchState, MatchTimelineAndReport, TimelineEvent } from '@core/schemas';
 import { MatchTimelineAndReportSchema } from '@core/schemas';
+import type { MatchFeatureVector } from '@strategy/ai-features';
+import type { LocalGameplanOutput } from '@strategy/local-ai';
 import { evaluateMatchReport } from './match-report-engine';
+
+export interface RecordedFeatureRow {
+  ts: number;
+  matchId: string;
+  stage: string;
+  phase: string;
+  boardConfidence: number;
+  needsSync: boolean;
+  features: MatchFeatureVector;
+  localGameplan?: LocalGameplanOutput;
+}
 
 export class TimelineRecorder {
   private readonly timelinesDir: string;
@@ -12,7 +25,9 @@ export class TimelineRecorder {
   private lastStage = '';
   private lastLevel = 0;
   private lastOutcomeCount = 0;
+  private lastFeatureKey = '';
   private events: TimelineEvent[] = [];
+  private featureRows: RecordedFeatureRow[] = [];
 
   constructor(userDataDir: string) {
     this.timelinesDir = join(userDataDir, 'timelines');
@@ -24,7 +39,42 @@ export class TimelineRecorder {
     this.lastStage = '';
     this.lastLevel = 0;
     this.lastOutcomeCount = 0;
+    this.lastFeatureKey = '';
     this.events = [];
+    this.featureRows = [];
+  }
+
+  recordFeatureSnapshot(
+    state: LiveMatchState,
+    features: MatchFeatureVector,
+    localGameplan?: LocalGameplanOutput,
+    now = Date.now(),
+  ): void {
+    const matchId = this.activeMatchId ?? state.matchId ?? `match-${now}`;
+    if (!this.activeMatchId) this.startMatch(matchId, now);
+    const dedupKey = `${state.stage}|${state.phase}|${features.gold}|${features.hp}|${features.level}|${features.pairCount}`;
+    if (dedupKey === this.lastFeatureKey) return;
+    this.lastFeatureKey = dedupKey;
+    this.featureRows.push({
+      ts: now,
+      matchId,
+      stage: state.stage,
+      phase: state.phase,
+      boardConfidence: state.boardConfidence ?? 1.0,
+      needsSync: state.needsSync ?? false,
+      features,
+      localGameplan,
+    });
+  }
+
+  exportFeaturesJsonl(matchId?: string): string {
+    const lines = this.featureRows.map((row) => JSON.stringify(row)).join('\n');
+    if (matchId && lines.length > 0) {
+      const jsonlPath = join(this.timelinesDir, `${matchId}.features.jsonl`);
+      mkdirSync(dirname(jsonlPath), { recursive: true });
+      writeFileSync(jsonlPath, `${lines}\n`, 'utf8');
+    }
+    return lines ? `${lines}\n` : '';
   }
 
   recordState(state: LiveMatchState, videoStartedAt: number | null = null, now = Date.now()): void {
@@ -127,9 +177,11 @@ export class TimelineRecorder {
     const filePath = join(this.timelinesDir, `${matchId}.json`);
     mkdirSync(dirname(filePath), { recursive: true });
     writeFileSync(filePath, JSON.stringify(record, null, 2), 'utf8');
+    this.exportFeaturesJsonl(matchId);
 
     this.activeMatchId = null;
     this.events = [];
+    this.featureRows = [];
     return record;
   }
 
