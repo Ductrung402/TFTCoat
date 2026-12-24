@@ -46,6 +46,23 @@ function scoreUnits(
   return { tankShare, offenseShare };
 }
 
+export function evaluateBoardBalance(
+  units: Array<{ championId: string; stars?: number; items?: string[] }>,
+  catalog: StaticCatalog,
+): { tankShare: number; offenseShare: number; status: 'balanced' | 'low-tank' | 'low-dame' } {
+  const { tankShare, offenseShare } = scoreUnits(
+    units.map((u) => ({
+      championId: u.championId,
+      stars: u.stars ?? 1,
+      items: u.items ?? [],
+    })),
+    catalog,
+  );
+  const status: 'balanced' | 'low-tank' | 'low-dame' =
+    tankShare < 0.35 ? 'low-tank' : tankShare > 0.65 ? 'low-dame' : 'balanced';
+  return { tankShare, offenseShare, status };
+}
+
 export function evaluateTeamBalance(
   state: LiveMatchState,
   catalog: StaticCatalog,

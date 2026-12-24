@@ -11,6 +11,7 @@ import {
 import { loc, t } from '@renderer/i18n/ui-i18n';
 import { useAppStore } from '@renderer/store/app-store';
 import type { FlexEvaluation } from '@strategy/flex-engine';
+import { LEVEL_COST_BUDGET } from '@strategy/level-cost-budget';
 import type { SmeechUnlockResult } from '@strategy/smeech-unlock-solver';
 import type { TraitFlexBoardSuggestion } from '@strategy/trait-flex-engine';
 
@@ -127,7 +128,10 @@ export const FlexBuilderPage: React.FC = () => {
       targetLevel: lvl,
       targetTraits,
       coreUnits,
+      lockedUnits: coreUnits,
+      currentBoard: coreUnits,
       emblems,
+      items: selectedItems,
       collabRoster: collab,
     });
     setTraitResults(res);
@@ -619,87 +623,137 @@ export const FlexBuilderPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Target Trait Count (up to 13) */}
-                <div className="flex flex-wrap items-center gap-1.5">
-                  <span className="text-[11px] font-bold text-[#c4b5fd]">
-                    {t('Số hệ mục tiêu', lang)} (≤ 13):
+                {/* Target Trait Count (up to 13) + Level Budget Hint */}
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="text-[11px] font-bold text-[#c4b5fd]">
+                      {t('Số hệ mục tiêu', lang)} (≤ 13):
+                    </span>
+                    {[0, 6, 7, 8, 9, 10, 11, 12, 13].map((cnt) => (
+                      <button
+                        key={cnt}
+                        onClick={() => {
+                          setTraitTargetCount(cnt);
+                          void runTraitEval(targetLevel, selectedChamps, selectedEmblems, collabRoster, cnt);
+                        }}
+                        className={`px-2 py-0.5 rounded-[6px] text-[11px] font-bold border ${
+                          traitTargetCount === cnt
+                            ? 'border-[#f1be2f] bg-[#2a2313] text-[#ffd54f]'
+                            : 'border-[#252d39] bg-[#141922] text-[#9da8b9] hover:border-[#394353]'
+                        }`}
+                      >
+                        {cnt === 0 ? t('Tự động', lang) : `${cnt}`}
+                      </button>
+                    ))}
+                  </div>
+                  <span className="px-2 py-0.5 rounded bg-[#181f2c] border border-[#354258] text-[10.5px] font-bold text-[#7fd3ff]">
+                    {lang === 'en'
+                      ? LEVEL_COST_BUDGET[targetLevel].summaryEn
+                      : LEVEL_COST_BUDGET[targetLevel].summaryVi}
                   </span>
-                  {[0, 6, 7, 8, 9, 10, 11, 12, 13].map((cnt) => (
-                    <button
-                      key={cnt}
-                      onClick={() => {
-                        setTraitTargetCount(cnt);
-                        void runTraitEval(targetLevel, selectedChamps, selectedEmblems, collabRoster, cnt);
-                      }}
-                      className={`px-2 py-0.5 rounded-[6px] text-[11px] font-bold border ${
-                        traitTargetCount === cnt
-                          ? 'border-[#f1be2f] bg-[#2a2313] text-[#ffd54f]'
-                          : 'border-[#252d39] bg-[#141922] text-[#9da8b9] hover:border-[#394353]'
-                      }`}
-                    >
-                      {cnt === 0 ? t('Tự động', lang) : `${cnt}`}
-                    </button>
-                  ))}
                 </div>
               </div>
               <div className="space-y-2.5">
-                {traitResults.map((sug, idx) => (
-                  <div
-                    key={sug.rank}
-                    onClick={() => setSelectedTraitIdx(idx)}
-                    className={`p-3 rounded-[10px] border cursor-pointer space-y-2 transition ${
-                      selectedTraitIdx === idx
-                        ? 'border-[#a78bfa] bg-[#211a3a]/40'
-                        : 'border-[#252d39] bg-[#141922] hover:border-[#394353]'
-                    }`}
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-extrabold text-sm text-[#e9d5ff]">
-                        #{sug.rank} · {sug.activeNonUniqueCount} {t('hệ', lang)}
-                        {sug.collabCount > 0 ? ` · ${sug.collabCount} Collab` : ''}
-                      </span>
-                      <div className="flex items-center gap-1.5">
-                        <span className="text-[11px] font-bold text-[#9da8b9]">
-                          {Math.round(sug.tankShare * 100)}% Tank · {sug.synergyScore.toFixed(0)}đ
-                        </span>
-                        <button
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            void copyPlannerCode(sug.teamPlannerCode);
-                          }}
-                          className="p-1.5 rounded border border-[#323d4e] hover:border-[#a78bfa] text-[#cbd5e1]"
-                          title="Copy Team Planner"
-                        >
-                          <Copy className="w-3.5 h-3.5" />
-                        </button>
-                        <button
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            void pinCustomBoard({
-                              name: `Flex Hệ Lv.${sug.targetLevel} #${sug.rank}`,
-                              championIds: sug.championIds,
-                              targetLevel: sug.targetLevel,
-                              notes: `${sug.activeNonUniqueCount} hệ kích hoạt`,
-                            });
-                          }}
-                          className="px-2.5 py-1 rounded-[7px] bg-[#a78bfa] hover:bg-[#c4b5fd] text-[#11151c] text-xs font-extrabold flex items-center gap-1"
-                        >
-                          <Pin className="w-3 h-3" /> {t('Ghim', lang)}
-                        </button>
+                {traitResults.map((sug, idx) => {
+                  const edits = sug.modificationsFromMeta
+                    ? Math.max(
+                        sug.modificationsFromMeta.droppedFromMeta.length,
+                        sug.modificationsFromMeta.addedOverMeta.length,
+                      )
+                    : 0;
+                  const totalSelectedEmbs = sug.usedEmblems.length + sug.ignoredEmblems.length;
+                  return (
+                    <div
+                      key={sug.rank}
+                      onClick={() => setSelectedTraitIdx(idx)}
+                      className={`p-3 rounded-[10px] border cursor-pointer space-y-2 transition ${
+                        selectedTraitIdx === idx
+                          ? 'border-[#a78bfa] bg-[#211a3a]/40'
+                          : 'border-[#252d39] bg-[#141922] hover:border-[#394353]'
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+                          <span className="font-extrabold text-sm text-[#e9d5ff]">
+                            #{sug.rank} · {sug.activeNonUniqueCount} {t('hệ', lang)}
+                            {sug.collabCount > 0 ? ` · ${sug.collabCount} Collab` : ''}
+                          </span>
+                          {sug.sourceType === 'meta_anchored' ? (
+                            <span className="px-2 py-0.5 rounded bg-[#2a2313] border border-[#f1be2f]/60 text-[10px] font-bold text-[#ffd54f]">
+                              {t('Khung Meta', lang)}: {sug.anchorCompName} ({sug.anchorTier ?? 'B'}) ·{' '}
+                              {edits > 0 ? `${t('Chỉnh', lang)} ${edits} ô` : t('Chuẩn khung', lang)}
+                            </span>
+                          ) : (
+                            <span className="px-2 py-0.5 rounded bg-[#12263a] border border-[#5ec8ff]/50 text-[10px] font-bold text-[#7fd3ff]">
+                              {t('Flex Tự Do', lang)}
+                            </span>
+                          )}
+                        </div>
+                        <div className="flex items-center gap-1.5 shrink-0">
+                          <span className="text-[11px] font-bold text-[#9da8b9]">
+                            {Math.round(sug.tankShare * 100)}% Tank · {sug.score.toFixed(0)}đ
+                          </span>
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              void copyPlannerCode(sug.teamPlannerCode);
+                            }}
+                            className="p-1.5 rounded border border-[#323d4e] hover:border-[#a78bfa] text-[#cbd5e1]"
+                            title="Copy Team Planner"
+                          >
+                            <Copy className="w-3.5 h-3.5" />
+                          </button>
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              void pinCustomBoard({
+                                name:
+                                  sug.sourceType === 'meta_anchored' && sug.anchorCompName
+                                    ? `${sug.anchorCompName} (Flex Lv.${sug.targetLevel})`
+                                    : `Flex Hệ Lv.${sug.targetLevel} #${sug.rank}`,
+                                championIds: sug.championIds,
+                                targetLevel: sug.targetLevel,
+                                notes: `${sug.activeNonUniqueCount} hệ kích hoạt`,
+                              });
+                            }}
+                            className="px-2.5 py-1 rounded-[7px] bg-[#a78bfa] hover:bg-[#c4b5fd] text-[#11151c] text-xs font-extrabold flex items-center gap-1"
+                          >
+                            <Pin className="w-3 h-3" /> {t('Ghim', lang)}
+                          </button>
+                        </div>
+                      </div>
+
+                      {/* Emblem Usage Status */}
+                      {totalSelectedEmbs > 0 && (
+                        <div className="flex flex-wrap items-center gap-1.5 text-[10.5px]">
+                          <span className="px-2 py-0.5 rounded bg-[#0f291c] border border-[#39d98a]/60 text-[#86efac] font-bold">
+                            {t('Dùng', lang)} {sug.usedEmblems.length}/{totalSelectedEmbs} Ấn
+                          </span>
+                          {sug.ignoredEmblems.map((ig, igIdx) => (
+                            <span
+                              key={`${ig.emblemId}-${igIdx}`}
+                              title={ig.reason}
+                              className="px-2 py-0.5 rounded bg-[#1f242e] border border-[#3b4454] text-[#94a3b8] line-through"
+                            >
+                              {t('Bỏ qua', lang)}: {ig.traitName}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+
+                      <div className="flex flex-wrap gap-1.5">
+                        {sug.activeTraits.map((tr) => (
+                          <span
+                            key={tr.traitId}
+                            className="px-2 py-0.5 rounded bg-[#181f2c] border border-[#354258] text-[10.5px] font-bold text-[#e6edf5]"
+                          >
+                            {tr.nameVi} ({tr.count})
+                          </span>
+                        ))}
                       </div>
                     </div>
-                    <div className="flex flex-wrap gap-1.5">
-                      {sug.activeTraits.map((tr) => (
-                        <span
-                          key={tr.traitId}
-                          className="px-2 py-0.5 rounded bg-[#181f2c] border border-[#354258] text-[10.5px] font-bold text-[#e6edf5]"
-                        >
-                          {tr.nameVi} ({tr.count})
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </>
           )}

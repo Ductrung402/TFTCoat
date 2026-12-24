@@ -136,6 +136,12 @@ const EXTRA_EN: Record<string, string> = {
   'Đổi đội hình': 'Switch Comp',
   'Số hệ mục tiêu': 'Target Traits',
   'Tự động': 'Auto',
+  'Khung Meta': 'Meta Anchor',
+  'Flex Tự Do': 'Pure Flex',
+  'Bỏ qua': 'Ignored',
+  'Chỉnh': 'Edited',
+  'Chuẩn khung': 'Exact Meta',
+  'Dùng': 'Used',
 };
 
 export function t(

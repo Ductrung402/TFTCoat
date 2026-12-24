@@ -599,61 +599,92 @@ export function SmeechFlexPanelOverlay({
 
               {/* Top 3 Trait Flex Boards */}
               <div className="space-y-1.5">
-                {traitResults.slice(0, 3).map((sug) => (
-                  <div
-                    key={sug.rank}
-                    className="p-2 rounded-[8px] border border-[#2a2f4d] bg-[#111424] space-y-1.5"
-                  >
-                    <div className="flex items-center justify-between gap-1 text-[10px]">
-                      <span className="font-extrabold text-[#c4b5fd]">
-                        #{sug.rank} · {sug.activeNonUniqueCount} {t('hệ', lang)} · {sug.collabCount} Collab ·{' '}
-                        {Math.round(sug.tankShare * 100)}% Tank
-                      </span>
-                      <div className="flex items-center gap-1">
-                        <button
-                          onClick={() => void copyCode(`tf-${sug.rank}`, sug.teamPlannerCode)}
-                          title="Copy Team Planner"
-                          className="overlay-no-drag p-1 rounded border border-[#323d4e] hover:border-[#a78bfa] text-[#cbd5e1]"
-                        >
-                          <Copy className="w-3 h-3" />
-                        </button>
-                        <button
-                          onClick={() =>
-                            void window.tftcoatApi?.pinCustomBoard({
-                              name: `Flex Hệ Lv.${sug.targetLevel} #${sug.rank}`,
-                              championIds: sug.championIds,
-                              targetLevel: sug.targetLevel,
-                              notes: `${sug.activeNonUniqueCount} hệ · ${sug.collabCount} Collab`,
-                            })
-                          }
-                          title={t('Ghim', lang)}
-                          className="overlay-no-drag p-1 rounded border border-[#a78bfa]/70 bg-[#2c2252] text-[#e9d5ff]"
-                        >
-                          <Pin className="w-3 h-3" />
-                        </button>
+                {traitResults.slice(0, 3).map((sug) => {
+                  const totalEmbs = sug.usedEmblems.length + sug.ignoredEmblems.length;
+                  return (
+                    <div
+                      key={sug.rank}
+                      className="p-2 rounded-[8px] border border-[#2a2f4d] bg-[#111424] space-y-1.5"
+                    >
+                      <div className="flex items-center justify-between gap-1 text-[10px]">
+                        <span className="font-extrabold text-[#c4b5fd]">
+                          #{sug.rank} · {sug.activeNonUniqueCount} {t('hệ', lang)} · {sug.collabCount} Collab ·{' '}
+                          {Math.round(sug.tankShare * 100)}% Tank
+                        </span>
+                        <div className="flex items-center gap-1">
+                          <button
+                            onClick={() => void copyCode(`tf-${sug.rank}`, sug.teamPlannerCode)}
+                            title="Copy Team Planner"
+                            className="overlay-no-drag p-1 rounded border border-[#323d4e] hover:border-[#a78bfa] text-[#cbd5e1]"
+                          >
+                            <Copy className="w-3 h-3" />
+                          </button>
+                          <button
+                            onClick={() =>
+                              void window.tftcoatApi?.pinCustomBoard({
+                                name:
+                                  sug.sourceType === 'meta_anchored' && sug.anchorCompName
+                                    ? `${sug.anchorCompName} (Flex Lv.${sug.targetLevel})`
+                                    : `Flex Hệ Lv.${sug.targetLevel} #${sug.rank}`,
+                                championIds: sug.championIds,
+                                targetLevel: sug.targetLevel,
+                                notes: `${sug.activeNonUniqueCount} hệ · ${sug.collabCount} Collab`,
+                              })
+                            }
+                            title={t('Ghim', lang)}
+                            className="overlay-no-drag p-1 rounded border border-[#a78bfa]/70 bg-[#2c2252] text-[#e9d5ff]"
+                          >
+                            <Pin className="w-3 h-3" />
+                          </button>
+                        </div>
                       </div>
-                    </div>
-                    <div className="flex flex-wrap gap-1">
-                      {sug.championIds.map((cid) => {
-                        const ch = champMap.get(cid);
-                        return (
-                          <ChampionCard
-                            key={cid}
-                            name={ch ? loc(ch.name, lang) : cid}
-                            cost={ch?.cost ?? 1}
-                            iconUrl={ch?.iconUrl}
-                            size="tiny"
-                          />
-                        );
-                      })}
-                    </div>
-                    {copiedKey === `tf-${sug.rank}` && (
-                      <div className="text-[9.5px] font-bold text-[#39d98a]">
-                        {t('Đã sao chép mã Team Planner', lang)}
+                      <div className="flex flex-wrap items-center gap-1 text-[9px]">
+                        {sug.sourceType === 'meta_anchored' ? (
+                          <span className="px-1.5 py-0.5 rounded bg-[#2a2313] border border-[#f1be2f]/50 text-[#ffd54f] font-bold">
+                            {t('Khung Meta', lang)}: {sug.anchorCompName} ({sug.anchorTier ?? 'B'})
+                          </span>
+                        ) : (
+                          <span className="px-1.5 py-0.5 rounded bg-[#12263a] border border-[#5ec8ff]/50 text-[#7fd3ff] font-bold">
+                            {t('Flex Tự Do', lang)}
+                          </span>
+                        )}
+                        {totalEmbs > 0 && (
+                          <span className="px-1.5 py-0.5 rounded bg-[#0f291c] border border-[#39d98a]/50 text-[#86efac] font-bold">
+                            {t('Dùng', lang)} {sug.usedEmblems.length}/{totalEmbs} Ấn
+                          </span>
+                        )}
+                        {sug.ignoredEmblems.map((ig, idx) => (
+                          <span
+                            key={`${ig.emblemId}-${idx}`}
+                            title={ig.reason}
+                            className="px-1.5 py-0.5 rounded bg-[#1f242e] border border-[#3b4454] text-[#94a3b8] line-through"
+                          >
+                            {t('Bỏ qua', lang)}: {ig.traitName}
+                          </span>
+                        ))}
                       </div>
-                    )}
-                  </div>
-                ))}
+                      <div className="flex flex-wrap gap-1">
+                        {sug.championIds.map((cid) => {
+                          const ch = champMap.get(cid);
+                          return (
+                            <ChampionCard
+                              key={cid}
+                              name={ch ? loc(ch.name, lang) : cid}
+                              cost={ch?.cost ?? 1}
+                              iconUrl={ch?.iconUrl}
+                              size="tiny"
+                            />
+                          );
+                        })}
+                      </div>
+                      {copiedKey === `tf-${sug.rank}` && (
+                        <div className="text-[9.5px] font-bold text-[#39d98a]">
+                          {t('Đã sao chép mã Team Planner', lang)}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
             </div>
           )}

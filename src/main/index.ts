@@ -686,8 +686,12 @@ app.whenReady().then(() => {
     return solveTraitFlexBoard(
       {
         ...input,
+        currentBoard: input.currentBoard ?? live?.board.map((u) => u.championId) ?? [],
+        benchUnits: input.benchUnits ?? live?.bench.map((u) => u.championId) ?? [],
+        currentLevel: input.currentLevel ?? live?.player.level ?? input.targetLevel,
         collabRoster: input.collabRoster ?? tacticalState.collabRoster ?? [],
         unlockedChampionIds: input.unlockedChampionIds ?? live?.unlockedChampionIds ?? [],
+        metaComps: getAllComps(),
       },
       catalog,
     );

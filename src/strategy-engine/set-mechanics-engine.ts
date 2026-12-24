@@ -116,6 +116,14 @@ export function evaluateSetMechanics(
     catalog,
   );
 
+  const liveItemIds = Array.from(
+    new Set([
+      ...state.itemBench.map((e) => e.itemId),
+      ...state.board.flatMap((u) => u.items),
+      ...state.bench.flatMap((u) => u.items),
+    ]),
+  );
+
   const collabSuggestions = solveTraitFlexBoard(
     {
       targetLevel: collabTargetLevel,
@@ -123,9 +131,15 @@ export function evaluateSetMechanics(
         collabRoster.length > 0
           ? collabRoster.slice(0, Math.min(3, collabRoster.length))
           : coreSeedIds.slice(0, 3),
+      lockedUnits: collabRoster.length > 0 ? collabRoster.slice(0, Math.min(3, collabRoster.length)) : [],
+      currentBoard: state.board.map((u) => u.championId),
+      benchUnits: state.bench.map((u) => u.championId),
       emblems: emblemIds,
+      items: liveItemIds,
       collabRoster,
       unlockedChampionIds: state.unlockedChampionIds,
+      metaComps: catalog.comps,
+      currentLevel: state.player.level,
     },
     catalog,
   );

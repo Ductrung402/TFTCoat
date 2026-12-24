@@ -516,6 +516,26 @@ export function SetMechanicsOverlay({
                       </button>
                     </div>
                   </div>
+                  <div className="flex flex-wrap items-center gap-1 text-[9px]">
+                    {sug.sourceType === 'meta_anchored' ? (
+                      <span className="px-1.5 py-0.5 rounded bg-[#2a2313] border border-[#f1be2f]/50 text-[#ffd54f] font-bold">
+                        {t('Khung Meta', lang)}: {sug.anchorCompName} ({sug.anchorTier ?? 'B'})
+                      </span>
+                    ) : (
+                      <span className="px-1.5 py-0.5 rounded bg-[#12263a] border border-[#5ec8ff]/50 text-[#7fd3ff] font-bold">
+                        {t('Flex Tự Do', lang)}
+                      </span>
+                    )}
+                    {sug.ignoredEmblems.map((ig, idx) => (
+                      <span
+                        key={`${ig.emblemId}-${idx}`}
+                        title={ig.reason}
+                        className="px-1.5 py-0.5 rounded bg-[#1f242e] border border-[#3b4454] text-[#94a3b8] line-through"
+                      >
+                        {t('Bỏ qua', lang)}: {ig.traitName}
+                      </span>
+                    ))}
+                  </div>
                   <div className="flex flex-wrap gap-1">
                     {sug.championIds.map((cid) => {
                       const ch = champions.find((x) => x.id === cid);

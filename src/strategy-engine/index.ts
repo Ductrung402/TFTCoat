@@ -5,6 +5,7 @@ export * from './team-balance-engine';
 export * from './armory-carousel-engine';
 export * from './early-guide-engine';
 export * from './flex-engine';
+export * from './level-cost-budget';
 export * from './smeech-unlock-solver';
 export * from './trait-flex-engine';
 export * from './streak-engine';

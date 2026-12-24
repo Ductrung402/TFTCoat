@@ -12,6 +12,7 @@ import {
 } from '@core/index';
 import {
   evaluateAllStrategies,
+  evaluateEmblemSubsetsForComp,
   evaluateFlexComps,
   evaluateShopSuggestions,
   evaluateTraitActivation,
@@ -400,5 +401,188 @@ describe('Smeech Unlock & Trait/Collab Flex (Docs/SmeechFlex.md)', () => {
         expect(scoreA).toBeGreaterThanOrEqual(scoreB);
       }
     }
+  });
+
+  it('Meta-Anchored Flex: handles 3-emblem subsets flexibly, dropping dead emblem with reason', async () => {
+    const catalog = await loadRealSet19Catalog();
+    // Find a comp with at least 2 strong traits that have emblems + 1 trait NOT in the comp
+    const targetComp = catalog.comps.find((c) => {
+      const trs = new Set<string>();
+      for (const u of c.stages.final.units) {
+        const ch = catalog.resolveChampion(u.championId);
+        if (!ch) continue;
+        for (const rt of ch.traits) {
+          const tr = catalog.resolveTrait(rt);
+          if (tr && tr.type !== 'unique') trs.add(tr.id);
+        }
+      }
+      return [...trs].filter((tid) => catalog.items.some((it) => it.category === 'emblem' && catalog.getTraitForEmblem(it.id)?.id === tid)).length >= 2;
+    })!;
+    expect(targetComp).toBeDefined();
+
+    const compTraitCounts = new Map<string, number>();
+    for (const u of targetComp.stages.final.units) {
+      const ch = catalog.resolveChampion(u.championId);
+      if (!ch) continue;
+      for (const rt of ch.traits) {
+        const tr = catalog.resolveTrait(rt);
+        if (tr && tr.type !== 'unique') compTraitCounts.set(tr.id, (compTraitCounts.get(tr.id) ?? 0) + 1);
+      }
+    }
+    const emblemItems = catalog.items.filter((it) => it.category === 'emblem');
+    const fittingEmblems = emblemItems
+      .filter((it) => {
+        const tid = catalog.getTraitForEmblem(it.id)?.id;
+        return tid && (compTraitCounts.get(tid) ?? 0) >= 2;
+      })
+      .slice(0, 2)
+      .map((it) => it.id);
+    const deadEmblem = emblemItems.find((it) => {
+      const tr = catalog.getTraitForEmblem(it.id);
+      if (!tr || tr.type === 'unique') return false;
+      const minReq = tr.breakpoints.filter((b) => b.min >= 1).sort((a, b) => a.min - b.min)[0]?.min ?? 0;
+      return minReq >= 3 && (compTraitCounts.get(tr.id) ?? 0) === 0;
+    }) ?? emblemItems.find((it) => {
+      const tr = catalog.getTraitForEmblem(it.id);
+      if (!tr || tr.type === 'unique') return false;
+      const minReq = tr.breakpoints.filter((b) => b.min >= 1).sort((a, b) => a.min - b.min)[0]?.min ?? 0;
+      return minReq >= 2 && (compTraitCounts.get(tr.id) ?? 0) === 0;
+    })!;
+    expect(fittingEmblems.length).toBeGreaterThanOrEqual(2);
+    expect(deadEmblem).toBeDefined();
+
+    const subsets = evaluateEmblemSubsetsForComp(
+      targetComp,
+      [...fittingEmblems, deadEmblem.id],
+      8,
+      catalog,
+    );
+    expect(subsets.length).toBeGreaterThanOrEqual(4);
+    expect(subsets[0].ignoredEmblems.some((ig) => ig.emblemId === deadEmblem.id && ig.reason.length > 0)).toBe(true);
+
+    const res = solveTraitFlexBoard(
+      {
+        targetLevel: 8,
+        coreUnits: targetComp.stages.final.units.slice(0, 2).map((u) => u.championId),
+        emblems: [...fittingEmblems, deadEmblem.id],
+        metaComps: [targetComp],
+      },
+      catalog,
+    );
+    expect(res.length).toBeGreaterThanOrEqual(1);
+    const top = res[0];
+    expect(top.sourceType).toBe('meta_anchored');
+    expect(top.ignoredEmblems.length).toBeGreaterThanOrEqual(1);
+    expect(top.ignoredEmblems.every((ig) => ig.reason.length > 0)).toBe(true);
+    expect(top.levelBudgetStats.unowned5Cost).toBeLessThanOrEqual(1);
+  });
+
+  it('Meta-Anchored Flex: enforces LEVEL_COST_BUDGET hard caps at Lv7, Lv7 owned bypass, Lv8, and Lv9-10 progression', async () => {
+    const catalog = await loadRealSet19Catalog();
+
+    // 1. Lv 7 Hard Cap: zero unowned 5-cost, <= 2 unowned 4-cost
+    const lv7 = solveTraitFlexBoard(
+      {
+        targetLevel: 7,
+        coreUnits: ['DA_Lillia19', 'DA_Kennen19'],
+        emblems: ['DA_Arcanist19_Emblem'],
+        metaComps: catalog.comps,
+      },
+      catalog,
+    );
+    expect(lv7.length).toBeGreaterThanOrEqual(1);
+    for (const sol of lv7) {
+      expect(sol.levelBudgetStats.unowned5Cost).toBe(0);
+      expect(sol.levelBudgetStats.unowned4Cost).toBeLessThanOrEqual(2);
+    }
+
+    // 2. Lv 7 Owned/Locked Bypass: already owning 1 five-cost keeps it, but adds 0 unowned 5-cost
+    const fiveCostUnit = catalog.champions.find((c) => c.cost === 5 && c.unlockRule === null)!;
+    expect(fiveCostUnit).toBeDefined();
+    const lv7Bypass = solveTraitFlexBoard(
+      {
+        targetLevel: 7,
+        coreUnits: [fiveCostUnit.id, 'DA_Lillia19'],
+        lockedUnits: [fiveCostUnit.id],
+        currentBoard: [fiveCostUnit.id, 'DA_Lillia19'],
+        metaComps: catalog.comps,
+      },
+      catalog,
+    );
+    expect(lv7Bypass.length).toBeGreaterThanOrEqual(1);
+    expect(lv7Bypass[0].championIds).toContain(fiveCostUnit.id);
+    expect(lv7Bypass[0].levelBudgetStats.owned5Cost).toBe(1);
+    expect(lv7Bypass[0].levelBudgetStats.unowned5Cost).toBe(0);
+
+    // 3. Lv 8 Budget: <= 1 unowned 5-cost, <= 4 unowned 4-cost
+    const lv8 = solveTraitFlexBoard(
+      {
+        targetLevel: 8,
+        coreUnits: ['DA_19_Ahri', 'DA_Taric19'],
+        emblems: ['DA_Arcanist19_Emblem'],
+        metaComps: catalog.comps,
+      },
+      catalog,
+    );
+    for (const sol of lv8) {
+      expect(sol.levelBudgetStats.unowned5Cost).toBeLessThanOrEqual(1);
+      expect(sol.levelBudgetStats.unowned4Cost).toBeLessThanOrEqual(4);
+    }
+
+    // 4. Lv 7 -> 8 -> 9 -> 10 Progression: high-cost count increases cleanly
+    const countHighCost = (ids: string[]) =>
+      ids.filter((id) => (catalog.resolveChampion(id)?.cost ?? 1) >= 4).length;
+    const lv9 = solveTraitFlexBoard(
+      {
+        targetLevel: 9,
+        coreUnits: ['DA_19_Ahri', 'DA_Taric19'],
+        emblems: ['DA_Arcanist19_Emblem', 'DA_Bodyguard19_Emblem', 'DA_KDA19_Emblem'],
+        metaComps: catalog.comps,
+      },
+      catalog,
+    );
+    const lv10 = solveTraitFlexBoard(
+      {
+        targetLevel: 10,
+        coreUnits: ['DA_19_Ahri', 'DA_Taric19'],
+        emblems: ['DA_Arcanist19_Emblem', 'DA_Bodyguard19_Emblem', 'DA_KDA19_Emblem'],
+        metaComps: catalog.comps,
+      },
+      catalog,
+    );
+    expect(countHighCost(lv10[0].championIds)).toBeGreaterThanOrEqual(countHighCost(lv7[0].championIds));
+    expect(lv9[0].championIds.length).toBe(9);
+    expect(lv10[0].championIds.length).toBe(10);
+
+    // 5. Diversity Top 3 & Performance (< 10ms per call, avg < 5ms after warmup)
+    const anchors = lv8.map((s) => s.anchorCompId ?? s.sourceType);
+    expect(new Set(anchors).size).toBe(lv8.length);
+
+    // Warmup once
+    solveTraitFlexBoard(
+      {
+        targetLevel: 8,
+        coreUnits: ['DA_19_Ahri', 'DA_Taric19'],
+        emblems: ['DA_Arcanist19_Emblem', 'DA_Bodyguard19_Emblem', 'DA_KDA19_Emblem'],
+        metaComps: catalog.comps,
+      },
+      catalog,
+    );
+
+    const runs = 5;
+    const t0 = performance.now();
+    for (let i = 0; i < runs; i += 1) {
+      solveTraitFlexBoard(
+        {
+          targetLevel: 8,
+          coreUnits: ['DA_19_Ahri', 'DA_Taric19'],
+          emblems: ['DA_Arcanist19_Emblem', 'DA_Bodyguard19_Emblem', 'DA_KDA19_Emblem'],
+          metaComps: catalog.comps,
+        },
+        catalog,
+      );
+    }
+    const avgMs = (performance.now() - t0) / runs;
+    expect(avgMs).toBeLessThan(10);
   });
 });
